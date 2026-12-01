@@ -12,7 +12,7 @@ export type LiveJob = {
   url: string;
 };
 
-export const JOBS_CHECKED_ON = "November 23, 2026";
+export const JOBS_CHECKED_ON = "November 30, 2026";
 
 export const liveJobs: LiveJob[] = [
   {
