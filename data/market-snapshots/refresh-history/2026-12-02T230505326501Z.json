@@ -1,0 +1,191 @@
+{
+  "schema": 2,
+  "checked": "2026-12-02",
+  "complete": false,
+  "coverage": [
+    {
+      "id": "indeed_fred",
+      "label": "Indeed / FRED",
+      "status": "delayed",
+      "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
+      "asOf": "2026-11-13",
+      "checked": "2026-12-02",
+      "summary": "Source checked; at least one series is over 14 days behind. Dates below are observation dates."
+    },
+    {
+      "id": "linkedin_nyc",
+      "label": "LinkedIn NYC SWE",
+      "status": "not_verified",
+      "source": "https://www.linkedin.com/jobs/search/?geoId=105080838&keywords=software%20engineer",
+      "asOf": "2026-08-28",
+      "checked": null,
+      "summary": "Last comparable count: 4,000+. No new count for the same query was verified."
+    },
+    {
+      "id": "nyc_explicit_yoe",
+      "label": "NYC explicit experience requirements",
+      "status": "not_verified",
+      "source": "https://career-gameplan.vercel.app/ai-dashboard/personal-risk",
+      "asOf": "2026-08-28",
+      "checked": null,
+      "summary": "Historical baseline: 9 postings from 8 employers. No comparable new sample; no directional inference."
+    },
+    {
+      "id": "trueup",
+      "label": "TrueUp engineering jobs",
+      "status": "verified",
+      "source": "https://partners.trueup.io/engineering/reports",
+      "asOf": "2026-11",
+      "checked": "2026-11-06",
+      "summary": "November board snapshot: 65,351 engineering openings overall and 4,124 in NYC, essentially flat versus October."
+    },
+    {
+      "id": "lightcast_public",
+      "label": "Lightcast public evidence",
+      "status": "not_verified",
+      "source": "https://www.lightcast.io/",
+      "asOf": null,
+      "checked": null,
+      "summary": "No comparable public series verified. Do not substitute vendor-wide counts for NYC SWE demand."
+    },
+    {
+      "id": "revelio",
+      "label": "Revelio labor statistics and AI tracker",
+      "status": "verified",
+      "source": "https://www.reveliolabs.com/public-labor-statistics",
+      "asOf": "2026-10",
+      "checked": "2026-11-06",
+      "summary": "October release: 26,000 U.S. jobs added; active postings down 2.4%. This is a broad measure, not experienced-SWE displacement."
+    },
+    {
+      "id": "stanford",
+      "label": "Stanford / ADP payroll",
+      "status": "verified",
+      "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf",
+      "asOf": "2026-10",
+      "checked": "2026-12-02",
+      "summary": "November release: October payroll employment in the sample fell 2.2% year over year for ages 22\u201334 and rose 0.4% for ages 35+. This pools occupations and does not establish AI causation."
+    },
+    {
+      "id": "bls",
+      "label": "BLS occupational outlook",
+      "status": "not_verified",
+      "source": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm",
+      "asOf": "2024\u20132034",
+      "checked": null,
+      "summary": "Previously reported 15.8% projected growth and 267,700 additional jobs. Long-term projection, not current hiring."
+    },
+    {
+      "id": "ny_warn",
+      "label": "New York WARN notices",
+      "status": "not_verified",
+      "source": "https://dol.ny.gov/warn-notices",
+      "asOf": null,
+      "checked": null,
+      "summary": "No new occupation-level tally verified; notices do not by themselves identify SWE roles or AI causation."
+    },
+    {
+      "id": "sec_company",
+      "label": "SEC filings / employer disclosures",
+      "status": "not_verified",
+      "source": "https://www.sec.gov/search-filings",
+      "asOf": null,
+      "checked": null,
+      "summary": "No new disclosure audit verified. Employer productivity or layoffs alone do not establish SWE replacement."
+    },
+    {
+      "id": "metr",
+      "label": "METR autonomy and AI R&D evidence",
+      "status": "verified",
+      "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "asOf": "2026-11-20",
+      "checked": "2026-12-02",
+      "summary": "November capability update finds rapid AI R&D-relevant capability growth and growing measurement difficulty. This is not a like-for-like update to the public task horizon or proof of autonomous production ownership."
+    },
+    {
+      "id": "coding_evaluations",
+      "label": "DeepSWE / Terminal-Bench",
+      "status": "not_verified",
+      "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.1",
+      "asOf": null,
+      "checked": null,
+      "summary": "No new comparable benchmark snapshot verified. Scores depend on benchmark version, harness and model."
+    }
+  ],
+  "fred": {
+    "software": {
+      "asOf": "2026-11-13",
+      "value": 81.71,
+      "windows": {
+        "14": {
+          "date": "2026-10-30",
+          "pct": 0.16
+        },
+        "28": {
+          "date": "2026-10-16",
+          "pct": 3.61
+        },
+        "84": {
+          "date": "2026-08-21",
+          "pct": 9.59
+        },
+        "365": {
+          "date": "2025-11-13",
+          "pct": 23.39
+        }
+      },
+      "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE"
+    },
+    "overall": {
+      "asOf": "2026-11-13",
+      "value": 106.23,
+      "windows": {
+        "14": {
+          "date": "2026-10-30",
+          "pct": 2.35
+        },
+        "28": {
+          "date": "2026-10-16",
+          "pct": 2.34
+        },
+        "84": {
+          "date": "2026-08-21",
+          "pct": 4.25
+        },
+        "365": {
+          "date": "2025-11-13",
+          "pct": 5.06
+        }
+      },
+      "source": "https://fred.stlouisfed.org/series/IHLIDXUS"
+    },
+    "it_operations": {
+      "asOf": "2026-11-13",
+      "value": 70.4,
+      "windows": {
+        "14": {
+          "date": "2026-10-30",
+          "pct": 1.54
+        },
+        "28": {
+          "date": "2026-10-16",
+          "pct": 2.79
+        },
+        "84": {
+          "date": "2026-08-21",
+          "pct": -0.67
+        },
+        "365": {
+          "date": "2025-11-13",
+          "pct": 9.99
+        }
+      },
+      "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPITOPHE"
+    }
+  },
+  "gap": {
+    "asOf": "2026-11-13",
+    "points": -24.53
+  },
+  "warnings": {}
+}

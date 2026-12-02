@@ -1,24 +1,52 @@
-name: SWE AI dashboard source audit
+name: SWE AI dashboard refresh
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 13 6,20 * *'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: swe-ai-refresh
+  cancel-in-progress: false
 jobs:
-  source-audit:
+  refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Collect and validate sources
+      - name: Test collection and publication
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Refresh and validate market evidence
         run: python scripts/market_refresh.py
-      - name: Preserve audit artifact even on incomplete refresh
-        if: always()
+      - name: Publish validated evidence and coverage to the dashboard
+        run: |
+          git add data/market-snapshots/latest-refresh.json data/market-snapshots/refresh-history
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh SWE / AI dashboard evidence'
+          git push origin HEAD:main
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)" || git merge-base --is-ancestor HEAD FETCH_HEAD
+      - name: Retain evidence on failure
+        if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: market-source-audit
-          path: data/market-snapshots/automated/*.json
-          if-no-files-found: warn
+          path: data/market-snapshots/latest-refresh.json
+          if-no-files-found: ignore
+      - name: Report coverage without claiming missing sources were refreshed
+        if: success()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          data = json.loads(Path("data/market-snapshots/latest-refresh.json").read_text())
+          status = 'Complete' if data['complete'] else 'Partial'
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+              out.write(f"## {status} market refresh ({data['checked']})\n\n")
+              for row in data['coverage']:
+                  out.write(f"- {row['label']}: {row['status'].replace('_', ' ')}\n")
+          PY
