@@ -1,8 +1,6 @@
-name: SWE AI dashboard refresh
+name: SWE AI dashboard manual recovery
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 13 6,20 * *'
 permissions:
   contents: write
 concurrency:

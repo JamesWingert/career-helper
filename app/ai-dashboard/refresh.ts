@@ -53,15 +53,6 @@ export async function loadRefreshReport(): Promise<Report> {
   }
 }
 
-export function nextScheduledRefresh(from = new Date()) {
-  const due = new Date(from);
-  due.setUTCHours(13, 17, 0, 0);
-  while (due <= from || ![6, 20].includes(due.getUTCDate())) {
-    due.setUTCDate(due.getUTCDate() + 1);
-  }
-  return due.toISOString().slice(0, 10);
-}
-
 export function signed(value: number | null | undefined, unit = "%") {
   return value == null ? "Unavailable" : `${value > 0 ? "+" : ""}${value.toFixed(2)}${unit}`;
 }
