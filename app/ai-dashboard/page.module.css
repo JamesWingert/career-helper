@@ -164,30 +164,3 @@
   .dataTable { min-width: 720px; }
   .compactTable { min-width: 0; }
 }
-
-.reviewStamp {
-  display: block;
-  font-size: 0.81rem;
-  margin: 0.65rem 0 0.25rem;
-}
-
-.evidenceDates {
-  display: grid;
-  gap: 0.2rem;
-  padding: 0;
-  margin: 0.65rem 0 0;
-  list-style: none;
-  font-size: 0.78rem;
-  overflow-wrap: anywhere;
-}
-
-.evidenceDates a { text-decoration: underline; text-underline-offset: 0.15em; }
-
-.historicalContext {
-  margin-top: 1.5rem;
-  padding: 1rem 1.25rem;
-  border: 1px solid currentColor;
-  border-radius: 0.75rem;
-}
-
-.historicalContext summary { cursor: pointer; font-weight: 650; }

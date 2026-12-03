@@ -1,4 +1,5 @@
 import bundled from "../../data/market-snapshots/latest-refresh.json";
+import tableLayouts from "../../data/market-snapshots/table-layouts.json";
 
 export type Observation = {
   value: number; asOf: string; source: string;
@@ -11,11 +12,14 @@ export type CoverageRow = {
 export type Review = {
   id: string; outcome: string; headline: string; summary: string; sources: string[];
 };
+export type CurrentTable = {
+  id: string; note: string; rows: { cells: string[]; source?: string | null; asOf?: string | null }[];
+};
 export type Report = {
   schema: number; checked: string; complete: boolean; coverage: CoverageRow[];
   fred: Record<string, Observation | undefined>;
   gap: { asOf: string; points: number } | null;
-  review: { date: string; items: Review[] };
+  review: { date: string; items: Review[]; tables: CurrentTable[] };
 };
 const local: Report = bundled;
 const sourceIds = new Set(local.coverage.map(({ id }) => id));
@@ -27,7 +31,7 @@ const link = (value: unknown): value is string => typeof value === "string" && /
 export function validReport(input: unknown): input is Report {
   if (!input || typeof input !== "object") return false;
   const p = input as Report;
-  if (p.schema !== 3 || !date(p.checked) || p.checked > new Date().toISOString().slice(0, 10) ||
+  if (p.schema !== 4 || !date(p.checked) || p.checked > new Date().toISOString().slice(0, 10) ||
       typeof p.complete !== "boolean" || !Array.isArray(p.coverage) || !p.fred ||
       typeof p.fred !== "object") return false;
   if (p.coverage.length !== sourceIds.size || new Set(p.coverage.map(row => row?.id)).size !== sourceIds.size ||
@@ -46,6 +50,18 @@ export function validReport(input: unknown): input is Report {
         Array.isArray(item.sources) && item.sources.length > 0 &&
         new Set(item.sources).size === item.sources.length && item.sources.every(id => sourceIds.has(id)) &&
         (item.id !== "swe_hiring" || (item.sources.length === 1 && item.sources[0] === "indeed_fred")))) return false;
+  const tables = review.tables;
+  if (!Array.isArray(tables) || tables.length !== tableLayouts.length ||
+      new Set(tables.map(t => t?.id)).size !== tableLayouts.length) return false;
+  for (const table of tables) {
+    const layout = tableLayouts.find(l => l.id === table?.id);
+    if (!layout || typeof table.note !== "string" || !table.note.trim() || table.note.length > 650 ||
+        !Array.isArray(table.rows) || table.rows.length > 100 ||
+        !table.rows.every(row => row && Array.isArray(row.cells) && row.cells.length === layout.columns.length &&
+          row.cells.every(cell => typeof cell === "string" && cell.trim() && cell.length <= 500) &&
+          (row.source == null || sourceIds.has(row.source)) &&
+          (row.asOf == null || (typeof row.asOf === "string" && row.asOf.trim() && row.asOf.length <= 45)))) return false;
+  }
   if (p.gap !== null && (!p.gap || !number(p.gap.points) || !date(p.gap.asOf))) return false;
   return Object.values(p.fred).every(o => o && number(o.value) && date(o.asOf) && link(o.source) &&
     o.windows && ["14", "28", "84", "365"].every(k => {

@@ -1,11 +1,11 @@
 # SWE / AI market review
 
-The existing biweekly Friday task is the sole scheduled publisher; GitHub Actions is manual recovery, not a second schedule. Evidence observation dates and review dates are different.
+One existing biweekly Friday task publishes the current board. The tables are replaced in place, with no separate archived tables or new per-run history files. Git retains earlier versions automatically.
 
-1. Update the source catalog (one row per required source). Keep observation dates when no new comparable value is verified.
-2. Run `python3 scripts/market_refresh.py --collect /tmp/swe-candidate.json`. This collects FRED and writes a draft without changing the public board.
-3. Use that draft to assess every card and detail tab in `reviewed-assessments.json`. Keep its ten IDs. Use `updated`, `unchanged`, or `insufficient_evidence` and explain why, referencing source IDs. Keep values, observations and interpretations distinct; never stamp an old assessment as reviewed without checking it.
-4. Run `python3 -m unittest discover -s scripts`, then `python3 scripts/market_refresh.py --from-candidate /tmp/swe-candidate.json`. The publisher rejects missing/duplicate outcomes, dated mismatches and missing evidence. Commit the source input, the assessment input, the latest report and its new immutable history record together. Do not delete historical snapshots.
-5. After Vercel publishes, run `python3 scripts/verify_market_board.py YYYY-MM-DD`. All six cards and all four tabs must render the same date. Separately report whether source coverage was partial.
+1. Review every required source in `reviewed-sources.json`. Keep observation dates distinct from the check date; use explicit missing/delayed statuses rather than inventing data.
+2. Run `python3 scripts/market_refresh.py --collect /tmp/swe-candidate.json` to obtain the unpublished input, including FRED.
+3. Update the ten outcomes and the current table rows in `reviewed-assessments.json` using the same evidence. Keep the IDs and column order defined by `table-layouts.json`; change data, not layout. Use an empty row set and explanatory note when there is no comparable reading. For the experience sample, put the explicit numeric minimum in the third cell.
+4. Run `python3 -m unittest discover -s scripts` and `python3 scripts/market_refresh.py --from-candidate /tmp/swe-candidate.json`. Both must pass. Commit the two reviewed inputs and the replaced `latest-refresh.json` together. Do not add dated copies or change the UI as part of a data refresh.
+5. After Vercel publishes, run `python3 scripts/verify_market_board.py YYYY-MM-DD` and check that current table values and unavailable states match the report.
 
-Pages read a single versioned snapshot. Dated tables and analyses not rerun are retained as historical context. Partial evidence is acceptable; a silently skipped review is not.
+Source coverage may be partial, but none of the cards, tabs, or current tables can be omitted from the bundle.

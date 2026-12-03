@@ -1,0 +1,10 @@
+[
+  {"id":"experience_sample","tab":"personal-risk","title":"NYC experience requirements","columns":["Employer","Role","Minimum experience","Compensation"]},
+  {"id":"seniority","tab":"personal-risk","title":"Experience and seniority signals","columns":["Measure","Latest reading","Interpretation"]},
+  {"id":"demand","tab":"labor-market","title":"NYC and tech-company demand","columns":["Series","Latest observation","Comparison"]},
+  {"id":"employment","tab":"labor-market","title":"Employment and worker flows","columns":["Series","Latest observation","What it measures"]},
+  {"id":"replacement_evidence","tab":"ai-replacement","title":"Experienced-engineer replacement evidence","columns":["Signal","Latest reading","What it shows"]},
+  {"id":"benchmarks","tab":"ai-replacement","title":"Autonomy and coding evaluations","columns":["Evaluation","Latest verified reading","Limitation"]},
+  {"id":"specialties","tab":"career-response","title":"Specialty demand and fit","columns":["Path","Current demand evidence","Planning implication"]},
+  {"id":"pivot","tab":"career-response","title":"Pivot threshold","columns":["Signal","Status","Current assessment"]}
+]

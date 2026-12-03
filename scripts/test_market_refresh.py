@@ -51,13 +51,15 @@ class RefreshTests(unittest.TestCase):
         return {"date": DAY.isoformat(), "items": [
             {"id": key, "outcome": "insufficient_evidence", "headline": "Result",
              "summary": "Evidence limitation.", "sources": ["indeed_fred"]}
-            for key in sorted(refresh.REVIEW_IDS)]}
+            for key in sorted(refresh.REVIEW_IDS)], "tables": [
+                {"id": key, "note": "No current evidence.", "rows": []}
+                for key in sorted(refresh.TABLE_LAYOUTS)]}
 
     def test_every_card_and_tab_has_a_current_outcome(self):
         candidate = refresh.make_report(DAY, CATALOG, fetch_series=rows)
         review = self.review()
         final = refresh.finalize(candidate, review, DAY)
-        self.assertEqual(final["schema"], 3)
+        self.assertEqual(final["schema"], 4)
         self.assertEqual(len(final["review"]["items"]), 10)
         self.assertFalse(final["complete"])  # Review complete does not imply source coverage complete.
         self.assertNotIn("review", candidate)
@@ -94,15 +96,24 @@ class RefreshTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Source coverage"):
             refresh.finalize(candidate, self.review(), DAY)
 
-    def test_snapshots_preserve_history(self):
+    def test_replaces_latest_without_adding_history(self):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)
-            a = dt.datetime(2026,12,2,tzinfo=dt.timezone.utc)
-            refresh.publish(directory, a, {"test": 1})
-            refresh.publish(directory, a, {"test": 1})
-            refresh.publish(directory, a.replace(second=1), {"test": 2})
-            self.assertEqual(len(list((directory / "refresh-history").glob("*.json"))), 2)
+            refresh.publish(directory, {"test": 1})
+            refresh.publish(directory, {"test": 2})
+            self.assertEqual([p.name for p in directory.iterdir()], ["latest-refresh.json"])
             self.assertEqual(json.loads((directory / "latest-refresh.json").read_text()), {"test": 2})
+
+    def test_required_table_and_validation(self):
+        candidate = refresh.make_report(DAY, CATALOG, fetch_series=rows)
+        review = self.review()
+        review["tables"].pop()
+        with self.assertRaisesRegex(ValueError, "Current tables"):
+            refresh.finalize(candidate, review, DAY)
+        review = self.review()
+        review["tables"][0]["rows"] = [{"cells": ["too short"]}]
+        with self.assertRaisesRegex(ValueError, "Invalid cells"):
+            refresh.finalize(candidate, review, DAY)
 
 
 if __name__ == "__main__":

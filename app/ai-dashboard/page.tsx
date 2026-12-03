@@ -1,8 +1,5 @@
-import { loadLatestSnapshot } from "../../lib/market-turso";
-import { dashboardData } from "./data";
 import styles from "./page.module.css";
 import { getReview, loadRefreshReport, signed } from "./refresh";
-import { EvidenceDates, HistoricalContext, ReviewDate } from "./ReviewPanel";
 
 export const dynamic = "force-dynamic";
 
@@ -17,17 +14,15 @@ function Nav() {
 }
 
 export default async function AiDashboardPage() {
-  const [d, report] = await Promise.all([loadLatestSnapshot(dashboardData), loadRefreshReport()]);
-  const o = d.overview;
+  const report = loadRefreshReport();
   const verified = report.coverage.filter(row => row.status === "verified").length;
-
-  const recommendation = getReview(report, "career-response");
+  const rec = getReview(report, "career-response");
   const scoreboard = [
     { id: "five_yoe", label: "~5 YOE risk", tone: "neutral" },
     { id: "swe_hiring", label: "SWE hiring", tone: "warning" },
     { id: "experienced_ai", label: "Experienced AI replacement", tone: "warning" },
     { id: "mid_level", label: "Mid-level demand", tone: "warning" },
-    { id: "senior", label: "Senior demand", tone: "neutral" },
+    { id: "senior", label: "Senior demand", tone: "up" },
     { id: "nyc_demand", label: "NYC SWE demand", tone: "neutral" },
   ];
   return <main className={styles.page}>
@@ -47,11 +42,13 @@ export default async function AiDashboardPage() {
 
     <section className={styles.readout}>
       <div>
-        <ReviewDate report={report} review={recommendation} />
-        <h2>{recommendation.headline}</h2>
-        <p>{recommendation.summary}</p>
+        <span>Recommendation · {report.review.date}</span>
+        <h2>{rec.headline}</h2>
+        <p>{rec.summary}</p>
       </div>
-      <p><a href="/ai-dashboard/career-response">See the career review</a></p>
+      <dl>
+        <div><dt>Pivot threshold</dt><dd><a href="/ai-dashboard/career-response#pivot">See current pivot signals</a></dd></div>
+      </dl>
     </section>
 
     <section className={styles.section}>
@@ -61,34 +58,31 @@ export default async function AiDashboardPage() {
           const review = getReview(report, item.id);
           const fred = report.fred.software;
           const value = item.id === "swe_hiring" ? (fred ? `${fred.value.toFixed(2)} index` : "Unavailable") : review.headline;
+          const date = item.id === "swe_hiring" && fred ? `Observed ${fred.asOf}. ` : "";
           return <article className={styles[item.tone]} key={item.id} data-review-item={item.id} data-review-date={report.review.date}>
-            <span>{item.label}</span><strong>{value}</strong>
-            <ReviewDate report={report} review={review} />
-            <p>{review.summary}</p>
-            <EvidenceDates report={report} review={review} />
+            <span>{item.label}</span><strong>{value}</strong><p>{date}{review.summary}</p>
           </article>;
         })}
       </div>
     </section>
 
     <section className={styles.section} aria-label="Refresh status">
-      <header className={styles.sectionHead}><div><span>REFRESH</span><h2>{report.complete ? "Complete source coverage" : "Partial source coverage"}</h2></div><p>All six cards and four tabs reviewed. {verified} of {report.coverage.length} source groups verified. <a href="/ai-dashboard/labor-market#refresh-coverage">See source coverage</a>.</p></header>
+      <header className={styles.sectionHead}><div><span>REFRESH</span><h2>{report.complete ? "Complete refresh" : "Partial refresh"}</h2></div><p>{verified} of {report.coverage.length} source groups verified. <a href="/ai-dashboard/labor-market#refresh-coverage">See source coverage</a>.</p></header>
       <div className={styles.signalStrip}>
         <article><span>Software postings · 2 weeks</span><strong>{signed(report.fred.software?.windows[14]?.pct)}</strong><p>Latest observation: {report.fred.software?.asOf ?? "unavailable"}</p></article>
         <article><span>Software gap vs all U.S. postings</span><strong>{signed(report.gap?.points, " pts")}</strong><p>Common observation: {report.gap?.asOf ?? "unavailable"}</p></article>
       </div>
     </section>
 
-    <HistoricalContext>
     <section className={styles.section}>
-      <header className={styles.sectionHead}><div><span>02</span><h2>Previous assessment notes</h2></div><p>As recorded on {d.updatedAt}; newer source readings are listed above.</p></header>
+      <header className={styles.sectionHead}><div><span>02</span><h2>What changed</h2></div><p>Latest review only.</p></header>
       <div className={styles.evidenceList}>
-        {o.changed.map((change, index) => <article className={styles.neutral} key={change}>
-          <div><span>{String(index + 1).padStart(2, "0")}</span><strong>{change}</strong></div>
+        {!report.review.items.some(row => row.outcome === "updated") && <p>No material changes verified in this review.</p>}
+        {report.review.items.filter(row => row.outcome === "updated").map((row, index) => <article className={styles.neutral} key={row.id}>
+          <div><span>{String(index + 1).padStart(2, "0")}</span><strong>{row.summary}</strong></div>
         </article>)}
       </div>
     </section>
-    </HistoricalContext>
 
   </main>;
 }

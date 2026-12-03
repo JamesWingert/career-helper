@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish a dated, source-level market report without overwriting history."""
+"""Publish one current market report; Git retains earlier versions."""
 import argparse
 import csv
 import datetime as dt
@@ -24,6 +24,7 @@ REVIEW_IDS = {
     "personal-risk", "labor-market", "ai-replacement", "career-response",
 }
 REVIEW_OUTCOMES = {"updated", "unchanged", "insufficient_evidence"}
+TABLE_LAYOUTS = {row["id"]: row for row in json.loads((DIR / "table-layouts.json").read_text())}
 
 
 def fetch(series):
@@ -157,20 +158,33 @@ def finalize(candidate, review, today):
     hiring = next(item for item in items if item["id"] == "swe_hiring")
     if hiring["sources"] != ["indeed_fred"]:
         raise ValueError("SWE hiring card must reference its underlying FRED series")
-    return {**candidate, "schema": 3, "review": review}
+    tables = review.get("tables", [])
+    require_ids(tables, set(TABLE_LAYOUTS), "Current tables")
+    for table in tables:
+        key = table["id"]
+        note, rows = table.get("note"), table.get("rows")
+        if not isinstance(note, str) or not note.strip() or len(note) > 650:
+            raise ValueError(f"Missing table context: {key}")
+        if not isinstance(rows, list) or len(rows) > 100:
+            raise ValueError(f"Invalid rows: {key}")
+        for row in rows:
+            cells, source, observed = row.get("cells"), row.get("source"), row.get("asOf")
+            if (not isinstance(cells, list) or len(cells) != len(TABLE_LAYOUTS[key]["columns"])
+                or not all(isinstance(cell, str) and cell.strip() and len(cell) <= 500 for cell in cells)):
+                raise ValueError(f"Invalid cells: {key}")
+            if source is not None and source not in REQUIRED_SOURCES:
+                raise ValueError(f"Unknown table source: {key}")
+            if observed is not None and (not isinstance(observed, str) or not observed.strip() or len(observed) > 45):
+                raise ValueError(f"Invalid observation date: {key}")
+    return {**candidate, "schema": 4, "review": review}
 
 
 
-def publish(directory, now, report):
-    history = directory / "refresh-history"
-    history.mkdir(exist_ok=True)
+def publish(directory, report):
     payload = json.dumps(report, indent=2) + "\n"
     latest = directory / "latest-refresh.json"
     if latest.exists() and latest.read_text() == payload:
         return
-    stamp = now.strftime("%Y-%m-%dT%H%M%S%fZ")
-    with (history / f"{stamp}.json").open("x") as saved:
-        saved.write(payload)
     pending = directory / ".latest-refresh.tmp"
     pending.write_text(payload)
     pending.replace(latest)
@@ -196,7 +210,7 @@ if __name__ == "__main__":
     else:
         review = json.loads((DIR / "reviewed-assessments.json").read_text())
         report = finalize(candidate, review, now.date())
-        publish(DIR, now, report)
+        publish(DIR, report)
         print(f"Reviewed all {len(review['items'])} surfaces; source coverage "
               f"{'complete' if report['complete'] else 'partial'}: " + ", ".join(
                   f"{row['id']}={row['status']}" for row in report['coverage']))

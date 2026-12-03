@@ -1,14 +1,93 @@
 [
-  {"id":"indeed_fred","label":"Indeed / FRED","source":"https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE","summary":"Automated daily-observation series for software, IT operations and all U.S. postings."},
-  {"id":"linkedin_nyc","label":"LinkedIn NYC SWE","source":"https://www.linkedin.com/jobs/search/?geoId=105080838&keywords=software%20engineer","asOf":"2026-08-28","summary":"Last comparable count: 4,000+. No new count for the same query was verified."},
-  {"id":"nyc_explicit_yoe","label":"NYC explicit experience requirements","source":"https://career-gameplan.vercel.app/ai-dashboard/personal-risk","asOf":"2026-08-28","summary":"Historical baseline: 9 postings from 8 employers. No comparable new sample; no directional inference."},
-  {"id":"trueup","label":"TrueUp engineering jobs","source":"https://partners.trueup.io/engineering/reports","asOf":"2026-11","checked":"2026-11-06","status":"verified","reviewDays":35,"summary":"November board snapshot: 65,351 engineering openings overall and 4,124 in NYC, essentially flat versus October."},
-  {"id":"lightcast_public","label":"Lightcast public evidence","source":"https://www.lightcast.io/","summary":"No comparable public series verified. Do not substitute vendor-wide counts for NYC SWE demand."},
-  {"id":"revelio","label":"Revelio labor statistics and AI tracker","source":"https://www.reveliolabs.com/public-labor-statistics","asOf":"2026-10","checked":"2026-11-06","status":"verified","reviewDays":35,"summary":"October release: 26,000 U.S. jobs added; active postings down 2.4%. This is a broad measure, not experienced-SWE displacement."},
-  {"id":"stanford","label":"Stanford / ADP payroll","source":"https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf","asOf":"2026-10","checked":"2026-12-02","status":"verified","reviewDays":30,"summary":"November release: October payroll employment in the sample fell 2.2% year over year for ages 22–34 and rose 0.4% for ages 35+. This pools occupations and does not establish AI causation."},
-  {"id":"bls","label":"BLS occupational outlook","source":"https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm","asOf":"2024–2034","summary":"Previously reported 15.8% projected growth and 267,700 additional jobs. Long-term projection, not current hiring."},
-  {"id":"ny_warn","label":"New York WARN notices","source":"https://dol.ny.gov/warn-notices","summary":"No new occupation-level tally verified; notices do not by themselves identify SWE roles or AI causation."},
-  {"id":"sec_company","label":"SEC filings / employer disclosures","source":"https://www.sec.gov/search-filings","summary":"No new disclosure audit verified. Employer productivity or layoffs alone do not establish SWE replacement."},
-  {"id":"metr","label":"METR autonomy and AI R&D evidence","source":"https://metr.org/blog/2026-11-20-q4-2026-capability-update/","asOf":"2026-11-20","checked":"2026-12-02","status":"verified","reviewDays":30,"summary":"November capability update finds rapid AI R&D-relevant capability growth and growing measurement difficulty. This is not a like-for-like update to the public task horizon or proof of autonomous production ownership."},
-  {"id":"coding_evaluations","label":"DeepSWE / Terminal-Bench","source":"https://www.tbench.ai/leaderboard/terminal-bench/2.1","summary":"No new comparable benchmark snapshot verified. Scores depend on benchmark version, harness and model."}
+  {
+    "id": "indeed_fred",
+    "label": "Indeed / FRED",
+    "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
+    "summary": "Automated daily-observation series for software, IT operations and all U.S. postings."
+  },
+  {
+    "id": "linkedin_nyc",
+    "label": "LinkedIn NYC SWE",
+    "source": "https://www.linkedin.com/jobs/search/?geoId=105080838&keywords=software%20engineer",
+    "asOf": "2026-08-28",
+    "summary": "No current count for the same NYC SWE query was verified."
+  },
+  {
+    "id": "nyc_explicit_yoe",
+    "label": "NYC explicit experience requirements",
+    "source": "https://career-gameplan.vercel.app/ai-dashboard/personal-risk",
+    "asOf": "2026-08-28",
+    "summary": "No comparable current sample was verified. Accessibility and experience-band counts are unavailable."
+  },
+  {
+    "id": "trueup",
+    "label": "TrueUp engineering jobs",
+    "source": "https://partners.trueup.io/engineering/reports",
+    "asOf": "2026-11",
+    "checked": "2026-11-06",
+    "status": "verified",
+    "reviewDays": 35,
+    "summary": "November board snapshot: 65,351 engineering openings overall and 4,124 in NYC, essentially flat versus October."
+  },
+  {
+    "id": "lightcast_public",
+    "label": "Lightcast public evidence",
+    "source": "https://www.lightcast.io/",
+    "summary": "No comparable public series verified. Do not substitute vendor-wide counts for NYC SWE demand."
+  },
+  {
+    "id": "revelio",
+    "label": "Revelio labor statistics and AI tracker",
+    "source": "https://www.reveliolabs.com/public-labor-statistics",
+    "asOf": "2026-10",
+    "checked": "2026-11-06",
+    "status": "verified",
+    "reviewDays": 35,
+    "summary": "October release: 26,000 U.S. jobs added; active postings down 2.4%. This is a broad measure, not experienced-SWE displacement."
+  },
+  {
+    "id": "stanford",
+    "label": "Stanford / ADP payroll",
+    "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf",
+    "asOf": "2026-10",
+    "checked": "2026-12-02",
+    "status": "verified",
+    "reviewDays": 30,
+    "summary": "November release: October payroll employment in the sample fell 2.2% year over year for ages 22–34 and rose 0.4% for ages 35+. This pools occupations and does not establish AI causation."
+  },
+  {
+    "id": "bls",
+    "label": "BLS occupational outlook",
+    "source": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm",
+    "asOf": "2024–2034",
+    "summary": "Previously reported 15.8% projected growth and 267,700 additional jobs. Long-term projection, not current hiring."
+  },
+  {
+    "id": "ny_warn",
+    "label": "New York WARN notices",
+    "source": "https://dol.ny.gov/warn-notices",
+    "summary": "No new occupation-level tally verified; notices do not by themselves identify SWE roles or AI causation."
+  },
+  {
+    "id": "sec_company",
+    "label": "SEC filings / employer disclosures",
+    "source": "https://www.sec.gov/search-filings",
+    "summary": "No new disclosure audit verified. Employer productivity or layoffs alone do not establish SWE replacement."
+  },
+  {
+    "id": "metr",
+    "label": "METR autonomy and AI R&D evidence",
+    "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "asOf": "2026-11-20",
+    "checked": "2026-12-02",
+    "status": "verified",
+    "reviewDays": 30,
+    "summary": "November capability update finds rapid AI R&D-relevant capability growth and growing measurement difficulty. This is not a like-for-like update to the public task horizon or proof of autonomous production ownership."
+  },
+  {
+    "id": "coding_evaluations",
+    "label": "DeepSWE / Terminal-Bench",
+    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.1",
+    "summary": "No new comparable benchmark snapshot verified. Scores depend on benchmark version, harness and model."
+  }
 ]
