@@ -10,7 +10,7 @@ const labels: Record<string, string> = {
 export function SourceCoverage({ report }: { report: Report }) {
   const verified = report.coverage.filter(row => row.status === "verified").length;
   return <section className={styles.section} id="refresh-coverage" aria-label="Refresh coverage">
-    <header className={styles.sectionHead}><div><span>REFRESH</span><h2>{report.complete ? "Complete refresh" : "Partial refresh"}</h2></div>
+    <header className={styles.sectionHead}><div><span>REFRESH</span><h2>{report.complete ? "Complete source coverage" : "Partial source coverage"}</h2></div>
       <p>{verified} of {report.coverage.length} source groups verified for this report. Missing or delayed evidence does not count as a fresh observation.</p></header>
     <div className={styles.tableWrap}><table className={styles.dataTable}>
       <thead><tr><th>Source</th><th>Status</th><th>Evidence date</th><th>Last reviewed</th><th>Reading</th></tr></thead>

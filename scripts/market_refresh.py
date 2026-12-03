@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Publish a dated, source-level market report without overwriting history."""
+import argparse
 import csv
 import datetime as dt
 import io
@@ -14,6 +15,15 @@ DIR = ROOT / "data" / "market-snapshots"
 SERIES = {"software": "IHLIDXUSTPSOFTDEVE", "overall": "IHLIDXUS", "it_operations": "IHLIDXUSTPITOPHE"}
 WINDOWS = (14, 28, 84, 365)
 FRED_MAX_AGE = 14
+REQUIRED_SOURCES = {
+    "indeed_fred", "linkedin_nyc", "nyc_explicit_yoe", "trueup", "lightcast_public",
+    "revelio", "stanford", "bls", "ny_warn", "sec_company", "metr", "coding_evaluations",
+}
+REVIEW_IDS = {
+    "five_yoe", "swe_hiring", "experienced_ai", "mid_level", "senior", "nyc_demand",
+    "personal-risk", "labor-market", "ai-replacement", "career-response",
+}
+REVIEW_OUTCOMES = {"updated", "unchanged", "insufficient_evidence"}
 
 
 def fetch(series):
@@ -114,6 +124,43 @@ def make_report(today, catalog, previous=None, fetch_series=fetch):
             "warnings": failures}
 
 
+def require_ids(rows, expected, label):
+    ids = [row.get("id") for row in rows]
+    if len(ids) != len(expected) or set(ids) != expected:
+        raise ValueError(f"{label} must contain every required ID exactly once")
+
+
+def finalize(candidate, review, today):
+    """Refuse to publish a new run date unless every card and tab was assessed."""
+    current = today.isoformat()
+    if candidate.get("schema") != 2 or candidate.get("checked") != current:
+        raise ValueError("Source draft must be collected on the review date")
+    coverage = candidate.get("coverage", [])
+    require_ids(coverage, REQUIRED_SOURCES, "Source coverage")
+    if candidate.get("complete") is not all(r.get("status") == "verified" for r in coverage):
+        raise ValueError("Source coverage and its completeness flag disagree")
+    if review.get("date") != current:
+        raise ValueError("Review date must match the source draft. Do not stamp old reviews as new.")
+    items = review.get("items", [])
+    require_ids(items, REVIEW_IDS, "Dashboard review")
+    for item in items:
+        key = item["id"]
+        if item.get("outcome") not in REVIEW_OUTCOMES:
+            raise ValueError(f"Missing review outcome: {key}")
+        for field, max_size in (("headline", 120), ("summary", 1400)):
+            value = item.get(field)
+            if not isinstance(value, str) or not value.strip() or len(value) > max_size:
+                raise ValueError(f"Invalid {field}: {key}")
+        sources = item.get("sources")
+        if not isinstance(sources, list) or not sources or not set(sources) <= REQUIRED_SOURCES or len(set(sources)) != len(sources):
+            raise ValueError(f"Missing, duplicate or unknown evidence sources: {key}")
+    hiring = next(item for item in items if item["id"] == "swe_hiring")
+    if hiring["sources"] != ["indeed_fred"]:
+        raise ValueError("SWE hiring card must reference its underlying FRED series")
+    return {**candidate, "schema": 3, "review": review}
+
+
+
 def publish(directory, now, report):
     history = directory / "refresh-history"
     history.mkdir(exist_ok=True)
@@ -130,10 +177,26 @@ def publish(directory, now, report):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--collect", type=Path, help="Write an unpublished source draft")
+    mode.add_argument("--from-candidate", type=Path, help="Publish the same source draft used for review")
+    args = parser.parse_args()
     now = dt.datetime.now(dt.timezone.utc)
-    catalog = json.loads((DIR / "reviewed-sources.json").read_text())
-    previous = DIR / "latest-refresh.json"
-    report = make_report(now.date(), catalog, json.loads(previous.read_text()) if previous.exists() else None)
-    publish(DIR, now, report)
-    print(f"{'Complete' if report['complete'] else 'Partial'} refresh: " + ", ".join(
-        f"{row['id']}={row['status']}" for row in report['coverage']))
+    if args.from_candidate:
+        candidate = json.loads(args.from_candidate.read_text())
+    else:
+        catalog = json.loads((DIR / "reviewed-sources.json").read_text())
+        require_ids(catalog, REQUIRED_SOURCES, "Source catalog")
+        previous = DIR / "latest-refresh.json"
+        candidate = make_report(now.date(), catalog, json.loads(previous.read_text()) if previous.exists() else None)
+    if args.collect:
+        args.collect.write_text(json.dumps(candidate, indent=2) + "\n")
+        print(f"Draft only: {args.collect}")
+    else:
+        review = json.loads((DIR / "reviewed-assessments.json").read_text())
+        report = finalize(candidate, review, now.date())
+        publish(DIR, now, report)
+        print(f"Reviewed all {len(review['items'])} surfaces; source coverage "
+              f"{'complete' if report['complete'] else 'partial'}: " + ", ".join(
+                  f"{row['id']}={row['status']}" for row in report['coverage']))

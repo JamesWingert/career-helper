@@ -1,6 +1,6 @@
 {
-  "schema": 2,
-  "checked": "2026-12-02",
+  "schema": 3,
+  "checked": "2026-12-03",
   "complete": false,
   "coverage": [
     {
@@ -9,7 +9,7 @@
       "status": "delayed",
       "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
       "asOf": "2026-11-13",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "summary": "Source checked; at least one series is over 14 days behind. Dates below are observation dates."
     },
     {
@@ -187,5 +187,124 @@
     "asOf": "2026-11-13",
     "points": -24.53
   },
-  "warnings": {}
+  "warnings": {},
+  "review": {
+    "date": "2026-12-03",
+    "items": [
+      {
+        "id": "five_yoe",
+        "outcome": "insufficient_evidence",
+        "headline": "Low\u2013Moderate \u00b7 prior rating",
+        "summary": "No new comparable NYC experience sample. The August nine-posting sample cannot tell us whether someone with five years of experience is harder to hire today.",
+        "sources": [
+          "nyc_explicit_yoe",
+          "stanford"
+        ]
+      },
+      {
+        "id": "swe_hiring",
+        "outcome": "unchanged",
+        "headline": "Software development postings",
+        "summary": "The latest available FRED observation was unchanged from the previous report. It is below the February 2020 baseline, but had risen over its four-week window. The source is delayed.",
+        "sources": [
+          "indeed_fred"
+        ]
+      },
+      {
+        "id": "experienced_ai",
+        "outcome": "unchanged",
+        "headline": "Yellow / watch",
+        "summary": "Newer METR research points to stronger capabilities, not measured replacement of experienced engineers. There is not enough corroborating headcount evidence to change the signal.",
+        "sources": [
+          "metr",
+          "stanford",
+          "sec_company"
+        ]
+      },
+      {
+        "id": "mid_level",
+        "outcome": "insufficient_evidence",
+        "headline": "Current direction unverified",
+        "summary": "Broad software postings and payroll by age are not direct measures of mid-level openings. No comparable new NYC experience sample or public seniority breakdown was verified.",
+        "sources": [
+          "nyc_explicit_yoe",
+          "lightcast_public",
+          "stanford"
+        ]
+      },
+      {
+        "id": "senior",
+        "outcome": "insufficient_evidence",
+        "headline": "Current direction unverified",
+        "summary": "Earlier evidence favored senior hiring at AI adopters. The latest payroll-by-age result is not a senior SWE hiring series, and no newer comparable seniority breakdown was verified.",
+        "sources": [
+          "revelio",
+          "stanford",
+          "lightcast_public"
+        ]
+      },
+      {
+        "id": "nyc_demand",
+        "outcome": "insufficient_evidence",
+        "headline": "NYC SWE trend unverified",
+        "summary": "LinkedIn last showed 4,000+ for the comparable SWE query in August. TrueUp found 4,124 NYC engineering jobs in November versus 4,134 in October. These are different measures.",
+        "sources": [
+          "linkedin_nyc",
+          "trueup",
+          "ny_warn"
+        ]
+      },
+      {
+        "id": "personal-risk",
+        "outcome": "insufficient_evidence",
+        "headline": "No current estimate for five-year NYC accessibility",
+        "summary": "Keep Low\u2013Moderate as the prior rating, not a fresh risk estimate. The August baseline found that five years met the stated minimum in six of nine postings. No comparable sample was verified for this review. The Stanford/ADP ages 22\u201334 result is broader than SWE and cannot fill that gap.",
+        "sources": [
+          "nyc_explicit_yoe",
+          "linkedin_nyc",
+          "stanford"
+        ]
+      },
+      {
+        "id": "labor-market",
+        "outcome": "unchanged",
+        "headline": "U.S. software postings were below baseline and rising through Nov 13",
+        "summary": "FRED was 81.71 for U.S. software development postings versus 106.23 overall, both on a February 2020 base of 100. The latest four-week software move was +3.61%, but the source had not posted data past Nov 13. TrueUp\u2019s November NYC engineering count was essentially flat; that does not establish a NYC SWE trend.",
+        "sources": [
+          "indeed_fred",
+          "trueup",
+          "linkedin_nyc",
+          "revelio",
+          "bls",
+          "ny_warn"
+        ]
+      },
+      {
+        "id": "ai-replacement",
+        "outcome": "unchanged",
+        "headline": "Yellow: stronger capability, no confirmed broad experienced-SWE replacement",
+        "summary": "METR\u2019s Nov 20 study shows AI R&D-relevant progress and harder measurement; it is not proof of reliable multi-day production ownership. Stanford/ADP\u2019s October payroll comparison pools occupations and does not establish AI causality. No comparable new employer-disclosure audit or coding benchmark was verified.",
+        "sources": [
+          "metr",
+          "stanford",
+          "revelio",
+          "sec_company",
+          "coding_evaluations"
+        ]
+      },
+      {
+        "id": "career-response",
+        "outcome": "unchanged",
+        "headline": "Stay in SWE; keep systems and infrastructure options open",
+        "summary": "This review did not establish sustained deterioration for 4\u201310 YOE, broad AI-driven displacement, reliable multi-day agent ownership, or a clearly stronger adjacent NYC path. Keep platform, distributed systems and AI infrastructure as options. The backup paths below are not a new ranking of job demand.",
+        "sources": [
+          "nyc_explicit_yoe",
+          "trueup",
+          "metr",
+          "sec_company",
+          "lightcast_public"
+        ]
+      }
+    ]
+  }
 }

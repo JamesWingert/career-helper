@@ -1,3 +1,4 @@
+import copy
 import datetime as dt
 import json
 from pathlib import Path
@@ -45,6 +46,53 @@ class RefreshTests(unittest.TestCase):
     def test_missing_baseline_and_zero(self):
         self.assertIsNone(refresh.trend([(DAY, 1)], 14))
         self.assertIsNone(refresh.trend([(DAY-dt.timedelta(days=14), 0), (DAY, 1)], 14))
+
+    def review(self):
+        return {"date": DAY.isoformat(), "items": [
+            {"id": key, "outcome": "insufficient_evidence", "headline": "Result",
+             "summary": "Evidence limitation.", "sources": ["indeed_fred"]}
+            for key in sorted(refresh.REVIEW_IDS)]}
+
+    def test_every_card_and_tab_has_a_current_outcome(self):
+        candidate = refresh.make_report(DAY, CATALOG, fetch_series=rows)
+        review = self.review()
+        final = refresh.finalize(candidate, review, DAY)
+        self.assertEqual(final["schema"], 3)
+        self.assertEqual(len(final["review"]["items"]), 10)
+        self.assertFalse(final["complete"])  # Review complete does not imply source coverage complete.
+        self.assertNotIn("review", candidate)
+
+    def test_missing_duplicate_and_blank_reviews_cannot_publish(self):
+        candidate = refresh.make_report(DAY, CATALOG, fetch_series=rows)
+        original = self.review()
+        for field, bad in [("outcome", "pending"), ("summary", "  "), ("sources", ["unknown"])]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                review = copy.deepcopy(original)
+                review["items"][0][field] = bad
+                refresh.finalize(candidate, review, DAY)
+        incomplete = self.review()
+        incomplete["items"].pop()
+        with self.assertRaises(ValueError):
+            refresh.finalize(candidate, incomplete, DAY)
+        duplicate = self.review()
+        duplicate["items"][0] = duplicate["items"][-1]
+        with self.assertRaises(ValueError):
+            refresh.finalize(candidate, duplicate, DAY)
+
+    def test_old_assessment_or_source_draft_cannot_be_redated(self):
+        candidate = refresh.make_report(DAY, CATALOG, fetch_series=rows)
+        tomorrow = DAY + dt.timedelta(days=1)
+        with self.assertRaisesRegex(ValueError, "Source draft"):
+            refresh.finalize(candidate, self.review(), tomorrow)
+        candidate["checked"] = tomorrow.isoformat()
+        with self.assertRaisesRegex(ValueError, "Review date"):
+            refresh.finalize(candidate, self.review(), tomorrow)
+
+    def test_missing_required_source_cannot_publish(self):
+        candidate = refresh.make_report(DAY, CATALOG, fetch_series=rows)
+        candidate["coverage"].pop()
+        with self.assertRaisesRegex(ValueError, "Source coverage"):
+            refresh.finalize(candidate, self.review(), DAY)
 
     def test_snapshots_preserve_history(self):
         with tempfile.TemporaryDirectory() as tmp:
