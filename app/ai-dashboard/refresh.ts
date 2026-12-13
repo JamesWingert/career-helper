@@ -31,7 +31,7 @@ const link = (value: unknown): value is string => typeof value === "string" && /
 export function validReport(input: unknown): input is Report {
   if (!input || typeof input !== "object") return false;
   const p = input as Report;
-  if (p.schema !== 4 || !date(p.checked) || p.checked > new Date().toISOString().slice(0, 10) ||
+  if (p.schema !== 5 || !date(p.checked) || p.checked > new Date().toISOString().slice(0, 10) ||
       typeof p.complete !== "boolean" || !Array.isArray(p.coverage) || !p.fred ||
       typeof p.fred !== "object") return false;
   if (p.coverage.length !== sourceIds.size || new Set(p.coverage.map(row => row?.id)).size !== sourceIds.size ||
