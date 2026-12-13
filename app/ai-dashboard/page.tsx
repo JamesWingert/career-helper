@@ -1,7 +1,5 @@
-import { loadLatestSnapshot } from "../../lib/market-turso";
-import { dashboardData } from "./data";
 import styles from "./page.module.css";
-import { loadRefreshReport, signed } from "./refresh";
+import { getReview, loadRefreshReport, signed } from "./refresh";
 
 export const dynamic = "force-dynamic";
 
@@ -16,17 +14,17 @@ function Nav() {
 }
 
 export default async function AiDashboardPage() {
-  const [d, report] = await Promise.all([loadLatestSnapshot(dashboardData), loadRefreshReport()]);
-  const o = d.overview;
+  const report = loadRefreshReport();
+  const recommendation = getReview(report, "career-response");
   const verified = report.coverage.filter(row => row.status === "verified").length;
 
   const scoreboard = [
-    { label: "~5 YOE risk", value: o.personalRisk, note: `${o.personalRiskTrend} · ${o.personalRiskConfidence} confidence`, tone: "neutral" },
-    { label: "SWE hiring", value: report.fred.software ? `${report.fred.software.value.toFixed(2)} index` : "Unavailable", note: report.fred.software ? `Observed ${report.fred.software.asOf} · February 2020 = 100` : "No verified observation in this refresh", tone: "warning" },
-    { label: "Experienced AI replacement", value: o.aiReplacement, note: o.aiReplacementTrend, tone: "warning" },
-    { label: "Mid-level demand", value: o.midLevel, note: "Specialization pressure is rising", tone: "warning" },
-    { label: "Senior demand", value: o.senior, note: "AI-adopter headcount data remain senior-favorable", tone: "up" },
-    { label: "NYC SWE demand", value: d.linkedin.countLabel, note: o.nycDemand, tone: "neutral" },
+    { label: "~5 YOE risk", value: getReview(report, "five_yoe").headline, note: getReview(report, "five_yoe").summary, tone: "neutral" },
+    { label: "SWE hiring", value: report.fred.software ? `${report.fred.software.value.toFixed(2)} index` : "Unavailable", note: `${getReview(report, "swe_hiring").summary} Observed ${report.fred.software?.asOf ?? "unavailable"}.`, tone: "warning" },
+    { label: "Experienced AI replacement", value: getReview(report, "experienced_ai").headline, note: getReview(report, "experienced_ai").summary, tone: "warning" },
+    { label: "Mid-level demand", value: getReview(report, "mid_level").headline, note: getReview(report, "mid_level").summary, tone: "warning" },
+    { label: "Senior demand", value: getReview(report, "senior").headline, note: getReview(report, "senior").summary, tone: "up" },
+    { label: "NYC SWE demand", value: getReview(report, "nyc_demand").headline, note: getReview(report, "nyc_demand").summary, tone: "neutral" },
   ];
 
   return <main className={styles.page}>
@@ -46,12 +44,12 @@ export default async function AiDashboardPage() {
 
     <section className={styles.readout}>
       <div>
-        <span>Last full assessment on the board · {d.updatedAt}</span>
-        <h2>{o.pivot}</h2>
-        <p>See the dated source readings below for evidence added since this assessment. A partial refresh does not reassess the career recommendation.</p>
+        <span>Current reviewed assessment · {report.review.date}</span>
+        <h2>{recommendation.headline}</h2>
+        <p>{recommendation.summary}</p>
       </div>
       <dl>
-        <div><dt>Pivot threshold</dt><dd>{o.pivotDistance}</dd></div>
+        <div><dt>Pivot threshold</dt><dd><a href="/ai-dashboard/career-response">Review the four conditions</a></dd></div>
       </dl>
     </section>
 
@@ -73,10 +71,11 @@ export default async function AiDashboardPage() {
     </section>
 
     <section className={styles.section}>
-      <header className={styles.sectionHead}><div><span>02</span><h2>Previous assessment notes</h2></div><p>As recorded on {d.updatedAt}; newer source readings are listed above.</p></header>
+      <header className={styles.sectionHead}><div><span>02</span><h2>What changed</h2></div><p>Reviewed {report.review.date}; only verified changes are listed.</p></header>
       <div className={styles.evidenceList}>
-        {o.changed.map((change, index) => <article className={styles.neutral} key={change}>
-          <div><span>{String(index + 1).padStart(2, "0")}</span><strong>{change}</strong></div>
+        {!report.review.items.some(x => x.outcome === "updated") && <p>No new confirmed changes in this review.</p>}
+        {report.review.items.filter(x => x.outcome === "updated").map((item, index) => <article className={styles.neutral} key={item.id}>
+          <div><span>{String(index + 1).padStart(2, "0")}</span><strong>{item.summary}</strong></div>
         </article>)}
       </div>
     </section>
