@@ -3,9 +3,9 @@
   "items": [
     {
       "id": "five_yoe",
-      "outcome": "insufficient_evidence",
-      "headline": "~5 YOE: current NYC risk unverified",
-      "summary": "No comparable December NYC job-description sample. The nine-posting August baseline does not provide a current accessibility rate. Personal risk direction is unknown.",
+      "outcome": "updated",
+      "headline": "NYC backend sample: 6 of 10 accessible at 5 YOE",
+      "summary": "Ten December NYC backend/platform postings with explicit minimum experience requirements were identified (10 employers). Six allow 5 YOE or less; median minimum is 5. This targeted convenience sample overrepresents senior/startup backend roles and cannot be compared to August's different sample or interpreted as a NYC-wide accessibility rate.",
       "sources": [
         "nyc_explicit_yoe",
         "stanford"
@@ -35,7 +35,7 @@
       "id": "mid_level",
       "outcome": "insufficient_evidence",
       "headline": "NYC mid-level direction unavailable",
-      "summary": "TrueUp combines entry and mid-level roles (45.1% of its November engineering listings). It does not publish explicit NYC minimum-YOE requirements in this report. No comparable December mid-level sample was verified.",
+      "summary": "The December backend posting sample includes several 3–5 YOE minimums but overrepresents startups and senior-titled roles. TrueUp combines entry+mid globally. No representative NYC mid-level demand trend is established.",
       "sources": [
         "nyc_explicit_yoe",
         "lightcast_public",
@@ -46,7 +46,7 @@
       "id": "senior",
       "outcome": "insufficient_evidence",
       "headline": "NYC senior direction unavailable",
-      "summary": "TrueUp's November global engineering board reports 36.5% senior and 14.0% senior++ positions. There is no comparable monthly NYC senior mix, so direction and experience inflation cannot be established.",
+      "summary": "The December targeted posting sample contains many senior titles; this reflects the backend/startup selection frame, not the overall NYC seniority mix. TrueUp November global engineering board has 36.5% senior and 14.0% senior++.",
       "sources": [
         "revelio",
         "stanford",
@@ -66,9 +66,9 @@
     },
     {
       "id": "personal-risk",
-      "outcome": "insufficient_evidence",
-      "headline": "No current five-year NYC accessibility estimate",
-      "summary": "No representative explicit-YOE sample was obtained for December. The August nine-posting sample remains historical context. Mid-level and senior experience bands cannot be classified for the current NYC market.",
+      "outcome": "updated",
+      "headline": "NYC explicit-YOE sample collected (n=10)",
+      "summary": "December backend-focused convenience sample across 10 NYC employers: 6 of 10 have minimum experience <=5 years; median minimum 5. The sample is useful for actual role examples, but selection bias and a changed frame prevent population-wide risk estimates or longitudinal experience-inflation claims.",
       "sources": [
         "nyc_explicit_yoe",
         "linkedin_nyc",
@@ -106,7 +106,7 @@
       "id": "career-response",
       "outcome": "unchanged",
       "headline": "Stay in SWE; maintain infrastructure options",
-      "summary": "The pivot criteria remain unproven: no repeated 4–10 YOE deterioration relative to controls, no corroborated experienced-SWE substitution, no reliable multi-day production autonomy evidence, and no validated stronger NYC adjacent market. Platform, distributed systems and AI infrastructure remain plausible skill extensions.",
+      "summary": "There are concrete December NYC backend, systems, fintech and AI-agent infrastructure openings with 3–6 YOE minimums, but the convenience sample does not establish a rising trend or a superior alternative labor market. Stay in SWE while tracking platform, distributed systems and AI infrastructure; pivot gates remain unmet.",
       "sources": [
         "nyc_explicit_yoe",
         "trueup",
@@ -119,36 +119,175 @@
   "tables": [
     {
       "id": "experience_sample",
-      "note": "No December comparable NYC job-description sample; no current YOE statistics. August 2026 historical sample (n=9) must not be used as current.",
-      "rows": []
-    },
-    {
-      "id": "seniority",
-      "note": "TrueUp November 2026 labels entry+mid together, not explicit minimum YOE; NYC 5-YOE accessibility and seniority trend remain unverified.",
+      "note": "Dec 13 NYC targeted backend/platform posting sample (10 distinct employers; job-description explicit minimums). Selection is opportunistic, biased toward senior/startup/backend listings, and not comparable with the Aug n=9 sample. Some salary ranges not verified. Each row retains its source URL.",
       "rows": [
         {
           "cells": [
-            "5-YOE accessibility",
-            "Unavailable",
-            "No current reproducible NYC explicit-YOE sample."
+            "Wiz",
+            "Expert Backend Engineer",
+            "6",
+            "$174k–$238k base"
           ],
           "source": "nyc_explicit_yoe",
-          "asOf": null
+          "asOf": "2026-12-13",
+          "url": "https://www.wiz.io/careers/job/4615213006/expert-backend-engineer",
+          "specialty": "Cloud security"
         },
         {
           "cells": [
-            "TrueUp entry and mid-level (combined)",
+            "Pyyne",
+            "Sr. Backend Engineer",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/Pyyne/042832fc-6f0e-4941-9ae8-f6828f5adf83",
+          "specialty": "Python / AI backend"
+        },
+        {
+          "cells": [
+            "Nolla Health",
+            "Backend Engineer",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/nollahealth/b9ad4268-c1ec-44da-85f5-614e37424994/",
+          "specialty": "Healthcare backend"
+        },
+        {
+          "cells": [
+            "Ellipsis Labs",
+            "Senior Backend Engineer",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/ellipsislabs/a6322c32-9142-4146-9429-bcf5cb52b3b7/",
+          "specialty": "Rust / systems"
+        },
+        {
+          "cells": [
+            "Valinor",
+            "Software Engineer, Backend (Platform)",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/valinor/c9f43ce2-33a3-4d6a-aee8-6d71cc9b8458",
+          "specialty": "Backend / platform"
+        },
+        {
+          "cells": [
+            "Monk",
+            "Member of Technical Staff: Backend",
+            "4",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/monk/bddeca0b-8868-4878-827e-6354139938a5",
+          "specialty": "Fintech backend"
+        },
+        {
+          "cells": [
+            "Imprint",
+            "Senior Backend Engineer",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/imprint/95d1064b-d5a8-4f2a-b94b-ae15eaf88351/",
+          "specialty": "Fintech backend"
+        },
+        {
+          "cells": [
+            "DualEntry",
+            "Senior Backend Engineer (NYC)",
+            "5",
+            "$200k–$330k base"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/dualentry/d1d22fef-d704-4141-a08e-94ccfc4be1e5",
+          "specialty": "Accounting / backend"
+        },
+        {
+          "cells": [
+            "Clera",
+            "Founding Backend Engineer",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/clera/ead70504-5034-4724-81e8-dd66f85ade4b",
+          "specialty": "AI agent infrastructure"
+        },
+        {
+          "cells": [
+            "Justworks",
+            "Senior Software Engineer, Backend",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://secondsummit.ai/job-details/software-engineering/new-york/new-york/justworks-senior-software-engineer-backend-a2ab3c/",
+          "specialty": "Payroll / backend"
+        }
+      ]
+    },
+    {
+      "id": "seniority",
+      "note": "Dec 13 backend-specific convenience sample; 6/10 minimum YOE <=5, median minimum 5, 10 employers. These are sample descriptive statistics, not representative NYC rates or change since August.",
+      "rows": [
+        {
+          "cells": [
+            "5-YOE minimum requirement met (sample only)",
+            "6/10 (60%)",
+            "Backend/startup search-biased convenience sample; not representative NYC accessibility."
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13"
+        },
+        {
+          "cells": [
+            "Explicit min YOE: median",
+            "5 years",
+            "Range 3–6; 0–2: 0, 3–4: 4, 5–6: 6, 7–9: 0, 10+: 0."
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13"
+        },
+        {
+          "cells": [
+            "Employer breadth",
+            "10 employers",
+            "One posting per employer, mostly backend/startups."
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13"
+        },
+        {
+          "cells": [
+            "TrueUp entry+mid (global engineering)",
             "29,301 (45.1%)",
-            "November 2026 global engineering listings, not NYC YOE."
+            "Nov 2026 global postings, labels not explicit YOE."
           ],
           "source": "trueup",
           "asOf": "2026-11"
         },
         {
           "cells": [
-            "TrueUp senior and senior++",
-            "23,749 (36.5%) + 9,117 (14.0%)",
-            "November 2026 global engineering listings; seniority labels are not YOE."
+            "TrueUp senior / senior++",
+            "23,749 (36.5%) / 9,117 (14.0%)",
+            "Nov 2026 global engineering, not NYC YOE."
           ],
           "source": "trueup",
           "asOf": "2026-11"
@@ -157,7 +296,7 @@
     },
     {
       "id": "demand",
-      "note": "TrueUp November 2026 remains the latest visible report; the exact public LinkedIn NYC SWE count was not reproducible Dec 13.",
+      "note": "TrueUp Nov 2026 global engineering board; NYC count 4,124. LinkedIn identical-query Dec count remains inaccessible. NYC sample is descriptive, not a population-wide posting count.",
       "rows": [
         {
           "cells": [

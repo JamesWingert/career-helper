@@ -22,10 +22,11 @@
     "id": "nyc_explicit_yoe",
     "label": "NYC explicit experience requirements",
     "source": "https://career-gameplan.vercel.app/ai-dashboard/personal-risk",
-    "asOf": "2026-08-28",
-    "summary": "No reproducible December NYC posting-description sample collected. The former 9-posting August baseline cannot support a current accessibility rate or experience-inflation trend.",
+    "asOf": "2026-12-13",
+    "summary": "New opportunistic NYC backend-focused sample: 10 distinct employers, explicit minimum YOE verified in indexed company postings/one job-board mirror; 6/10 satisfy <=5 years, median minimum 5 years. Strong senior/startup keyword and indexing bias: not a representative NYC employment risk estimate and not comparable with August sample. Search URLs retained on each row.",
     "checked": "2026-12-13",
-    "status": "not_verified"
+    "status": "verified",
+    "reviewDays": 14
   },
   {
     "id": "trueup",
