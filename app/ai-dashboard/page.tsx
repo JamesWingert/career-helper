@@ -18,14 +18,18 @@ export default async function AiDashboardPage() {
   const recommendation = getReview(report, "career-response");
   const excerpt = (s: string, n = 170) => { const first = s.split(/(?<=[.!?])\s+/)[0] || s; return first.length <= n ? first : first.slice(0, n - 1).trimEnd() + "…"; };
   const verified = report.coverage.filter(row => row.status === "verified").length;
+  const sample = report.review.tables.find(t => t.id === "experience_sample")?.rows ?? [];
+  const nycDemand = report.review.tables.find(t => t.id === "demand")?.rows.find(r => r.cells[0].includes("TrueUp NYC"));
+  const mid = getReview(report, "mid_level");
+  const senior = getReview(report, "senior");
 
   const scoreboard = [
-    { label: "~5 YOE risk", value: "Sample only", note: "10 NYC backend roles · Dec 13", tone: "neutral" },
+    { label: "~5 YOE risk", value: sample.length ? `${sample.length} sampled` : "Unavailable", note: sample.length ? `NYC backend · ${sample[0].asOf ?? report.review.date}` : "No new NYC sample", tone: "neutral" },
     { label: "SWE postings", value: report.fred.software?.value.toFixed(2) ?? "—", note: `FRED · ${report.fred.software?.asOf ?? "unavailable"}`, tone: "warning" },
-    { label: "AI replacement", value: "Yellow", note: "Experienced-SWE displacement unconfirmed", tone: "warning" },
-    { label: "Mid-level", value: "Unclear", note: "No comparable NYC trend", tone: "neutral" },
-    { label: "Senior", value: "Unclear", note: "No comparable NYC trend", tone: "neutral" },
-    { label: "NYC engineering", value: "4,124", note: "TrueUp · Nov 2026 · engineering roles", tone: "neutral" },
+    { label: "AI replacement", value: getReview(report, "experienced_ai").headline.split(" / ")[0], note: "Experienced-SWE evidence", tone: "warning" },
+    { label: "Mid-level", value: mid.outcome === "insufficient_evidence" ? "Unclear" : excerpt(mid.headline, 28), note: "NYC hiring", tone: "neutral" },
+    { label: "Senior", value: senior.outcome === "insufficient_evidence" ? "Unclear" : excerpt(senior.headline, 28), note: "NYC hiring", tone: "neutral" },
+    { label: "NYC engineering", value: nycDemand?.cells[1]?.split(" ")[0] ?? "—", note: `TrueUp · ${nycDemand?.asOf ?? "date unavailable"} · engineering`, tone: "neutral" },
   ];
   return <main className={styles.page}>
     <header className={styles.top}>
