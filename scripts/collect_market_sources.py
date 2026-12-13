@@ -146,6 +146,8 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     date = dt.datetime.now(dt.timezone.utc).date()
     fred = collect_fred(date)
+    if len(fred["series"]) != len(FRED):
+        raise SystemExit("FRED collection incomplete; preserving prior source cache: " + str(fred["failures"]))
     jobs = summarize_jobs(collect_jobs(), date.isoformat())
     (args.out / "fred-history.json").write_text(json.dumps(fred, indent=2)+"\n")
     (args.out / "nyc-ats-sample.json").write_text(json.dumps(jobs, indent=2)+"\n")

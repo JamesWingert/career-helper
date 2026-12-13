@@ -1,6 +1,11 @@
 name: SWE market source collection (no dashboard publishing)
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - scripts/collect_market_sources.py
+      - scripts/test_collect_market_sources.py
+      - .github/workflows/swe-market-sources.yml
   schedule:
     - cron: "15 10 * * 5"
 permissions:
