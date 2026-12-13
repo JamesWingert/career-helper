@@ -89,7 +89,7 @@ def make_report(today, catalog, previous=None, fetch_series=fetch):
         as_of = item.get("asOf")
         status = item.get("status", "not_verified")
         if status == "verified":
-            age = (today - dt.date.fromisoformat(checked)).days
+            age = (today - dt.date.fromisoformat(checked)).days if checked and item.get("reviewDays") else 10**6
             status = "verified" if 0 <= age <= item["reviewDays"] else "carried_forward"
         summary = item["summary"]
         if item["id"] == "indeed_fred":
@@ -176,7 +176,7 @@ def finalize(candidate, review, today):
                 raise ValueError(f"Unknown table source: {key}")
             if observed is not None and (not isinstance(observed, str) or not observed.strip() or len(observed) > 45):
                 raise ValueError(f"Invalid observation date: {key}")
-    return {**candidate, "schema": 4, "review": review}
+    return {**candidate, "schema": 5, "review": review}
 
 
 
