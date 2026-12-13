@@ -1,0 +1,635 @@
+{
+  "collected": "2026-12-13",
+  "status": "sample_only",
+  "method": "Stable named employer ATS panel; title and NYC location filters; explicit minimum-YOE regex; conditional on public board availability. Not representative of all NYC SWE vacancies.",
+  "boardsSucceeded": 19,
+  "boardsFailed": 1,
+  "sampleSize": 59,
+  "employers": 11,
+  "fiveYoeAccessible": 38,
+  "fiveYoeSharePct": 64.4,
+  "medianMinYoe": 5.0,
+  "bands": {
+    "0-2": 3,
+    "3-4": 14,
+    "5-6": 29,
+    "7-9": 3,
+    "10+": 10
+  },
+  "rows": [
+    {
+      "id": "ashby:clera:276e2cd0-c637-4cb4-b217-2cd6b50c80ec",
+      "employer": "Clera",
+      "role": "Founding Backend Engineer",
+      "location": "New York City",
+      "minYoe": 10,
+      "url": "https://jobs.ashbyhq.com/Clera/276e2cd0-c637-4cb4-b217-2cd6b50c80ec",
+      "board": "ashby:clera",
+      "atsUpdatedAt": "2026-12-12T17:26:14.428+00:00"
+    },
+    {
+      "id": "ashby:ellipsislabs:0664c1db-ef07-44fc-947e-fda5a2948ee9",
+      "employer": "Ellipsis Labs",
+      "role": "Quantitative Developer - Risk",
+      "location": "New York, New York",
+      "minYoe": 3,
+      "url": "https://jobs.ashbyhq.com/ellipsislabs/0664c1db-ef07-44fc-947e-fda5a2948ee9",
+      "board": "ashby:ellipsislabs",
+      "atsUpdatedAt": "2026-08-19T20:43:00.620+00:00"
+    },
+    {
+      "id": "ashby:ellipsislabs:53f2b34d-2c98-4a88-9da1-aa1230746377",
+      "employer": "Ellipsis Labs",
+      "role": "Staff Infrastructure Engineer",
+      "location": "New York, New York",
+      "minYoe": 3,
+      "url": "https://jobs.ashbyhq.com/ellipsislabs/53f2b34d-2c98-4a88-9da1-aa1230746377",
+      "board": "ashby:ellipsislabs",
+      "atsUpdatedAt": "2024-01-11T22:34:42.191+00:00"
+    },
+    {
+      "id": "ashby:ellipsislabs:a6322c32-9142-4146-9429-bcf5cb52b3b7",
+      "employer": "Ellipsis Labs",
+      "role": "Senior Backend Engineer",
+      "location": "New York, New York",
+      "minYoe": 3,
+      "url": "https://jobs.ashbyhq.com/ellipsislabs/a6322c32-9142-4146-9429-bcf5cb52b3b7",
+      "board": "ashby:ellipsislabs",
+      "atsUpdatedAt": "2024-02-20T21:24:40.138+00:00"
+    },
+    {
+      "id": "ashby:imprint:95d1064b-d5a8-4f2a-b94b-ae15eaf88351",
+      "employer": "Imprint",
+      "role": "Senior Backend Engineer",
+      "location": "New York City",
+      "minYoe": 6,
+      "url": "https://jobs.ashbyhq.com/imprint/95d1064b-d5a8-4f2a-b94b-ae15eaf88351",
+      "board": "ashby:imprint",
+      "atsUpdatedAt": "2026-12-09T03:21:03.634+00:00"
+    },
+    {
+      "id": "ashby:valinor:c9f43ce2-33a3-4d6a-aee8-6d71cc9b8458",
+      "employer": "Valinor",
+      "role": "Software Engineer, Backend (Platform)",
+      "location": "New York, NY",
+      "minYoe": 6,
+      "url": "https://jobs.ashbyhq.com/valinor/c9f43ce2-33a3-4d6a-aee8-6d71cc9b8458",
+      "board": "ashby:valinor",
+      "atsUpdatedAt": "2026-10-13T21:45:59.203+00:00"
+    },
+    {
+      "id": "greenhouse:asana:7964388",
+      "employer": "Asana",
+      "role": "Staff Software Engineer, AI Developer Tooling",
+      "location": "New York City",
+      "minYoe": 3,
+      "url": "https://www.asana.com/jobs/apply/7964388?gh_jid=7964388",
+      "board": "greenhouse:asana",
+      "atsUpdatedAt": "2026-12-03T12:15:56-05:00"
+    },
+    {
+      "id": "greenhouse:asana:8212172",
+      "employer": "Asana",
+      "role": "Senior Staff Software Engineer, Developer Productivity",
+      "location": "New York City",
+      "minYoe": 10,
+      "url": "https://www.asana.com/jobs/apply/8212172?gh_jid=8212172",
+      "board": "greenhouse:asana",
+      "atsUpdatedAt": "2026-12-09T16:19:32-05:00"
+    },
+    {
+      "id": "greenhouse:datadog:3851927",
+      "employer": "Datadog",
+      "role": "Senior Software Engineer - Distributed Systems",
+      "location": "Boston, Massachusetts, USA; New York, New York, USA",
+      "minYoe": 6,
+      "url": "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927",
+      "board": "greenhouse:datadog",
+      "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+    },
+    {
+      "id": "greenhouse:datadog:3851935",
+      "employer": "Datadog",
+      "role": "Senior Software Engineer ",
+      "location": "Boston, Massachusetts, USA; New York, New York, USA",
+      "minYoe": 6,
+      "url": "https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935",
+      "board": "greenhouse:datadog",
+      "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+    },
+    {
+      "id": "greenhouse:datadog:8139662",
+      "employer": "Datadog",
+      "role": "Developer Advocate - Service Management",
+      "location": "California, USA, Remote; New York, USA, Remote",
+      "minYoe": 5,
+      "url": "https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662",
+      "board": "greenhouse:datadog",
+      "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+    },
+    {
+      "id": "greenhouse:datadog:8202699",
+      "employer": "Datadog",
+      "role": "Staff Software Engineer - Frontend",
+      "location": "New York, New York, USA",
+      "minYoe": 10,
+      "url": "https://careers.datadoghq.com/detail/8202699/?gh_jid=8202699",
+      "board": "greenhouse:datadog",
+      "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+    },
+    {
+      "id": "greenhouse:datadog:8418089",
+      "employer": "Datadog",
+      "role": "Senior Developer Advocate, OpenTelemetry",
+      "location": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
+      "minYoe": 10,
+      "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089",
+      "board": "greenhouse:datadog",
+      "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+    },
+    {
+      "id": "greenhouse:figma:5551532004",
+      "employer": "Figma",
+      "role": "Software Engineer - Machine Learning",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/figma/jobs/5551532004?gh_jid=5551532004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+    },
+    {
+      "id": "greenhouse:figma:5551686004",
+      "employer": "Figma",
+      "role": "Software Engineer - Data Infrastructure",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+    },
+    {
+      "id": "greenhouse:figma:5551730004",
+      "employer": "Figma",
+      "role": "Software Engineer - AI Product",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/figma/jobs/5551730004?gh_jid=5551730004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+    },
+    {
+      "id": "greenhouse:figma:5552530004",
+      "employer": "Figma",
+      "role": "Software Engineer - C++",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 4,
+      "url": "https://boards.greenhouse.io/figma/jobs/5552530004?gh_jid=5552530004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+    },
+    {
+      "id": "greenhouse:figma:5552549004",
+      "employer": "Figma",
+      "role": "Software Engineer - Distributed Systems",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+    },
+    {
+      "id": "greenhouse:figma:5691886004",
+      "employer": "Figma",
+      "role": "Software Engineer - AI Platforms",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/figma/jobs/5691886004?gh_jid=5691886004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+    },
+    {
+      "id": "greenhouse:figma:5790627004",
+      "employer": "Figma",
+      "role": "Software Engineer - Developer Experience",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-11-18T05:27:14-05:00"
+    },
+    {
+      "id": "greenhouse:figma:6242561004",
+      "employer": "Figma",
+      "role": "Software Engineer - Application Platform",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004",
+      "board": "greenhouse:figma",
+      "atsUpdatedAt": "2026-11-06T12:11:16-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:7727910",
+      "employer": "MongoDB",
+      "role": "Senior Software Engineer, Deployments",
+      "location": "Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC",
+      "minYoe": 6,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7727910",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:7870876",
+      "employer": "MongoDB",
+      "role": "Senior Software Engineer, Query Optimization",
+      "location": "Austin; New York City; United States",
+      "minYoe": 5,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7870876",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-12T04:10:26-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:7947560",
+      "employer": "MongoDB",
+      "role": "Senior Software Engineer, Storage Layer Services",
+      "location": "New York City; United States",
+      "minYoe": 5,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7947560",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8089859",
+      "employer": "MongoDB",
+      "role": "Software Engineer 3, Atlas Clusters Platform",
+      "location": "New York City",
+      "minYoe": 3,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8140620",
+      "employer": "MongoDB",
+      "role": "Senior Software Engineer, Identity & Access Management (FedRamp)",
+      "location": "Austin; Boston; Chicago; New York City; Palo Alto; Philadelphia; San Francisco",
+      "minYoe": 5,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8274032",
+      "employer": "MongoDB",
+      "role": "Principal Software Engineer, Security",
+      "location": "New York City; Seattle; United States",
+      "minYoe": 12,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8274032",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8351199",
+      "employer": "MongoDB",
+      "role": "Software Engineer 3, Atlas Clusters Platform",
+      "location": "New York City",
+      "minYoe": 3,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8352433",
+      "employer": "MongoDB",
+      "role": "Senior Software Engineer, Database Integration & Observability",
+      "location": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
+      "minYoe": 5,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8366703",
+      "employer": "MongoDB",
+      "role": "Software Engineer 3, Atlas Agent Engine",
+      "location": "New York City",
+      "minYoe": 3,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8367902",
+      "employer": "MongoDB",
+      "role": "Software Engineer 3, Atlas Clusters Workload Management",
+      "location": "New York City",
+      "minYoe": 3,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8397699",
+      "employer": "MongoDB",
+      "role": "Senior Software Engineer, Cloud Payments",
+      "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
+      "minYoe": 6,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8435729",
+      "employer": "MongoDB",
+      "role": "Software Engineer 3, Billing Platform",
+      "location": "New York City",
+      "minYoe": 3,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-09T10:12:04-05:00"
+    },
+    {
+      "id": "greenhouse:mongodb:8463005",
+      "employer": "MongoDB",
+      "role": "Senior Software Engineer, Atlas Clusters Platform",
+      "location": "New York City",
+      "minYoe": 6,
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8463005",
+      "board": "greenhouse:mongodb",
+      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:7263592",
+      "employer": "Robinhood",
+      "role": "Software Engineer, Backend",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 2,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-16T13:05:32-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:7264931",
+      "employer": "Robinhood",
+      "role": "Senior Software Engineer, Backend",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7264931?t=gh_src=&gh_jid=7264931",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-10-02T18:49:14-04:00"
+    },
+    {
+      "id": "greenhouse:robinhood:7489950",
+      "employer": "Robinhood",
+      "role": "Staff Software Engineer, Web3",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 10,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-12T11:46:59-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8008723",
+      "employer": "Robinhood",
+      "role": "Full Stack Software Engineer, Credit Cards & Banking",
+      "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+      "minYoe": 3,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-23T20:02:20-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8189867",
+      "employer": "Robinhood",
+      "role": "Senior Staff Software Engineer, Developer Infrastructure",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 10,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8189867?t=gh_src=&gh_jid=8189867",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-10-30T15:03:25-04:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8255840",
+      "employer": "Robinhood",
+      "role": "Senior Software Engineer, Web3 Backend",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-09T09:45:20-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8258305",
+      "employer": "Robinhood",
+      "role": "Software Engineer, Web3 Backend",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 2,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-09T09:45:40-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8333757",
+      "employer": "Robinhood",
+      "role": "Staff Backend Software Engineer, Government Products",
+      "location": "New York, NY",
+      "minYoe": 8,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8333757?t=gh_src=&gh_jid=8333757",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-12-03T14:26:34-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8355584",
+      "employer": "Robinhood",
+      "role": "Senior Software Engineer, Full Stack, Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355584?t=gh_src=&gh_jid=8355584",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-25T15:43:06-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8355591",
+      "employer": "Robinhood",
+      "role": "Software Engineer, Full Stack, Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 4,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-12-13T03:05:29-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8384669",
+      "employer": "Robinhood",
+      "role": "Senior Software Engineer,  Government Products ",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-16T13:38:51-05:00"
+    },
+    {
+      "id": "greenhouse:robinhood:8385931",
+      "employer": "Robinhood",
+      "role": "Software Engineer, Backend - Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 2,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-11-23T12:07:05-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:7462961",
+      "employer": "Stripe",
+      "role": "Infrastructure Engineer, Privy",
+      "location": "New York",
+      "minYoe": 8,
+      "url": "https://stripe.com/jobs/search?gh_jid=7462961",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-11-19T12:12:20-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:7982720",
+      "employer": "Stripe",
+      "role": "Software Engineer, Secure Devices",
+      "location": "New York, New York ",
+      "minYoe": 4,
+      "url": "https://stripe.com/jobs/search?gh_jid=7982720",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-11-25T14:18:42-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:8127182",
+      "employer": "Stripe",
+      "role": "Software Engineer, Revenue and Financial Automation",
+      "location": "San Francisco, New York City, Seattle, Chicago, US-Remote",
+      "minYoe": 12,
+      "url": "https://stripe.com/jobs/search?gh_jid=8127182",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-11-19T12:12:23-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:8131144",
+      "employer": "Stripe",
+      "role": "Backend Engineer, Link",
+      "location": "NYC, Sea, SF, Tor",
+      "minYoe": 10,
+      "url": "https://stripe.com/jobs/search?gh_jid=8131144",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-11-19T12:12:18-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:8257354",
+      "employer": "Stripe",
+      "role": "Staff Full Stack Software Engineer, Link - Consumer Preference",
+      "location": "San Francisco, NYC, Seattle",
+      "minYoe": 8,
+      "url": "https://stripe.com/jobs/search?gh_jid=8257354",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-11-19T12:12:23-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:8318506",
+      "employer": "Stripe",
+      "role": "Software Engineer, Terminal Developer Productivity",
+      "location": "US - San Francisco, Seattle, New York City",
+      "minYoe": 6,
+      "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-12-08T17:29:44-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:8477185",
+      "employer": "Stripe",
+      "role": "Staff Software Engineer, Core Infrastructure",
+      "location": "Seattle, San Francisco, New York",
+      "minYoe": 10,
+      "url": "https://stripe.com/jobs/search?gh_jid=8477185",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-12-11T13:02:22-05:00"
+    },
+    {
+      "id": "greenhouse:vercel:5179639004",
+      "employer": "Vercel",
+      "role": "Software Engineer, CDN",
+      "location": "Hybrid - San Francisco, New York City",
+      "minYoe": 5,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5179639004",
+      "board": "greenhouse:vercel",
+      "atsUpdatedAt": "2026-12-09T12:25:00-05:00"
+    },
+    {
+      "id": "greenhouse:vercel:5649459004",
+      "employer": "Vercel",
+      "role": "Software Engineer, Trust & Safety",
+      "location": "Hybrid - San Francisco, New York City",
+      "minYoe": 5,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
+      "board": "greenhouse:vercel",
+      "atsUpdatedAt": "2026-12-09T12:25:01-05:00"
+    },
+    {
+      "id": "greenhouse:vercel:5732855004",
+      "employer": "Vercel",
+      "role": "Software Engineer, Website",
+      "location": "Hybrid - New York City",
+      "minYoe": 5,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5732855004",
+      "board": "greenhouse:vercel",
+      "atsUpdatedAt": "2026-12-09T12:25:01-05:00"
+    },
+    {
+      "id": "greenhouse:vercel:6137958004",
+      "employer": "Vercel",
+      "role": "Software Engineer - Next.js",
+      "location": "Hybrid - San Francisco, New York City",
+      "minYoe": 5,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6137958004",
+      "board": "greenhouse:vercel",
+      "atsUpdatedAt": "2026-12-09T12:25:03-05:00"
+    },
+    {
+      "id": "greenhouse:vercel:6195153004",
+      "employer": "Vercel",
+      "role": "Software Engineer, Backend",
+      "location": "Hybrid - San Francisco, New York City",
+      "minYoe": 5,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
+      "board": "greenhouse:vercel",
+      "atsUpdatedAt": "2026-12-09T12:25:03-05:00"
+    },
+    {
+      "id": "greenhouse:vercel:6199608004",
+      "employer": "Vercel",
+      "role": "Software Engineer, Agentic Infrastructure",
+      "location": "Hybrid - San Francisco, New York City",
+      "minYoe": 3,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6199608004",
+      "board": "greenhouse:vercel",
+      "atsUpdatedAt": "2026-12-09T12:25:00-05:00"
+    }
+  ],
+  "failures": {
+    "greenhouse:plaid": "HTTP Error 404: Not Found"
+  },
+  "boards": {
+    "greenhouse:datadog": 405,
+    "greenhouse:mongodb": 450,
+    "greenhouse:cloudflare": 551,
+    "greenhouse:reddit": 183,
+    "greenhouse:figma": 147,
+    "greenhouse:cockroachlabs": 7,
+    "greenhouse:robinhood": 188,
+    "greenhouse:stripe": 732,
+    "greenhouse:asana": 116,
+    "greenhouse:vercel": 77,
+    "greenhouse:gitlab": 229,
+    "ashby:imprint": 22,
+    "ashby:dualentry": 69,
+    "ashby:monk": 13,
+    "ashby:ellipsislabs": 12,
+    "ashby:clera": 296,
+    "ashby:valinor": 10,
+    "ashby:nollahealth": 6,
+    "ashby:Pyyne": 8
+  }
+}
