@@ -1,5 +1,5 @@
 {
-  "schema": 4,
+  "schema": 5,
   "checked": "2026-12-03",
   "complete": false,
   "coverage": [
@@ -64,14 +64,14 @@
       "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf",
       "asOf": "2026-10",
       "checked": "2026-12-02",
-      "summary": "November release: October payroll employment in the sample fell 2.2% year over year for ages 22\u201334 and rose 0.4% for ages 35+. This pools occupations and does not establish AI causation."
+      "summary": "November release: October payroll employment in the sample fell 2.2% year over year for ages 22–34 and rose 0.4% for ages 35+. This pools occupations and does not establish AI causation."
     },
     {
       "id": "bls",
       "label": "BLS occupational outlook",
       "status": "not_verified",
       "source": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm",
-      "asOf": "2024\u20132034",
+      "asOf": "2024–2034",
       "checked": null,
       "summary": "Previously reported 15.8% projected growth and 267,700 additional jobs. Long-term projection, not current hiring."
     },
@@ -269,7 +269,7 @@
         "id": "labor-market",
         "outcome": "unchanged",
         "headline": "U.S. software postings were below baseline and rising through Nov 13",
-        "summary": "FRED was 81.71 for U.S. software development postings versus 106.23 overall, both on a February 2020 base of 100. The latest four-week software move was +3.61%, but the source had not posted data past Nov 13. TrueUp\u2019s November NYC engineering count was essentially flat; that does not establish a NYC SWE trend.",
+        "summary": "FRED was 81.71 for U.S. software development postings versus 106.23 overall, both on a February 2020 base of 100. The latest four-week software move was +3.61%, but the source had not posted data past Nov 13. TrueUp’s November NYC engineering count was essentially flat; that does not establish a NYC SWE trend.",
         "sources": [
           "indeed_fred",
           "trueup",
@@ -283,7 +283,7 @@
         "id": "ai-replacement",
         "outcome": "unchanged",
         "headline": "Yellow: stronger capability, no confirmed broad experienced-SWE replacement",
-        "summary": "METR\u2019s Nov 20 study shows AI R&D-relevant progress and harder measurement; it is not proof of reliable multi-day production ownership. Stanford/ADP\u2019s October payroll comparison pools occupations and does not establish AI causality. No comparable new employer-disclosure audit or coding benchmark was verified.",
+        "summary": "METR’s Nov 20 study shows AI R&D-relevant progress and harder measurement; it is not proof of reliable multi-day production ownership. Stanford/ADP’s October payroll comparison pools occupations and does not establish AI causality. No comparable new employer-disclosure audit or coding benchmark was verified.",
         "sources": [
           "metr",
           "stanford",
@@ -296,7 +296,7 @@
         "id": "career-response",
         "outcome": "unchanged",
         "headline": "Stay in SWE; keep systems and infrastructure options open",
-        "summary": "This review did not establish sustained deterioration for 4\u201310 YOE, broad AI-driven displacement, reliable multi-day agent ownership, or a clearly stronger adjacent NYC path. Keep platform, distributed systems and AI infrastructure as options. The backup paths in the table are not a ranking of current job demand.",
+        "summary": "This review did not establish sustained deterioration for 4–10 YOE, broad AI-driven displacement, reliable multi-day agent ownership, or a clearly stronger adjacent NYC path. Keep platform, distributed systems and AI infrastructure as options. The backup paths in the table are not a ranking of current job demand.",
         "sources": [
           "nyc_explicit_yoe",
           "trueup",
@@ -338,7 +338,7 @@
       },
       {
         "id": "demand",
-        "note": "TrueUp covers engineering on its platform. It is not the same population as LinkedIn\u2019s NYC SWE query.",
+        "note": "TrueUp covers engineering on its platform. It is not the same population as LinkedIn’s NYC SWE query.",
         "rows": [
           {
             "cells": [
@@ -385,7 +385,7 @@
           {
             "cells": [
               "Revelio active postings",
-              "\u22122.4%",
+              "−2.4%",
               "Broad economy, monthly change."
             ],
             "source": "revelio",
@@ -393,8 +393,8 @@
           },
           {
             "cells": [
-              "Stanford / ADP ages 22\u201334",
-              "\u22122.2% year over year",
+              "Stanford / ADP ages 22–34",
+              "−2.2% year over year",
               "Payroll sample across occupations."
             ],
             "source": "stanford",
@@ -427,7 +427,7 @@
           {
             "cells": [
               "Stanford / ADP payroll",
-              "Weaker for ages 22\u201334 in the October sample",
+              "Weaker for ages 22–34 in the October sample",
               "This is not an occupation-specific causal estimate."
             ],
             "source": "stanford",
@@ -507,7 +507,7 @@
         "rows": [
           {
             "cells": [
-              "Sustained 4\u201310 YOE deterioration",
+              "Sustained 4–10 YOE deterioration",
               "Not established",
               "Missing comparable NYC experience data."
             ],
