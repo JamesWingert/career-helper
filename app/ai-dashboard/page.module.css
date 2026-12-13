@@ -61,7 +61,7 @@
 .readout dt { color: rgba(248,246,239,.84); font-size: 8.5px; line-height: 1.35; }
 .readout dd { margin: 6px 0 0; font-size: 20px; font-weight: 800; letter-spacing: -.025em; }
 
-.section { margin: 72px 0; scroll-margin-top: 132px; }
+.section { margin: 56px 0; scroll-margin-top: 132px; }
 .sectionHead { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 20px; }
 .sectionHead > div { display: flex; align-items: baseline; gap: 11px; }
 .sectionHead span { color: var(--market-accent); }
@@ -69,12 +69,12 @@
 .sectionHead p { max-width: 430px; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.5; text-align: right; }
 
 .metricGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
-.metricGrid article { position: relative; min-height: 174px; padding: 20px; overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); box-shadow: 0 3px 0 color-mix(in srgb, var(--border) 58%, transparent); }
+.metricGrid article { position: relative; min-height: 144px; padding: 18px; overflow: hidden; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); box-shadow: 0 3px 0 color-mix(in srgb, var(--border) 58%, transparent); }
 .metricGrid article::before { content: ''; position: absolute; inset: 0 0 auto; height: 5px; background: var(--market-accent); }
 .metricGrid article.down::before { background: var(--coral); }
 .metricGrid article.up::before { background: var(--teal); }
 .metricGrid article > span { color: var(--muted); font-size: 10px; font-weight: 700; }
-.metricGrid article > strong { display: block; margin: 18px 0 4px; font-size: 30px; line-height: 1; letter-spacing: -.04em; }
+.metricGrid article > strong { display: block; margin: 13px 0 8px; font-size: 26px; line-height: 1; letter-spacing: -.04em; }
 .metricGrid article > p { margin: 0; color: var(--muted); font-size: 9.5px; line-height: 1.45; }
 .metricGrid footer { position: absolute; inset: auto 20px 17px; display: flex; justify-content: space-between; gap: 10px; padding: 0; border: 0; }
 .metricGrid footer time, .metricGrid footer span, .metricGrid footer a { color: var(--faint); font: 500 7.5px DM Mono, monospace; text-decoration: none; }

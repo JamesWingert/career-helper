@@ -11,7 +11,7 @@ export function SourceCoverage({ report }: { report: Report }) {
   const verified = report.coverage.filter(row => row.status === "verified").length;
   return <section className={styles.section} id="refresh-coverage" aria-label="Refresh coverage">
     <header className={styles.sectionHead}><div><span>REFRESH</span><h2>{report.complete ? "Complete source coverage" : "Partial source coverage"}</h2></div>
-      <p>{verified} of {report.coverage.length} source groups verified for this report. Missing or delayed evidence does not count as a fresh observation.</p></header>
+      <p>{verified}/{report.coverage.length} verified · Source dates below.</p></header>
     <div className={styles.tableWrap}><table className={styles.dataTable}>
       <thead><tr><th>Source</th><th>Status</th><th>Evidence date</th><th>Last reviewed</th><th>Reading</th></tr></thead>
       <tbody>{report.coverage.map(row => <tr key={row.id}>
@@ -25,7 +25,7 @@ export function SourceCoverage({ report }: { report: Report }) {
 export function FredReadout({ report }: { report: Report }) {
   const entries = [["software", "Software development"], ["overall", "All U.S. postings"], ["it_operations", "IT operations"]] as const;
   return <section className={styles.section} aria-label="Indeed and FRED observations">
-    <header className={styles.sectionHead}><div><span>FRED</span><h2>Posting trends</h2></div><p>February 2020 = 100. Changes are measured from each series’ latest observation, not from today.</p></header>
+    <header className={styles.sectionHead}><div><span>FRED</span><h2>Posting trends</h2></div><p>Feb 2020 = 100.</p></header>
     <div className={styles.tableWrap}><table className={styles.dataTable}>
       <thead><tr><th>Series</th><th>Index</th><th>Observed</th><th>2 weeks</th><th>4 weeks</th><th>12 weeks</th><th>1 year</th></tr></thead>
       <tbody>{entries.map(([key, name]) => {
