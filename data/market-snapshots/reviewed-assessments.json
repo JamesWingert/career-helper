@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-13",
   "items": [
     {
       "id": "five_yoe",
       "outcome": "insufficient_evidence",
-      "headline": "Current risk estimate unverified",
-      "summary": "No new comparable NYC experience sample. A current estimate for SWE roles at five years of experience cannot be verified.",
+      "headline": "~5 YOE: current NYC risk unverified",
+      "summary": "No comparable December NYC job-description sample. The nine-posting August baseline does not provide a current accessibility rate. Personal risk direction is unknown.",
       "sources": [
         "nyc_explicit_yoe",
         "stanford"
@@ -13,18 +13,18 @@
     },
     {
       "id": "swe_hiring",
-      "outcome": "unchanged",
-      "headline": "Software development postings",
-      "summary": "The latest available FRED observation was unchanged from the previous report. It is below the February 2020 baseline, but had risen over its four-week window. The source is delayed.",
+      "outcome": "insufficient_evidence",
+      "headline": "U.S. SWE demand below baseline; latest numerical trend unavailable",
+      "summary": "FRED's public catalog extends through Dec 4, but the latest numeric observation and 2/4/12-week comparisons were not collected in this review. The previous Nov 13 software index was 81.71 versus overall 106.23. Do not classify December momentum from those older values.",
       "sources": [
         "indeed_fred"
       ]
     },
     {
       "id": "experienced_ai",
-      "outcome": "unchanged",
+      "outcome": "updated",
       "headline": "Yellow / watch",
-      "summary": "Newer METR research points to stronger capabilities, not measured replacement of experienced engineers. There is not enough corroborating headcount evidence to change the signal.",
+      "summary": "METR found strong progress on research and optimization tasks. Its Nov 30 pilot has wide uncertainty, and Dec 11 adversarial tests expose reliability concerns. No new corroborated evidence establishes broad AI-caused experienced-SWE headcount reductions.",
       "sources": [
         "metr",
         "stanford",
@@ -34,8 +34,8 @@
     {
       "id": "mid_level",
       "outcome": "insufficient_evidence",
-      "headline": "Current direction unverified",
-      "summary": "Broad software postings and payroll by age are not direct measures of mid-level openings. No comparable new NYC experience sample or public seniority breakdown was verified.",
+      "headline": "NYC mid-level direction unavailable",
+      "summary": "TrueUp combines entry and mid-level roles (45.1% of its November engineering listings). It does not publish explicit NYC minimum-YOE requirements in this report. No comparable December mid-level sample was verified.",
       "sources": [
         "nyc_explicit_yoe",
         "lightcast_public",
@@ -45,8 +45,8 @@
     {
       "id": "senior",
       "outcome": "insufficient_evidence",
-      "headline": "Current direction unverified",
-      "summary": "Earlier evidence favored senior hiring at AI adopters. The latest payroll-by-age result is not a senior SWE hiring series, and no newer comparable seniority breakdown was verified.",
+      "headline": "NYC senior direction unavailable",
+      "summary": "TrueUp's November global engineering board reports 36.5% senior and 14.0% senior++ positions. There is no comparable monthly NYC senior mix, so direction and experience inflation cannot be established.",
       "sources": [
         "revelio",
         "stanford",
@@ -56,8 +56,8 @@
     {
       "id": "nyc_demand",
       "outcome": "insufficient_evidence",
-      "headline": "NYC SWE trend unverified",
-      "summary": "A comparable current LinkedIn SWE count was not verified. TrueUp found 4,124 NYC engineering jobs in November versus 4,134 in October. These are different measures.",
+      "headline": "NYC SWE direction unavailable",
+      "summary": "TrueUp's November engineering board lists 4,124 NYC roles versus 4,134 in October (about −0.2%). LinkedIn's fixed NYC SWE query yielded no comparable December count. TrueUp and LinkedIn remain separate populations.",
       "sources": [
         "linkedin_nyc",
         "trueup",
@@ -67,8 +67,8 @@
     {
       "id": "personal-risk",
       "outcome": "insufficient_evidence",
-      "headline": "No current estimate for five-year NYC accessibility",
-      "summary": "No comparable NYC experience sample was verified. Stanford/ADP's payroll result pools occupations and cannot fill that gap.",
+      "headline": "No current five-year NYC accessibility estimate",
+      "summary": "No representative explicit-YOE sample was obtained for December. The August nine-posting sample remains historical context. Mid-level and senior experience bands cannot be classified for the current NYC market.",
       "sources": [
         "nyc_explicit_yoe",
         "linkedin_nyc",
@@ -77,9 +77,9 @@
     },
     {
       "id": "labor-market",
-      "outcome": "unchanged",
-      "headline": "U.S. software postings were below baseline and rising through Nov 13",
-      "summary": "FRED was 81.71 for U.S. software development postings versus 106.23 overall, both on a February 2020 base of 100. The latest four-week software move was +3.61%, but the source had not posted data past Nov 13. TrueUp’s November NYC engineering count was essentially flat; that does not establish a NYC SWE trend.",
+      "outcome": "updated",
+      "headline": "Broad U.S. postings flat in November; SWE current value missing",
+      "summary": "Revelio's Dec 3 release reports +37,600 U.S. jobs in November and 19,452,923 active postings (+0.1% MoM, +6.6% YoY). Information-sector postings rose 2.9% MoM. These are broad labor controls. FRED has released newer December observations, but exact current software and overall values were not extracted; the last stored comparable index pair is Nov 13.",
       "sources": [
         "indeed_fred",
         "trueup",
@@ -91,9 +91,9 @@
     },
     {
       "id": "ai-replacement",
-      "outcome": "unchanged",
-      "headline": "Yellow: stronger capability, no confirmed broad experienced-SWE replacement",
-      "summary": "METR’s Nov 20 study shows AI R&D-relevant progress and harder measurement; it is not proof of reliable multi-day production ownership. Stanford/ADP’s October payroll comparison pools occupations and does not establish AI causality. No comparable new employer-disclosure audit or coding benchmark was verified.",
+      "outcome": "updated",
+      "headline": "Yellow: stronger coding capability, no verified broad displacement",
+      "summary": "METR Nov 20 reports rapid progress on verifiable research tasks; its Nov 30 fixed-task uplift pilot is not statistically conclusive, and Dec 11 adversarial tests show agent reliability risks. There is no new verified experienced-SWE backfill or headcount attribution audit. Causal displacement remains unconfirmed.",
       "sources": [
         "metr",
         "stanford",
@@ -105,8 +105,8 @@
     {
       "id": "career-response",
       "outcome": "unchanged",
-      "headline": "Stay in SWE; keep systems and infrastructure options open",
-      "summary": "This review did not establish sustained deterioration for 4–10 YOE, broad AI-driven displacement, reliable multi-day agent ownership, or a clearly stronger adjacent NYC path. Keep platform, distributed systems and AI infrastructure as options. The backup paths in the table are not a ranking of current job demand.",
+      "headline": "Stay in SWE; maintain infrastructure options",
+      "summary": "The pivot criteria remain unproven: no repeated 4–10 YOE deterioration relative to controls, no corroborated experienced-SWE substitution, no reliable multi-day production autonomy evidence, and no validated stronger NYC adjacent market. Platform, distributed systems and AI infrastructure remain plausible skill extensions.",
       "sources": [
         "nyc_explicit_yoe",
         "trueup",
@@ -119,36 +119,45 @@
   "tables": [
     {
       "id": "experience_sample",
-      "note": "No comparable current NYC posting sample was verified. The table will show real postings and explicit requirements when a new sample is available.",
+      "note": "No December comparable NYC job-description sample; no current YOE statistics. August 2026 historical sample (n=9) must not be used as current.",
       "rows": []
     },
     {
       "id": "seniority",
-      "note": "A missing breakdown is not a zero or a sign that hiring is flat.",
+      "note": "TrueUp November 2026 labels entry+mid together, not explicit minimum YOE; NYC 5-YOE accessibility and seniority trend remain unverified.",
       "rows": [
         {
           "cells": [
-            "Share accessible at 5 years",
-            "Not verified",
-            "Requires a comparable NYC posting sample."
+            "5-YOE accessibility",
+            "Unavailable",
+            "No current reproducible NYC explicit-YOE sample."
           ],
           "source": "nyc_explicit_yoe",
           "asOf": null
         },
         {
           "cells": [
-            "Mid-level and senior mix",
-            "Not verified",
-            "No comparable current breakouts from the same query."
+            "TrueUp entry and mid-level (combined)",
+            "29,301 (45.1%)",
+            "November 2026 global engineering listings, not NYC YOE."
           ],
-          "source": "linkedin_nyc",
-          "asOf": null
+          "source": "trueup",
+          "asOf": "2026-11"
+        },
+        {
+          "cells": [
+            "TrueUp senior and senior++",
+            "23,749 (36.5%) + 9,117 (14.0%)",
+            "November 2026 global engineering listings; seniority labels are not YOE."
+          ],
+          "source": "trueup",
+          "asOf": "2026-11"
         }
       ]
     },
     {
       "id": "demand",
-      "note": "TrueUp covers engineering on its platform. It is not the same population as LinkedIn’s NYC SWE query.",
+      "note": "TrueUp November 2026 remains the latest visible report; the exact public LinkedIn NYC SWE count was not reproducible Dec 13.",
       "rows": [
         {
           "cells": [
@@ -170,42 +179,51 @@
         },
         {
           "cells": [
-            "LinkedIn NYC SWE",
+            "LinkedIn NYC SWE (fixed query)",
             "Not verified",
-            "No comparable new count for the same query."
+            "Last verified headline 4,000+ Aug 28; current total unavailable."
           ],
           "source": "linkedin_nyc",
-          "asOf": null
+          "asOf": "2026-08-28"
         }
       ]
     },
     {
       "id": "employment",
-      "note": "These are broad labor and payroll reads, not counts of experienced software jobs lost to AI.",
+      "note": "Revelio December 3 U.S. November release; national broad-sector numbers cannot establish experienced-SWE or NYC outcomes.",
       "rows": [
         {
           "cells": [
             "Revelio U.S. employment",
-            "+26,000 jobs",
-            "Broad economy, monthly change."
+            "+37,600 jobs",
+            "November 2026 monthly net job change, all industries."
           ],
           "source": "revelio",
-          "asOf": "2026-10"
+          "asOf": "2026-11"
         },
         {
           "cells": [
-            "Revelio active postings",
-            "−2.4%",
-            "Broad economy, monthly change."
+            "Revelio active U.S. postings",
+            "19,452,923 (+0.1% MoM; +6.6% YoY)",
+            "November 2026 broad-market active job postings."
           ],
           "source": "revelio",
-          "asOf": "2026-10"
+          "asOf": "2026-11"
+        },
+        {
+          "cells": [
+            "Revelio Information-sector postings",
+            "+2.9% MoM",
+            "November 2026 sector postings, not a SWE occupation series."
+          ],
+          "source": "revelio",
+          "asOf": "2026-11"
         },
         {
           "cells": [
             "Stanford / ADP ages 22–34",
-            "−2.2% year over year",
-            "Payroll sample across occupations."
+            "−2.2% YoY",
+            "October payroll by age across occupations; not YOE."
           ],
           "source": "stanford",
           "asOf": "2026-10"
@@ -213,8 +231,8 @@
         {
           "cells": [
             "Stanford / ADP ages 35+",
-            "+0.4% year over year",
-            "Payroll sample across occupations."
+            "+0.4% YoY",
+            "October payroll by age across occupations; not YOE."
           ],
           "source": "stanford",
           "asOf": "2026-10"
@@ -227,30 +245,30 @@
       "rows": [
         {
           "cells": [
-            "Experienced SWE headcount attribution",
+            "Experienced SWE headcount / AI attribution",
             "Not verified",
-            "No comparable new employer-disclosure review established broad substitution."
+            "No new primary employer backfill or engineer-to-output audit."
           ],
           "source": "sec_company",
           "asOf": null
         },
         {
           "cells": [
-            "Stanford / ADP payroll",
-            "Weaker for ages 22–34 in the October sample",
-            "This is not an occupation-specific causal estimate."
+            "Stanford/ADP worker outcomes",
+            "Younger cohort weaker in October",
+            "Cross-occupation age groups do not isolate experienced engineers or prove AI causality."
           ],
           "source": "stanford",
           "asOf": "2026-10"
         },
         {
           "cells": [
-            "METR capability research",
-            "AI R&D-relevant capability is improving",
-            "Not an employment outcome."
+            "METR capability / reliability",
+            "Rapid technical progress; limits unresolved",
+            "Nov 20 mixed task results, Nov 30 fixed research task, Dec 11 adversarial agent tests. Not workforce measures."
           ],
           "source": "metr",
-          "asOf": "2026-11-20"
+          "asOf": "2026-12-11"
         }
       ]
     },
@@ -260,18 +278,36 @@
       "rows": [
         {
           "cells": [
-            "METR",
-            "November capability update",
-            "No comparable new public task-horizon value verified."
+            "METR TH1.1+TH2",
+            "~3.6-month horizon doubling trend",
+            "Nov 20 research: new task suite; not directly comparable to old public ~12h figure."
           ],
           "source": "metr",
           "asOf": "2026-11-20"
         },
         {
           "cells": [
-            "DeepSWE / Terminal-Bench",
-            "No comparable new score verified",
-            "No score is carried forward here as a current benchmark result."
+            "METR fixed research task",
+            "~1.81x point-estimate speedup",
+            "Nov 30 model comparison; 95% CI 0.98–3.70x, not statistically significant. Single task."
+          ],
+          "source": "metr",
+          "asOf": "2026-11-30"
+        },
+        {
+          "cells": [
+            "METR InjectBench",
+            "New agent prompt-injection reliability concerns",
+            "Dec 11 adversarial task; not a standard SWE autonomy score."
+          ],
+          "source": "metr",
+          "asOf": "2026-12-11"
+        },
+        {
+          "cells": [
+            "DeepSWE 1.1 / Terminal-Bench 2.1",
+            "Not verified",
+            "Exact-version current scores and harness comparability unavailable."
           ],
           "source": "coding_evaluations",
           "asOf": null
@@ -280,7 +316,7 @@
     },
     {
       "id": "specialties",
-      "note": "These are options worth tracking, not a refreshed ranking of local job demand.",
+      "note": "No comparable December NYC specialty sample. These are skill-overlap paths, not a current demand ranking.",
       "rows": [
         {
           "cells": [
@@ -313,7 +349,7 @@
     },
     {
       "id": "pivot",
-      "note": "No single labor or benchmark signal changes the recommendation by itself.",
+      "note": "Four gates require corroborated evidence; missing comparable NYC data does not count as a gate being met.",
       "rows": [
         {
           "cells": [
