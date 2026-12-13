@@ -9,3 +9,14 @@ One existing biweekly Friday task publishes the current board. The tables are re
 5. After Vercel publishes, run `python3 scripts/verify_market_board.py YYYY-MM-DD` and check that current table values and unavailable states match the report.
 
 Source coverage may be partial, but none of the cards, tabs, or current tables can be omitted from the bundle.
+
+
+## Repeatable public-source cache (collection only)
+
+A separate GitHub Actions **source collection** workflow runs each Friday before the existing biweekly dashboard publisher. It is not a second publisher and never edits dashboard source files. It writes only:
+- \`source-cache/fred-history.json\`: dated raw daily FRED/Indeed observations, retaining at least 440 days for correct 14/28/84/365-day baselines and velocity comparisons.
+- \`source-cache/nyc-ats-sample.json\`: current fixed-panel Greenhouse/Ashby publicly listed NYC software/backend/platform jobs with explicit numeric minimum YOE, employer, title, source URL, coverage failures and sample statistics.
+
+The publisher must inspect these two caches and their \`checked\`/\`collected\` dates, recalculate FRED windows from raw observations using \`scripts/market_refresh.py\`, and copy verified NYC sample rows into the existing four-column \`experience_sample\` table with actual source URLs preserved in \`row.url\`. Do not replace missing employer boards with zeros. Compare samples only if the employer panel and extraction rules are unchanged and coverage overlap is sufficient; otherwise report a methodological break. Do not equate this stable *employer panel* with a representative NYC-wide vacancy census. Track the numerator, denominator and employers checked; do not conclude citywide risk or compensation trends from it.
+
+The standalone source collector may fail independently of the publisher. A source-cache commit never means the dashboard was refreshed. The biweekly Friday automation remains solely responsible for the coordinated review and final publication.
