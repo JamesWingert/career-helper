@@ -1,5 +1,7 @@
+import { loadLatestSnapshot } from "../../lib/market-turso";
+import { dashboardData } from "./data";
 import styles from "./page.module.css";
-import { getReview, loadRefreshReport, signed } from "./refresh";
+import { loadRefreshReport, signed } from "./refresh";
 
 export const dynamic = "force-dynamic";
 
@@ -14,17 +16,19 @@ function Nav() {
 }
 
 export default async function AiDashboardPage() {
-  const report = loadRefreshReport();
+  const [d, report] = await Promise.all([loadLatestSnapshot(dashboardData), loadRefreshReport()]);
+  const o = d.overview;
   const verified = report.coverage.filter(row => row.status === "verified").length;
-  const rec = getReview(report, "career-response");
+
   const scoreboard = [
-    { id: "five_yoe", label: "~5 YOE risk", tone: "neutral" },
-    { id: "swe_hiring", label: "SWE hiring", tone: "warning" },
-    { id: "experienced_ai", label: "Experienced AI replacement", tone: "warning" },
-    { id: "mid_level", label: "Mid-level demand", tone: "warning" },
-    { id: "senior", label: "Senior demand", tone: "up" },
-    { id: "nyc_demand", label: "NYC SWE demand", tone: "neutral" },
+    { label: "~5 YOE risk", value: o.personalRisk, note: `${o.personalRiskTrend} · ${o.personalRiskConfidence} confidence`, tone: "neutral" },
+    { label: "SWE hiring", value: report.fred.software ? `${report.fred.software.value.toFixed(2)} index` : "Unavailable", note: report.fred.software ? `Observed ${report.fred.software.asOf} · February 2020 = 100` : "No verified observation in this refresh", tone: "warning" },
+    { label: "Experienced AI replacement", value: o.aiReplacement, note: o.aiReplacementTrend, tone: "warning" },
+    { label: "Mid-level demand", value: o.midLevel, note: "Specialization pressure is rising", tone: "warning" },
+    { label: "Senior demand", value: o.senior, note: "AI-adopter headcount data remain senior-favorable", tone: "up" },
+    { label: "NYC SWE demand", value: d.linkedin.countLabel, note: o.nycDemand, tone: "neutral" },
   ];
+
   return <main className={styles.page}>
     <header className={styles.top}>
       <div>
@@ -33,7 +37,7 @@ export default async function AiDashboardPage() {
         <p className={styles.dek}>The dashboard answers three things separately: whether SWE hiring is worsening, whether AI is replacing experienced engineers, and whether a competent engineer around 5 YOE is becoming materially harder to employ.</p>
       </div>
       <dl className={styles.stamp}>
-        <div><dt>Latest board review</dt><dd>{report.review.date}</dd></div>
+        <div><dt>Last source check</dt><dd>{report.checked}</dd></div>
         <div><dt>Cadence</dt><dd>Every other Friday</dd></div>
       </dl>
     </header>
@@ -42,27 +46,21 @@ export default async function AiDashboardPage() {
 
     <section className={styles.readout}>
       <div>
-        <span>Recommendation · {report.review.date}</span>
-        <h2>{rec.headline}</h2>
-        <p>{rec.summary}</p>
+        <span>Last full assessment on the board · {d.updatedAt}</span>
+        <h2>{o.pivot}</h2>
+        <p>See the dated source readings below for evidence added since this assessment. A partial refresh does not reassess the career recommendation.</p>
       </div>
       <dl>
-        <div><dt>Pivot threshold</dt><dd><a href="/ai-dashboard/career-response#pivot">See current pivot signals</a></dd></div>
+        <div><dt>Pivot threshold</dt><dd>{o.pivotDistance}</dd></div>
       </dl>
     </section>
 
     <section className={styles.section}>
       <header className={styles.sectionHead}><div><span>01</span><h2>Scoreboard</h2></div><p>Current state first. Detail lives on the four focused pages.</p></header>
       <div className={styles.metricGrid}>
-        {scoreboard.map(item => {
-          const review = getReview(report, item.id);
-          const fred = report.fred.software;
-          const value = item.id === "swe_hiring" ? (fred ? `${fred.value.toFixed(2)} index` : "Unavailable") : review.headline;
-          const date = item.id === "swe_hiring" && fred ? `Observed ${fred.asOf}. ` : "";
-          return <article className={styles[item.tone]} key={item.id} data-review-item={item.id} data-review-date={report.review.date}>
-            <span>{item.label}</span><strong>{value}</strong><p>{date}{review.summary}</p>
-          </article>;
-        })}
+        {scoreboard.map((item) => <article className={styles[item.tone]} key={item.label}>
+          <span>{item.label}</span><strong>{item.value}</strong><p>{item.note}</p>
+        </article>)}
       </div>
     </section>
 
@@ -75,11 +73,10 @@ export default async function AiDashboardPage() {
     </section>
 
     <section className={styles.section}>
-      <header className={styles.sectionHead}><div><span>02</span><h2>What changed</h2></div><p>Latest review only.</p></header>
+      <header className={styles.sectionHead}><div><span>02</span><h2>Previous assessment notes</h2></div><p>As recorded on {d.updatedAt}; newer source readings are listed above.</p></header>
       <div className={styles.evidenceList}>
-        {!report.review.items.some(row => row.outcome === "updated") && <p>No material changes verified in this review.</p>}
-        {report.review.items.filter(row => row.outcome === "updated").map((row, index) => <article className={styles.neutral} key={row.id}>
-          <div><span>{String(index + 1).padStart(2, "0")}</span><strong>{row.summary}</strong></div>
+        {o.changed.map((change, index) => <article className={styles.neutral} key={change}>
+          <div><span>{String(index + 1).padStart(2, "0")}</span><strong>{change}</strong></div>
         </article>)}
       </div>
     </section>
