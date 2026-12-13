@@ -13,9 +13,9 @@
     },
     {
       "id": "swe_hiring",
-      "outcome": "insufficient_evidence",
-      "headline": "U.S. SWE demand below baseline; latest numerical trend unavailable",
-      "summary": "FRED's public catalog extends through Dec 4, but the latest numeric observation and 2/4/12-week comparisons were not collected in this review. The previous Nov 13 software index was 81.71 versus overall 106.23. Do not classify December momentum from those older values.",
+      "outcome": "updated",
+      "headline": "SWE postings weak; December trend windows unavailable",
+      "summary": "Indeed/FRED December 4 U.S. software index 81.95 versus overall U.S. 107.13 (February 2020=100). Software trails overall by 25.18 points. Comparable 2/4/12-week and YoY software changes remain unavailable because same-vintage historical observations were not retrieved; no December momentum classification.",
       "sources": [
         "indeed_fred"
       ]
@@ -78,8 +78,8 @@
     {
       "id": "labor-market",
       "outcome": "updated",
-      "headline": "Broad U.S. postings flat in November; SWE current value missing",
-      "summary": "Revelio's Dec 3 release reports +37,600 U.S. jobs in November and 19,452,923 active postings (+0.1% MoM, +6.6% YoY). Information-sector postings rose 2.9% MoM. These are broad labor controls. FRED has released newer December observations, but exact current software and overall values were not extracted; the last stored comparable index pair is Nov 13.",
+      "headline": "Software demand below the overall U.S. baseline",
+      "summary": "Indeed/FRED December 4: software 81.95, overall 107.13 and IT operations 72.74 (February 2020=100). Software lags overall by 25.18 index points; interval trends are unavailable. Revelio's December 3 release reports +37,600 U.S. jobs in November and 19.45 million active postings (+0.1% MoM). NYC SWE direction remains unverified.",
       "sources": [
         "indeed_fred",
         "trueup",

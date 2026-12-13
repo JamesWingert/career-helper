@@ -3,10 +3,11 @@
     "id": "indeed_fred",
     "label": "Indeed / FRED",
     "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
-    "summary": "FRED metadata checked Dec 13: its public series now extends to Dec 4 (last updated Dec 11). The current numerical CSV was not collected by the executable collector; the Nov 13 value remains dated historical evidence. Do not call this flat.",
-    "asOf": "2026-11-13",
+    "summary": "Dec 11 published ALFRED readings verified: Dec 4 software 81.94523; overall 107.12720; IT operations 72.74044 (Feb 2020=100). Public view exposes recent five observations. Same-vintage 2/4/12-week and YoY baselines were not extracted; do not reuse old-window estimates.",
+    "asOf": "2026-12-04",
     "checked": "2026-12-13",
-    "status": "not_verified"
+    "status": "verified",
+    "reviewDays": 14
   },
   {
     "id": "linkedin_nyc",

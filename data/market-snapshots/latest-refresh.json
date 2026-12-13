@@ -7,10 +7,10 @@
       "id": "indeed_fred",
       "label": "Indeed / FRED",
       "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
-      "asOf": "2026-11-13",
+      "asOf": "2026-12-04",
       "checked": "2026-12-13",
-      "status": "not_verified",
-      "summary": "FRED metadata checked Dec 13: its public series now extends to Dec 4 (last updated Dec 11). The current numerical CSV was not collected by the executable collector; the Nov 13 value remains dated historical evidence. Do not call this flat."
+      "status": "verified",
+      "summary": "Dec 11 published ALFRED readings verified: Dec 4 software 81.94523; overall 107.12720; IT operations 72.74044 (Feb 2020=100). Public view exposes recent five observations. Same-vintage 2/4/12-week and YoY baselines were not extracted; do not reuse old-window estimates."
     },
     {
       "id": "linkedin_nyc",
@@ -114,81 +114,114 @@
   ],
   "fred": {
     "software": {
-      "asOf": "2026-11-13",
-      "value": 81.71,
+      "asOf": "2026-12-04",
+      "value": 81.95,
       "windows": {
-        "14": {
-          "date": "2026-10-30",
-          "pct": 0.16
-        },
-        "28": {
-          "date": "2026-10-16",
-          "pct": 3.61
-        },
-        "84": {
-          "date": "2026-08-21",
-          "pct": 9.59
-        },
-        "365": {
-          "date": "2025-11-13",
-          "pct": 23.39
-        }
+        "14": null,
+        "28": null,
+        "84": null,
+        "365": null
       },
-      "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE"
+      "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
+      "verifiedRecentObservations": [
+        {
+          "date": "2026-11-30",
+          "value": 82.38031
+        },
+        {
+          "date": "2026-12-01",
+          "value": 82.34288
+        },
+        {
+          "date": "2026-12-02",
+          "value": 82.24983
+        },
+        {
+          "date": "2026-12-03",
+          "value": 82.09074
+        },
+        {
+          "date": "2026-12-04",
+          "value": 81.94523
+        }
+      ],
+      "observationSource": "https://alfred.stlouisfed.org/series?seid=IHLIDXUSTPSOFTDEVE"
     },
     "overall": {
-      "asOf": "2026-11-13",
-      "value": 106.23,
+      "asOf": "2026-12-04",
+      "value": 107.13,
       "windows": {
-        "14": {
-          "date": "2026-10-30",
-          "pct": 2.35
-        },
-        "28": {
-          "date": "2026-10-16",
-          "pct": 2.34
-        },
-        "84": {
-          "date": "2026-08-21",
-          "pct": 4.25
-        },
-        "365": {
-          "date": "2025-11-13",
-          "pct": 5.06
-        }
+        "14": null,
+        "28": null,
+        "84": null,
+        "365": null
       },
-      "source": "https://fred.stlouisfed.org/series/IHLIDXUS"
+      "source": "https://fred.stlouisfed.org/series/IHLIDXUS",
+      "verifiedRecentObservations": [
+        {
+          "date": "2026-11-30",
+          "value": 107.67589
+        },
+        {
+          "date": "2026-12-01",
+          "value": 107.5497
+        },
+        {
+          "date": "2026-12-02",
+          "value": 107.41352
+        },
+        {
+          "date": "2026-12-03",
+          "value": 107.27916
+        },
+        {
+          "date": "2026-12-04",
+          "value": 107.1272
+        }
+      ],
+      "observationSource": "https://alfred.stlouisfed.org/series?seid=IHLIDXUS"
     },
     "it_operations": {
-      "asOf": "2026-11-13",
-      "value": 70.4,
+      "asOf": "2026-12-04",
+      "value": 72.74,
       "windows": {
-        "14": {
-          "date": "2026-10-30",
-          "pct": 1.54
-        },
-        "28": {
-          "date": "2026-10-16",
-          "pct": 2.79
-        },
-        "84": {
-          "date": "2026-08-21",
-          "pct": -0.67
-        },
-        "365": {
-          "date": "2025-11-13",
-          "pct": 9.99
-        }
+        "14": null,
+        "28": null,
+        "84": null,
+        "365": null
       },
-      "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPITOPHE"
+      "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPITOPHE",
+      "verifiedRecentObservations": [
+        {
+          "date": "2026-11-30",
+          "value": 73.08928
+        },
+        {
+          "date": "2026-12-01",
+          "value": 73.07661
+        },
+        {
+          "date": "2026-12-02",
+          "value": 72.95897
+        },
+        {
+          "date": "2026-12-03",
+          "value": 72.81748
+        },
+        {
+          "date": "2026-12-04",
+          "value": 72.74044
+        }
+      ],
+      "observationSource": "https://alfred.stlouisfed.org/series?seid=IHLIDXUSTPITOPHE"
     }
   },
   "gap": {
-    "asOf": "2026-11-13",
-    "points": -24.53
+    "asOf": "2026-12-04",
+    "points": -25.18
   },
   "warnings": {
-    "fred": "Source page shows Dec 4 observations, but exact new numeric series and candidate history could not be collected in this execution; Nov 13 values are historical only."
+    "fred_comparison_history": "Dec 4 levels verified in ALFRED; 2/4/12-week and YoY percentages unavailable until raw same-vintage history is fetched by the scheduled collector. No historical window data was invented."
   },
   "review": {
     "date": "2026-12-13",
@@ -205,9 +238,9 @@
       },
       {
         "id": "swe_hiring",
-        "outcome": "insufficient_evidence",
-        "headline": "U.S. SWE demand below baseline; latest numerical trend unavailable",
-        "summary": "FRED's public catalog extends through Dec 4, but the latest numeric observation and 2/4/12-week comparisons were not collected in this review. The previous Nov 13 software index was 81.71 versus overall 106.23. Do not classify December momentum from those older values.",
+        "outcome": "updated",
+        "headline": "SWE postings weak; December trend windows unavailable",
+        "summary": "Indeed/FRED December 4 U.S. software index 81.95 versus overall U.S. 107.13 (February 2020=100). Software trails overall by 25.18 points. Comparable 2/4/12-week and YoY software changes remain unavailable because same-vintage historical observations were not retrieved; no December momentum classification.",
         "sources": [
           "indeed_fred"
         ]
@@ -270,8 +303,8 @@
       {
         "id": "labor-market",
         "outcome": "updated",
-        "headline": "Broad U.S. postings flat in November; SWE current value missing",
-        "summary": "Revelio's Dec 3 release reports +37,600 U.S. jobs in November and 19,452,923 active postings (+0.1% MoM, +6.6% YoY). Information-sector postings rose 2.9% MoM. These are broad labor controls. FRED has released newer December observations, but exact current software and overall values were not extracted; the last stored comparable index pair is Nov 13.",
+        "headline": "Software demand below the overall U.S. baseline",
+        "summary": "Indeed/FRED December 4: software 81.95, overall 107.13 and IT operations 72.74 (February 2020=100). Software lags overall by 25.18 index points; interval trends are unavailable. Revelio's December 3 release reports +37,600 U.S. jobs in November and 19.45 million active postings (+0.1% MoM). NYC SWE direction remains unverified.",
         "sources": [
           "indeed_fred",
           "trueup",
