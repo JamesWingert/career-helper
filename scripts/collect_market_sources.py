@@ -54,8 +54,8 @@ def minimum_yoe(description):
             continue
         for pattern in YEARS:
             values += [int(m.group(1)) for m in pattern.finditer(sentence) if int(m.group(1)) <= 25]
-    # Multiple requirements may be domain-specific, so do not silently pick the largest.
-    return min(values) if values else None
+    # Meeting all stated minimums requires satisfying the largest applicable requirement.
+    return max(values) if values else None
 def get_json(url):
     req = request.Request(url, headers={"User-Agent": "career-gameplan-research/1.0", "Accept": "application/json"})
     with request.urlopen(req, timeout=22) as response:

@@ -6,7 +6,7 @@ class CollectorTests(unittest.TestCase):
     def test_explicit_yoe(self):
         self.assertEqual(minimum_yoe("At least 5 years of software engineering experience."), 5)
         self.assertEqual(minimum_yoe("3+ years of professional experience."), 3)
-        self.assertEqual(minimum_yoe("7 years of backend experience; 2 years of cloud experience."), 2)
+        self.assertEqual(minimum_yoe("7 years of backend experience; 2 years of cloud experience."), 7)
         self.assertIsNone(minimum_yoe("We launched 5 years ago."))
 
     def test_stable_board_sample(self):
