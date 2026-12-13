@@ -59,7 +59,7 @@ class RefreshTests(unittest.TestCase):
         candidate = refresh.make_report(DAY, CATALOG, fetch_series=rows)
         review = self.review()
         final = refresh.finalize(candidate, review, DAY)
-        self.assertEqual(final["schema"], 4)
+        self.assertEqual(final["schema"], 5)
         self.assertEqual(len(final["review"]["items"]), 10)
         self.assertFalse(final["complete"])  # Review complete does not imply source coverage complete.
         self.assertNotIn("review", candidate)
