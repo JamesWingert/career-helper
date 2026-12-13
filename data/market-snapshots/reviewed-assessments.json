@@ -4,8 +4,8 @@
     {
       "id": "five_yoe",
       "outcome": "updated",
-      "headline": "NYC backend sample: 6 of 10 accessible at 5 YOE",
-      "summary": "Ten December NYC backend/platform postings with explicit minimum experience requirements were identified (10 employers). Six allow 5 YOE or less; median minimum is 5. This targeted convenience sample overrepresents senior/startup backend roles and cannot be compared to August's different sample or interpreted as a NYC-wide accessibility rate.",
+      "headline": "ATS panel: 38/59 allow ~5 YOE",
+      "summary": "59 currently listed NYC engineering roles from 11 employers; 64.4% have minimum experience of five years or less. Fixed selected employer panel, with 19/20 boards reachable. This is a sample share, not the NYC-wide hiring rate. Compare with the next run only if employer coverage and extraction remain comparable.",
       "sources": [
         "nyc_explicit_yoe",
         "stanford"
@@ -14,8 +14,8 @@
     {
       "id": "swe_hiring",
       "outcome": "updated",
-      "headline": "SWE postings weak; December trend windows unavailable",
-      "summary": "Indeed/FRED December 4 U.S. software index 81.95 versus overall U.S. 107.13 (February 2020=100). Software trails overall by 25.18 points. Comparable 2/4/12-week and YoY software changes remain unavailable because same-vintage historical observations were not retrieved; no December momentum classification.",
+      "headline": "Software postings: +0.23% over two weeks",
+      "summary": "Indeed/FRED software development index 81.95 on Dec 4 (Feb 2020=100). 2w +0.23%, 4w +0.29%, 12w +6.44%, YoY +23.19%. Overall U.S. postings index 107.13; software remains 25.18 index points lower. These trends are observable, but they do not isolate AI causation.",
       "sources": [
         "indeed_fred"
       ]
@@ -34,8 +34,8 @@
     {
       "id": "mid_level",
       "outcome": "insufficient_evidence",
-      "headline": "NYC mid-level direction unavailable",
-      "summary": "The December backend posting sample includes several 3–5 YOE minimums but overrepresents startups and senior-titled roles. TrueUp combines entry+mid globally. No representative NYC mid-level demand trend is established.",
+      "headline": "NYC mid-level direction still unverified",
+      "summary": "The 59-role fixed employer panel includes explicit minimum YOE and now permits repeated sampling. It does not provide a representative NYC mid-level hiring total. A trend will require subsequent comparable collections.",
       "sources": [
         "nyc_explicit_yoe",
         "lightcast_public",
@@ -45,8 +45,8 @@
     {
       "id": "senior",
       "outcome": "insufficient_evidence",
-      "headline": "NYC senior direction unavailable",
-      "summary": "The December targeted posting sample contains many senior titles; this reflects the backend/startup selection frame, not the overall NYC seniority mix. TrueUp November global engineering board has 36.5% senior and 14.0% senior++.",
+      "headline": "NYC senior direction still unverified",
+      "summary": "The current ATS sample includes senior titles, but is a selected employer panel; TrueUp's November global categories do not establish the NYC senior trend. No citywide comparison is verified.",
       "sources": [
         "revelio",
         "stanford",
@@ -67,8 +67,8 @@
     {
       "id": "personal-risk",
       "outcome": "updated",
-      "headline": "NYC explicit-YOE sample collected (n=10)",
-      "summary": "December backend-focused convenience sample across 10 NYC employers: 6 of 10 have minimum experience <=5 years; median minimum 5. The sample is useful for actual role examples, but selection bias and a changed frame prevent population-wide risk estimates or longitudinal experience-inflation claims.",
+      "headline": "NYC engineering panel: 59 roles, 11 employers",
+      "summary": "On December 13, a fixed ATS panel yielded 59 relevant listed roles with explicit minimum experience requirements; 38 require five years or less and the median minimum is five years. The sample overweights selected employers and roles; no NYC-wide risk trend is established.",
       "sources": [
         "nyc_explicit_yoe",
         "linkedin_nyc",
@@ -78,8 +78,8 @@
     {
       "id": "labor-market",
       "outcome": "updated",
-      "headline": "Software demand below the overall U.S. baseline",
-      "summary": "Indeed/FRED December 4: software 81.95, overall 107.13 and IT operations 72.74 (February 2020=100). Software lags overall by 25.18 index points; interval trends are unavailable. Revelio's December 3 release reports +37,600 U.S. jobs in November and 19.45 million active postings (+0.1% MoM). NYC SWE direction remains unverified.",
+      "headline": "Software postings improving modestly; below baseline",
+      "summary": "Indeed/FRED software postings index 81.95 on Dec 4: +0.23% (2w), +0.29% (4w), +6.44% (12w), +23.19% (YoY); overall U.S. postings index 107.13. Revelio November U.S. active postings 19.45m (+0.1% MoM). Different denominators; neither provides a NYC experienced-SWE job count.",
       "sources": [
         "indeed_fred",
         "trueup",
@@ -119,43 +119,46 @@
   "tables": [
     {
       "id": "experience_sample",
-      "note": "Dec 13 NYC targeted backend/platform posting sample (10 distinct employers; job-description explicit minimums). Selection is opportunistic, biased toward senior/startup/backend listings, and not comparable with the Aug n=9 sample. Some salary ranges not verified. Each row retains its source URL.",
+      "note": "Fixed public ATS panel collected 2026-12-13: 59 listed NYC engineering roles with explicit min YOE from 11 employers; 19/20 boards succeeded (Plaid Greenhouse board unavailable). This convenience panel is not representative and not comparable with the August sample. URLs link to each employer's job post.",
       "rows": [
         {
           "cells": [
-            "Wiz",
-            "Expert Backend Engineer",
-            "6",
-            "$174k–$238k base"
+            "Clera",
+            "Founding Backend Engineer",
+            "10",
+            "Not verified"
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13",
-          "url": "https://www.wiz.io/careers/job/4615213006/expert-backend-engineer",
-          "specialty": "Cloud security"
+          "url": "https://jobs.ashbyhq.com/Clera/276e2cd0-c637-4cb4-b217-2cd6b50c80ec",
+          "specialty": "Founding Backend Engineer",
+          "atsUpdatedAt": "2026-12-12T17:26:14.428+00:00"
         },
         {
           "cells": [
-            "Pyyne",
-            "Sr. Backend Engineer",
+            "Ellipsis Labs",
+            "Quantitative Developer - Risk",
             "3",
             "Not verified"
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13",
-          "url": "https://jobs.ashbyhq.com/Pyyne/042832fc-6f0e-4941-9ae8-f6828f5adf83",
-          "specialty": "Python / AI backend"
+          "url": "https://jobs.ashbyhq.com/ellipsislabs/0664c1db-ef07-44fc-947e-fda5a2948ee9",
+          "specialty": "Quantitative Developer - Risk",
+          "atsUpdatedAt": "2026-08-19T20:43:00.620+00:00"
         },
         {
           "cells": [
-            "Nolla Health",
-            "Backend Engineer",
-            "6",
+            "Ellipsis Labs",
+            "Staff Infrastructure Engineer",
+            "3",
             "Not verified"
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13",
-          "url": "https://jobs.ashbyhq.com/nollahealth/b9ad4268-c1ec-44da-85f5-614e37424994/",
-          "specialty": "Healthcare backend"
+          "url": "https://jobs.ashbyhq.com/ellipsislabs/53f2b34d-2c98-4a88-9da1-aa1230746377",
+          "specialty": "Staff Infrastructure Engineer",
+          "atsUpdatedAt": "2024-01-11T22:34:42.191+00:00"
         },
         {
           "cells": [
@@ -166,8 +169,22 @@
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13",
-          "url": "https://jobs.ashbyhq.com/ellipsislabs/a6322c32-9142-4146-9429-bcf5cb52b3b7/",
-          "specialty": "Rust / systems"
+          "url": "https://jobs.ashbyhq.com/ellipsislabs/a6322c32-9142-4146-9429-bcf5cb52b3b7",
+          "specialty": "Senior Backend Engineer",
+          "atsUpdatedAt": "2024-02-20T21:24:40.138+00:00"
+        },
+        {
+          "cells": [
+            "Imprint",
+            "Senior Backend Engineer",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://jobs.ashbyhq.com/imprint/95d1064b-d5a8-4f2a-b94b-ae15eaf88351",
+          "specialty": "Senior Backend Engineer",
+          "atsUpdatedAt": "2026-12-09T03:21:03.634+00:00"
         },
         {
           "cells": [
@@ -179,115 +196,745 @@
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13",
           "url": "https://jobs.ashbyhq.com/valinor/c9f43ce2-33a3-4d6a-aee8-6d71cc9b8458",
-          "specialty": "Backend / platform"
+          "specialty": "Software Engineer, Backend (Platform)",
+          "atsUpdatedAt": "2026-10-13T21:45:59.203+00:00"
         },
         {
           "cells": [
-            "Monk",
-            "Member of Technical Staff: Backend",
-            "4",
-            "Not verified"
-          ],
-          "source": "nyc_explicit_yoe",
-          "asOf": "2026-12-13",
-          "url": "https://jobs.ashbyhq.com/monk/bddeca0b-8868-4878-827e-6354139938a5",
-          "specialty": "Fintech backend"
-        },
-        {
-          "cells": [
-            "Imprint",
-            "Senior Backend Engineer",
-            "6",
-            "Not verified"
-          ],
-          "source": "nyc_explicit_yoe",
-          "asOf": "2026-12-13",
-          "url": "https://jobs.ashbyhq.com/imprint/95d1064b-d5a8-4f2a-b94b-ae15eaf88351/",
-          "specialty": "Fintech backend"
-        },
-        {
-          "cells": [
-            "DualEntry",
-            "Senior Backend Engineer (NYC)",
-            "5",
-            "$200k–$330k base"
-          ],
-          "source": "nyc_explicit_yoe",
-          "asOf": "2026-12-13",
-          "url": "https://jobs.ashbyhq.com/dualentry/d1d22fef-d704-4141-a08e-94ccfc4be1e5",
-          "specialty": "Accounting / backend"
-        },
-        {
-          "cells": [
-            "Clera",
-            "Founding Backend Engineer",
+            "Asana",
+            "Staff Software Engineer, AI Developer Tooling",
             "3",
             "Not verified"
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13",
-          "url": "https://jobs.ashbyhq.com/clera/ead70504-5034-4724-81e8-dd66f85ade4b",
-          "specialty": "AI agent infrastructure"
+          "url": "https://www.asana.com/jobs/apply/7964388?gh_jid=7964388",
+          "specialty": "Staff Software Engineer, AI Developer Tooling",
+          "atsUpdatedAt": "2026-12-03T12:15:56-05:00"
         },
         {
           "cells": [
-            "Justworks",
+            "Asana",
+            "Senior Staff Software Engineer, Developer Productivity",
+            "10",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.asana.com/jobs/apply/8212172?gh_jid=8212172",
+          "specialty": "Senior Staff Software Engineer, Developer Productivity",
+          "atsUpdatedAt": "2026-12-09T16:19:32-05:00"
+        },
+        {
+          "cells": [
+            "Datadog",
+            "Senior Software Engineer - Distributed Systems",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927",
+          "specialty": "Senior Software Engineer - Distributed Systems",
+          "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+        },
+        {
+          "cells": [
+            "Datadog",
+            "Senior Software Engineer ",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935",
+          "specialty": "Senior Software Engineer ",
+          "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+        },
+        {
+          "cells": [
+            "Datadog",
+            "Developer Advocate - Service Management",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662",
+          "specialty": "Developer Advocate - Service Management",
+          "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+        },
+        {
+          "cells": [
+            "Datadog",
+            "Staff Software Engineer - Frontend",
+            "10",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://careers.datadoghq.com/detail/8202699/?gh_jid=8202699",
+          "specialty": "Staff Software Engineer - Frontend",
+          "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+        },
+        {
+          "cells": [
+            "Datadog",
+            "Senior Developer Advocate, OpenTelemetry",
+            "10",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089",
+          "specialty": "Senior Developer Advocate, OpenTelemetry",
+          "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - Machine Learning",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/5551532004?gh_jid=5551532004",
+          "specialty": "Software Engineer - Machine Learning",
+          "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - Data Infrastructure",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
+          "specialty": "Software Engineer - Data Infrastructure",
+          "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - AI Product",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/5551730004?gh_jid=5551730004",
+          "specialty": "Software Engineer - AI Product",
+          "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - C++",
+            "4",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/5552530004?gh_jid=5552530004",
+          "specialty": "Software Engineer - C++",
+          "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - Distributed Systems",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
+          "specialty": "Software Engineer - Distributed Systems",
+          "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - AI Platforms",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/5691886004?gh_jid=5691886004",
+          "specialty": "Software Engineer - AI Platforms",
+          "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - Developer Experience",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+          "specialty": "Software Engineer - Developer Experience",
+          "atsUpdatedAt": "2026-11-18T05:27:14-05:00"
+        },
+        {
+          "cells": [
+            "Figma",
+            "Software Engineer - Application Platform",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004",
+          "specialty": "Software Engineer - Application Platform",
+          "atsUpdatedAt": "2026-11-06T12:11:16-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Senior Software Engineer, Deployments",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=7727910",
+          "specialty": "Senior Software Engineer, Deployments",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Senior Software Engineer, Query Optimization",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=7870876",
+          "specialty": "Senior Software Engineer, Query Optimization",
+          "atsUpdatedAt": "2026-12-12T04:10:26-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Senior Software Engineer, Storage Layer Services",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=7947560",
+          "specialty": "Senior Software Engineer, Storage Layer Services",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Software Engineer 3, Atlas Clusters Platform",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
+          "specialty": "Software Engineer 3, Atlas Clusters Platform",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Senior Software Engineer, Identity & Access Management (FedRamp)",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
+          "specialty": "Senior Software Engineer, Identity & Access Management (FedRamp)",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Principal Software Engineer, Security",
+            "12",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8274032",
+          "specialty": "Principal Software Engineer, Security",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Software Engineer 3, Atlas Clusters Platform",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
+          "specialty": "Software Engineer 3, Atlas Clusters Platform",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Senior Software Engineer, Database Integration & Observability",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
+          "specialty": "Senior Software Engineer, Database Integration & Observability",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Software Engineer 3, Atlas Agent Engine",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
+          "specialty": "Software Engineer 3, Atlas Agent Engine",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Software Engineer 3, Atlas Clusters Workload Management",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902",
+          "specialty": "Software Engineer 3, Atlas Clusters Workload Management",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Senior Software Engineer, Cloud Payments",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+          "specialty": "Senior Software Engineer, Cloud Payments",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Software Engineer 3, Billing Platform",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729",
+          "specialty": "Software Engineer 3, Billing Platform",
+          "atsUpdatedAt": "2026-12-09T10:12:04-05:00"
+        },
+        {
+          "cells": [
+            "MongoDB",
+            "Senior Software Engineer, Atlas Clusters Platform",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://www.mongodb.com/careers/job/?gh_jid=8463005",
+          "specialty": "Senior Software Engineer, Atlas Clusters Platform",
+          "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Software Engineer, Backend",
+            "2",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
+          "specialty": "Software Engineer, Backend",
+          "atsUpdatedAt": "2026-11-16T13:05:32-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
             "Senior Software Engineer, Backend",
             "5",
             "Not verified"
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13",
-          "url": "https://secondsummit.ai/job-details/software-engineering/new-york/new-york/justworks-senior-software-engineer-backend-a2ab3c/",
-          "specialty": "Payroll / backend"
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7264931?t=gh_src=&gh_jid=7264931",
+          "specialty": "Senior Software Engineer, Backend",
+          "atsUpdatedAt": "2026-10-02T18:49:14-04:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Staff Software Engineer, Web3",
+            "10",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
+          "specialty": "Staff Software Engineer, Web3",
+          "atsUpdatedAt": "2026-11-12T11:46:59-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Full Stack Software Engineer, Credit Cards & Banking",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
+          "specialty": "Full Stack Software Engineer, Credit Cards & Banking",
+          "atsUpdatedAt": "2026-11-23T20:02:20-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Senior Staff Software Engineer, Developer Infrastructure",
+            "10",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8189867?t=gh_src=&gh_jid=8189867",
+          "specialty": "Senior Staff Software Engineer, Developer Infrastructure",
+          "atsUpdatedAt": "2026-10-30T15:03:25-04:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Senior Software Engineer, Web3 Backend",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
+          "specialty": "Senior Software Engineer, Web3 Backend",
+          "atsUpdatedAt": "2026-11-09T09:45:20-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Software Engineer, Web3 Backend",
+            "2",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
+          "specialty": "Software Engineer, Web3 Backend",
+          "atsUpdatedAt": "2026-11-09T09:45:40-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Staff Backend Software Engineer, Government Products",
+            "8",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8333757?t=gh_src=&gh_jid=8333757",
+          "specialty": "Staff Backend Software Engineer, Government Products",
+          "atsUpdatedAt": "2026-12-03T14:26:34-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Senior Software Engineer, Full Stack, Government Products",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8355584?t=gh_src=&gh_jid=8355584",
+          "specialty": "Senior Software Engineer, Full Stack, Government Products",
+          "atsUpdatedAt": "2026-11-25T15:43:06-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Software Engineer, Full Stack, Government Products",
+            "4",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
+          "specialty": "Software Engineer, Full Stack, Government Products",
+          "atsUpdatedAt": "2026-12-13T03:05:29-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Senior Software Engineer,  Government Products ",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669",
+          "specialty": "Senior Software Engineer,  Government Products ",
+          "atsUpdatedAt": "2026-11-16T13:38:51-05:00"
+        },
+        {
+          "cells": [
+            "Robinhood",
+            "Software Engineer, Backend - Government Products",
+            "2",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
+          "specialty": "Software Engineer, Backend - Government Products",
+          "atsUpdatedAt": "2026-11-23T12:07:05-05:00"
+        },
+        {
+          "cells": [
+            "Stripe",
+            "Infrastructure Engineer, Privy",
+            "8",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://stripe.com/jobs/search?gh_jid=7462961",
+          "specialty": "Infrastructure Engineer, Privy",
+          "atsUpdatedAt": "2026-11-19T12:12:20-05:00"
+        },
+        {
+          "cells": [
+            "Stripe",
+            "Software Engineer, Secure Devices",
+            "4",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://stripe.com/jobs/search?gh_jid=7982720",
+          "specialty": "Software Engineer, Secure Devices",
+          "atsUpdatedAt": "2026-11-25T14:18:42-05:00"
+        },
+        {
+          "cells": [
+            "Stripe",
+            "Software Engineer, Revenue and Financial Automation",
+            "12",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://stripe.com/jobs/search?gh_jid=8127182",
+          "specialty": "Software Engineer, Revenue and Financial Automation",
+          "atsUpdatedAt": "2026-11-19T12:12:23-05:00"
+        },
+        {
+          "cells": [
+            "Stripe",
+            "Backend Engineer, Link",
+            "10",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://stripe.com/jobs/search?gh_jid=8131144",
+          "specialty": "Backend Engineer, Link",
+          "atsUpdatedAt": "2026-11-19T12:12:18-05:00"
+        },
+        {
+          "cells": [
+            "Stripe",
+            "Staff Full Stack Software Engineer, Link - Consumer Preference",
+            "8",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://stripe.com/jobs/search?gh_jid=8257354",
+          "specialty": "Staff Full Stack Software Engineer, Link - Consumer Preference",
+          "atsUpdatedAt": "2026-11-19T12:12:23-05:00"
+        },
+        {
+          "cells": [
+            "Stripe",
+            "Software Engineer, Terminal Developer Productivity",
+            "6",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+          "specialty": "Software Engineer, Terminal Developer Productivity",
+          "atsUpdatedAt": "2026-12-08T17:29:44-05:00"
+        },
+        {
+          "cells": [
+            "Stripe",
+            "Staff Software Engineer, Core Infrastructure",
+            "10",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://stripe.com/jobs/search?gh_jid=8477185",
+          "specialty": "Staff Software Engineer, Core Infrastructure",
+          "atsUpdatedAt": "2026-12-11T13:02:22-05:00"
+        },
+        {
+          "cells": [
+            "Vercel",
+            "Software Engineer, CDN",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://job-boards.greenhouse.io/vercel/jobs/5179639004",
+          "specialty": "Software Engineer, CDN",
+          "atsUpdatedAt": "2026-12-09T12:25:00-05:00"
+        },
+        {
+          "cells": [
+            "Vercel",
+            "Software Engineer, Trust & Safety",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
+          "specialty": "Software Engineer, Trust & Safety",
+          "atsUpdatedAt": "2026-12-09T12:25:01-05:00"
+        },
+        {
+          "cells": [
+            "Vercel",
+            "Software Engineer, Website",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://job-boards.greenhouse.io/vercel/jobs/5732855004",
+          "specialty": "Software Engineer, Website",
+          "atsUpdatedAt": "2026-12-09T12:25:01-05:00"
+        },
+        {
+          "cells": [
+            "Vercel",
+            "Software Engineer - Next.js",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://job-boards.greenhouse.io/vercel/jobs/6137958004",
+          "specialty": "Software Engineer - Next.js",
+          "atsUpdatedAt": "2026-12-09T12:25:03-05:00"
+        },
+        {
+          "cells": [
+            "Vercel",
+            "Software Engineer, Backend",
+            "5",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
+          "specialty": "Software Engineer, Backend",
+          "atsUpdatedAt": "2026-12-09T12:25:03-05:00"
+        },
+        {
+          "cells": [
+            "Vercel",
+            "Software Engineer, Agentic Infrastructure",
+            "3",
+            "Not verified"
+          ],
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13",
+          "url": "https://job-boards.greenhouse.io/vercel/jobs/6199608004",
+          "specialty": "Software Engineer, Agentic Infrastructure",
+          "atsUpdatedAt": "2026-12-09T12:25:00-05:00"
         }
       ]
     },
     {
       "id": "seniority",
-      "note": "Dec 13 backend-specific convenience sample; 6/10 minimum YOE <=5, median minimum 5, 10 employers. These are sample descriptive statistics, not representative NYC rates or change since August.",
+      "note": "Fixed 20-employer ATS panel collected Dec 13, 2026; 19 boards reachable, 59 roles with explicit minimum YOE, 11 hiring employers. This is panel composition, not the citywide hiring mix.",
       "rows": [
         {
           "cells": [
-            "5-YOE minimum requirement met (sample only)",
-            "6/10 (60%)",
-            "Backend/startup search-biased convenience sample; not representative NYC accessibility."
+            "5 YOE requirement met (panel)",
+            "38/59 (64.4%)",
+            "Selected ATS panel; not NYC-wide accessibility."
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13"
         },
         {
           "cells": [
-            "Explicit min YOE: median",
+            "Median minimum experience",
             "5 years",
-            "Range 3–6; 0–2: 0, 3–4: 4, 5–6: 6, 7–9: 0, 10+: 0."
+            "Among 59 selected jobs with explicit requirements."
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13"
         },
         {
           "cells": [
-            "Employer breadth",
-            "10 employers",
-            "One posting per employer, mostly backend/startups."
+            "Employer coverage",
+            "11 hiring employers",
+            "19 of 20 ATS boards reachable; selected panel, not census."
           ],
           "source": "nyc_explicit_yoe",
           "asOf": "2026-12-13"
         },
         {
           "cells": [
-            "TrueUp entry+mid (global engineering)",
-            "29,301 (45.1%)",
-            "Nov 2026 global postings, labels not explicit YOE."
+            "Minimum YOE distribution",
+            "0–2: 3; 3–4: 14; 5–6: 29; 7–9: 3; 10+: 10",
+            "More than one opening per employer; employer concentration."
           ],
-          "source": "trueup",
-          "asOf": "2026-11"
+          "source": "nyc_explicit_yoe",
+          "asOf": "2026-12-13"
         },
         {
           "cells": [
-            "TrueUp senior / senior++",
-            "23,749 (36.5%) / 9,117 (14.0%)",
-            "Nov 2026 global engineering, not NYC YOE."
+            "TrueUp entry+mid / senior",
+            "45.1% / 36.5%",
+            "Nov 2026 global engineering listings, labels not explicit YOE."
           ],
           "source": "trueup",
           "asOf": "2026-11"

@@ -3,7 +3,7 @@
     "id": "indeed_fred",
     "label": "Indeed / FRED",
     "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
-    "summary": "Dec 11 published ALFRED readings verified: Dec 4 software 81.94523; overall 107.12720; IT operations 72.74044 (Feb 2020=100). Public view exposes recent five observations. Same-vintage 2/4/12-week and YoY baselines were not extracted; do not reuse old-window estimates.",
+    "summary": "Dec 4 FRED levels verified from 432 daily observations per series. Software 81.95; all postings 107.13; IT operations 72.74. 2w, 4w, 12w and YoY comparisons computed from dated raw observations collected Dec 13.",
     "asOf": "2026-12-04",
     "checked": "2026-12-13",
     "status": "verified",
@@ -21,9 +21,9 @@
   {
     "id": "nyc_explicit_yoe",
     "label": "NYC explicit experience requirements",
-    "source": "https://career-gameplan.vercel.app/ai-dashboard/personal-risk",
+    "source": "https://github.com/JamesWingert/career-helper/blob/main/data/market-snapshots/source-cache/nyc-ats-sample.json",
     "asOf": "2026-12-13",
-    "summary": "New opportunistic NYC backend-focused sample: 10 distinct employers, explicit minimum YOE verified in indexed company postings/one job-board mirror; 6/10 satisfy <=5 years, median minimum 5 years. Strong senior/startup keyword and indexing bias: not a representative NYC employment risk estimate and not comparable with August sample. Search URLs retained on each row.",
+    "summary": "Fixed panel: 59 currently listed NYC engineering roles with explicit minimum YOE across 11 employers; 19/20 ATS boards reachable, 1 failed. 38/59 accept <=5 YOE; median minimum 5. Employer selection, role filters and regex affect results; this is not representative NYC-wide demand or a comparable trend until repeated.",
     "checked": "2026-12-13",
     "status": "verified",
     "reviewDays": 14

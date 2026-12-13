@@ -13,7 +13,7 @@ export type Review = {
   id: string; outcome: string; headline: string; summary: string; sources: string[];
 };
 export type CurrentTable = {
-  id: string; note: string; rows: { cells: string[]; source?: string | null; asOf?: string | null }[];
+  id: string; note: string; rows: { cells: string[]; source?: string | null; asOf?: string | null; url?: string | null; specialty?: string | null; atsUpdatedAt?: string | null }[];
 };
 export type Report = {
   schema: number; checked: string; complete: boolean; coverage: CoverageRow[];
@@ -60,7 +60,8 @@ export function validReport(input: unknown): input is Report {
         !table.rows.every(row => row && Array.isArray(row.cells) && row.cells.length === layout.columns.length &&
           row.cells.every(cell => typeof cell === "string" && cell.trim() && cell.length <= 500) &&
           (row.source == null || sourceIds.has(row.source)) &&
-          (row.asOf == null || (typeof row.asOf === "string" && row.asOf.trim() && row.asOf.length <= 45)))) return false;
+          (row.asOf == null || (typeof row.asOf === "string" && row.asOf.trim() && row.asOf.length <= 45)) &&
+          (row.url == null || link(row.url)))) return false;
   }
   if (p.gap !== null && (!p.gap || !number(p.gap.points) || !date(p.gap.asOf))) return false;
   return Object.values(p.fred).every(o => o && number(o.value) && date(o.asOf) && link(o.source) &&

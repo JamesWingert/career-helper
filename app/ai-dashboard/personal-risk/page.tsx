@@ -7,11 +7,17 @@ export const dynamic = "force-dynamic";
 
 export default async function PersonalRiskPage() {
   const [d, report] = await Promise.all([loadLatestSnapshot(dashboardData), loadRefreshReport()]);
-  const r = d.personalRisk;
   const review = getReview(report, "personal-risk");
   const sampleRows = report.review.tables.find(t => t.id === "experience_sample")?.rows ?? [];
   const sampleYears = sampleRows.map(row => Number(row.cells[2])).filter(Number.isFinite);
   const currentSample = sampleYears.length > 0;
+  const sampleBands = [
+    {band:"0–2",count:sampleYears.filter(y=>y<=2).length},
+    {band:"3–4",count:sampleYears.filter(y=>y>=3&&y<=4).length},
+    {band:"5–6",count:sampleYears.filter(y=>y>=5&&y<=6).length},
+    {band:"7–9",count:sampleYears.filter(y=>y>=7&&y<=9).length},
+    {band:"10+",count:sampleYears.filter(y=>y>=10).length},
+  ];
   const sampleDate = sampleRows[0]?.asOf ?? "unavailable";
   return <main className={styles.page}>
     <header className={styles.top}><div><span className={styles.topKicker}>Personal risk</span><h1 className={styles.title}>~5 YOE employability</h1><p className={styles.dek}>NYC job requirements for ~5 years of experience.</p></div><dl className={styles.stamp}><div><dt>Sample</dt><dd>{sampleRows.length} roles</dd></div><div><dt>Trend</dt><dd>Unclear</dd></div></dl></header>
@@ -23,8 +29,8 @@ export default async function PersonalRiskPage() {
       <article className={styles.warning}><span>Require 7+ years</span><strong>{currentSample ? `${(sampleYears.filter(y => y >= 7).length * 100 / sampleYears.length).toFixed(1)}%` : "Unavailable"}</strong><p>{currentSample ? `${sampleYears.length} current roles` : "No current comparable sample"}</p></article>
       <article className={styles.neutral}><span>Employer breadth</span><strong>{currentSample ? new Set(sampleRows.map(row => row.cells[0])).size : "Unavailable"}</strong><p>{currentSample ? `${sampleRows.length} current postings` : "No current comparable sample"}</p></article>
     </div></section>
-    <section className={styles.section}><header className={styles.sectionHead}><div><span>02</span><h2>YOE distribution</h2></div><p>Current sample; trend unavailable.</p></header><div className={styles.signalStrip}>{r.bands.map(b=><article key={b.band}><span>{b.band} YOE minimum</span><strong>{b.count}</strong></article>)}</div></section>
-    <section className={styles.section}><header className={styles.sectionHead}><div><span>03</span><h2>Sampled jobs · {sampleDate}</h2></div><p>Listings may change or close.</p></header><div className={styles.tableWrap}><table className={styles.dataTable}><thead><tr><th>Company</th><th>Role</th><th>Min YOE</th><th>Specialty</th><th>Comp</th></tr></thead><tbody>{r.sample.map(x=><tr key={`${x.company}-${x.role}`}><td><a href={x.source} target="_blank" rel="noreferrer">{x.company} ↗</a></td><td>{x.role}</td><td className={styles.value}>{x.minYoe}</td><td>{x.specialty}</td><td>{x.comp}</td></tr>)}</tbody></table></div></section>
+    <section className={styles.section}><header className={styles.sectionHead}><div><span>02</span><h2>YOE distribution</h2></div><p>Current sample; trend unavailable.</p></header><div className={styles.signalStrip}>{sampleBands.map(b=><article key={b.band}><span>{b.band} YOE minimum</span><strong>{b.count}</strong></article>)}</div></section>
+    <section className={styles.section}><header className={styles.sectionHead}><div><span>03</span><h2>Sampled jobs · {sampleDate}</h2></div><p>Listings may change or close.</p></header><div className={styles.tableWrap}><table className={styles.dataTable}><thead><tr><th>Company</th><th>Role</th><th>Min YOE</th><th>Specialty</th><th>Comp</th></tr></thead><tbody>{sampleRows.map((x,i)=><tr key={`${x.cells[0]}-${i}`}><td>{x.url ? <a href={x.url} target="_blank" rel="noreferrer">{x.cells[0]} ↗</a> : x.cells[0]}</td><td>{x.cells[1]}</td><td className={styles.value}>{x.cells[2]}</td><td>{x.specialty ?? "Engineering"}</td><td>{x.cells[3]}</td></tr>)}</tbody></table></div></section>
     <section className={styles.section}><header className={styles.sectionHead}><div><span>04</span><h2>Seniority · historical</h2></div><p>Older national estimates.</p></header><div className={styles.signalStrip}><article><span>Mid-level since Jan. 2025</span><strong className={styles.negative}>{d.marketDetails.seniority.midChangePct}%</strong></article><article><span>Senior since Jan. 2025</span><strong className={styles.positive}>+{d.marketDetails.seniority.seniorChangePct}%</strong></article><article><span>AI-adopter senior growth</span><strong className={styles.positive}>+{d.aiLaborTracker.adoptingFirmSeniorGrowthPct}%</strong><p>Revelio August tracker</p></article></div></section>
   </main>;
 }
