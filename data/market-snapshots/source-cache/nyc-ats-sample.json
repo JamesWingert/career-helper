@@ -1,20 +1,20 @@
 {
-  "collected": "2026-12-18",
+  "collected": "2026-12-25",
   "status": "sample_only",
   "method": "Stable named employer ATS panel; title and NYC location filters; explicit minimum-YOE regex; conditional on public board availability. Not representative of all NYC SWE vacancies.",
   "boardsSucceeded": 19,
   "boardsFailed": 1,
-  "sampleSize": 61,
+  "sampleSize": 59,
   "employers": 10,
-  "fiveYoeAccessible": 43,
-  "fiveYoeSharePct": 70.5,
+  "fiveYoeAccessible": 41,
+  "fiveYoeSharePct": 69.5,
   "medianMinYoe": 5.0,
   "bands": {
     "0-2": 4,
     "3-4": 15,
-    "5-6": 31,
-    "7-9": 4,
-    "10+": 7
+    "5-6": 29,
+    "7-9": 5,
+    "10+": 6
   },
   "rows": [
     {
@@ -118,16 +118,6 @@
       "atsUpdatedAt": "2026-12-17T11:22:04-05:00"
     },
     {
-      "id": "greenhouse:datadog:8418089",
-      "employer": "Datadog",
-      "role": "Senior Developer Advocate, OpenTelemetry",
-      "location": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
-      "minYoe": 10,
-      "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089",
-      "board": "greenhouse:datadog",
-      "atsUpdatedAt": "2026-12-17T11:22:04-05:00"
-    },
-    {
       "id": "greenhouse:figma:5551532004",
       "employer": "Figma",
       "role": "Software Engineer - Machine Learning",
@@ -215,7 +205,7 @@
       "minYoe": 6,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=7727910",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:7947560",
@@ -225,7 +215,7 @@
       "minYoe": 5,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=7947560",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:02:24-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8089859",
@@ -235,27 +225,7 @@
       "minYoe": 3,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:03:31-05:00"
-    },
-    {
-      "id": "greenhouse:mongodb:8140617",
-      "employer": "MongoDB",
-      "role": "Senior Software Engineer, Identity & Access Management (FedRAMP)",
-      "location": "New York City",
-      "minYoe": 5,
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8140617",
-      "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-14T13:54:02-05:00"
-    },
-    {
-      "id": "greenhouse:mongodb:8140620",
-      "employer": "MongoDB",
-      "role": "Senior Software Engineer, Identity & Access Management (FedRamp)",
-      "location": "Austin; Boston; Chicago; New York City; Palo Alto; Philadelphia; San Francisco",
-      "minYoe": 5,
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
-      "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:12:19-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8274032",
@@ -265,7 +235,7 @@
       "minYoe": 12,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8274032",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:08:48-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8351199",
@@ -275,17 +245,7 @@
       "minYoe": 3,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:02:52-05:00"
-    },
-    {
-      "id": "greenhouse:mongodb:8352433",
-      "employer": "MongoDB",
-      "role": "Senior Software Engineer, Database Integration & Observability",
-      "location": "Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States",
-      "minYoe": 5,
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
-      "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:02:34-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8366703",
@@ -295,7 +255,7 @@
       "minYoe": 3,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T09:44:17-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8367902",
@@ -305,7 +265,7 @@
       "minYoe": 3,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:06:07-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8383896",
@@ -315,7 +275,7 @@
       "minYoe": 1,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T09:43:08-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8397699",
@@ -325,7 +285,7 @@
       "minYoe": 6,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T09:43:23-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8435729",
@@ -335,7 +295,7 @@
       "minYoe": 3,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T09:43:30-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8463005",
@@ -345,7 +305,7 @@
       "minYoe": 6,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8463005",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-18T10:03:04-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:mongodb:8486016",
@@ -355,17 +315,17 @@
       "minYoe": 5,
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8486016",
       "board": "greenhouse:mongodb",
-      "atsUpdatedAt": "2026-12-17T20:05:21-05:00"
+      "atsUpdatedAt": "2026-12-22T09:28:14-05:00"
     },
     {
       "id": "greenhouse:robinhood:7489950",
       "employer": "Robinhood",
-      "role": "Staff Software Engineer, Web3",
+      "role": "Staff Software Engineer, Tokenization",
       "location": "Menlo Park, CA; New York, NY",
-      "minYoe": 10,
+      "minYoe": 9,
       "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
       "board": "greenhouse:robinhood",
-      "atsUpdatedAt": "2026-12-17T13:16:57-05:00"
+      "atsUpdatedAt": "2026-12-22T12:28:45-05:00"
     },
     {
       "id": "greenhouse:robinhood:8008723",
@@ -508,6 +468,16 @@
       "atsUpdatedAt": "2026-12-17T13:06:06-05:00"
     },
     {
+      "id": "greenhouse:robinhood:8507819",
+      "employer": "Robinhood",
+      "role": "Senior Software Engineer, Agentic Apps",
+      "location": "Menlo Park, CA; New York, NY",
+      "minYoe": 5,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&gh_jid=8507819",
+      "board": "greenhouse:robinhood",
+      "atsUpdatedAt": "2026-12-23T15:31:57-05:00"
+    },
+    {
       "id": "greenhouse:stripe:7462961",
       "employer": "Stripe",
       "role": "Infrastructure Engineer, Privy",
@@ -525,7 +495,7 @@
       "minYoe": 4,
       "url": "https://stripe.com/jobs/search?gh_jid=7982720",
       "board": "greenhouse:stripe",
-      "atsUpdatedAt": "2026-12-15T17:31:43-05:00"
+      "atsUpdatedAt": "2026-12-22T15:44:19-05:00"
     },
     {
       "id": "greenhouse:stripe:8127182",
@@ -556,6 +526,16 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8257354",
       "board": "greenhouse:stripe",
       "atsUpdatedAt": "2026-12-15T17:31:45-05:00"
+    },
+    {
+      "id": "greenhouse:stripe:8470904",
+      "employer": "Stripe",
+      "role": "Staff Software Engineer, Network Primitives",
+      "location": "New York, NY",
+      "minYoe": 10,
+      "url": "https://stripe.com/jobs/search?gh_jid=8470904",
+      "board": "greenhouse:stripe",
+      "atsUpdatedAt": "2026-12-23T14:24:28-05:00"
     },
     {
       "id": "greenhouse:vercel:5179639004",
@@ -632,24 +612,24 @@
     "greenhouse:plaid": "HTTP Error 404: Not Found"
   },
   "boards": {
-    "greenhouse:datadog": 397,
-    "greenhouse:mongodb": 452,
-    "greenhouse:cloudflare": 560,
-    "greenhouse:reddit": 175,
-    "greenhouse:figma": 156,
+    "greenhouse:datadog": 375,
+    "greenhouse:mongodb": 441,
+    "greenhouse:cloudflare": 542,
+    "greenhouse:reddit": 170,
+    "greenhouse:figma": 152,
     "greenhouse:cockroachlabs": 7,
-    "greenhouse:robinhood": 214,
-    "greenhouse:stripe": 740,
-    "greenhouse:asana": 116,
-    "greenhouse:vercel": 83,
-    "greenhouse:gitlab": 227,
-    "ashby:imprint": 20,
-    "ashby:dualentry": 64,
+    "greenhouse:robinhood": 218,
+    "greenhouse:stripe": 721,
+    "greenhouse:asana": 117,
+    "greenhouse:vercel": 81,
+    "greenhouse:gitlab": 246,
+    "ashby:imprint": 25,
+    "ashby:dualentry": 63,
     "ashby:monk": 13,
-    "ashby:ellipsislabs": 12,
-    "ashby:clera": 306,
-    "ashby:valinor": 10,
+    "ashby:ellipsislabs": 11,
+    "ashby:clera": 291,
+    "ashby:valinor": 12,
     "ashby:nollahealth": 6,
-    "ashby:Pyyne": 8
+    "ashby:Pyyne": 6
   }
 }
