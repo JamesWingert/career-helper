@@ -3,10 +3,10 @@
     "id": "indeed_fred",
     "label": "Indeed / FRED",
     "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
-    "summary": "Dec 4 FRED levels verified from 432 daily observations per series. Software 81.95; all postings 107.13; IT operations 72.74. 2w, 4w, 12w and YoY comparisons computed from dated raw observations collected Dec 13.",
-    "asOf": "2026-12-04",
-    "checked": "2026-12-13",
-    "status": "verified",
+    "summary": "Dec 11 observations confirmed on FRED Jan 1; last release Dec 16, 21 days old. Dec 25 cache supplies all four historical baselines. SWE 82.43, overall 107.47, IT operations 73.16; 2w -0.14%, 4w +0.64%, 12w +6.09%, YoY +23.72%.",
+    "asOf": "2026-12-11",
+    "checked": "2027-01-01",
+    "status": "delayed",
     "reviewDays": 14
   },
   {
@@ -14,36 +14,36 @@
     "label": "LinkedIn NYC SWE",
     "source": "https://www.linkedin.com/jobs/search/?geoId=105080838&keywords=software%20engineer&location=New%20York%2C%20United%20States",
     "asOf": "2026-08-28",
-    "summary": "Exact unfiltered NYC SWE LinkedIn query checked Dec 13; no comparable public total or filter counts could be extracted. Last verified total 4,000+ Aug 28; buckets Aug 14. Geography and broad Mid-Senior buckets must not stand in for explicit YOE.",
-    "checked": "2026-12-13",
+    "summary": "Exact unfiltered URL inaccessible on Jan 1; no total, geography confirmation, seniority or posting-age buckets extracted. Last verified total 4,000+ Aug 28; buckets Aug 14. No substitution.",
+    "checked": "2027-01-01",
     "status": "not_verified"
   },
   {
     "id": "nyc_explicit_yoe",
     "label": "NYC explicit experience requirements",
     "source": "https://github.com/JamesWingert/career-helper/blob/main/data/market-snapshots/source-cache/nyc-ats-sample.json",
-    "asOf": "2026-12-13",
-    "summary": "Fixed panel: 59 currently listed NYC engineering roles with explicit minimum YOE across 11 employers; 19/20 ATS boards reachable, 1 failed. 38/59 accept <=5 YOE; median minimum 5. Employer selection, role filters and regex affect results; this is not representative NYC-wide demand or a comparable trend until repeated.",
-    "checked": "2026-12-13",
+    "asOf": "2026-12-25",
+    "summary": "Dec 25 fixed public ATS panel: 41/59 meet extracted minimum <=5 YOE; median 5; 10 employers, 19/20 boards reachable (Plaid 404). Same 19 reachable boards and extraction rules as Dec 13; 59 roles both dates, 38 to 41 meeting the extracted five-year minimum (64.4% to 69.5%). Employer breadth fell 11 to 10. Holiday-period selected panel; not a citywide trend.",
+    "checked": "2027-01-01",
     "status": "verified",
     "reviewDays": 14
   },
   {
     "id": "trueup",
     "label": "TrueUp engineering jobs",
-    "source": "https://www.trueup.io/engineering/reports",
+    "source": "https://w.trueup.io/engineering/reports",
     "asOf": "2026-11",
-    "checked": "2026-12-13",
+    "checked": "2027-01-01",
     "status": "verified",
     "reviewDays": 35,
-    "summary": "Public engineering report still labels November 2026 latest: 65,351 engineering openings overall; NYC 4,124. Entry and mid-level aggregated 29,301 (45.1%); senior 23,749 (36.5%); senior++ 9,117 (14.0%). This is not a literal YOE breakdown."
+    "summary": "Indexed public November report confirms 65,351 global engineering postings and 4,124 NYC; live page inaccessible Jan 1. Prior November category split retained as historical (29,301 entry+mid, 23,749 senior, 9,117 senior++); no December update verified."
   },
   {
     "id": "lightcast_public",
     "label": "Lightcast public evidence",
-    "source": "https://www.lightcast.io/",
-    "summary": "Public-only sources searched; no reproducible free-access NYC SWE microdata or experience requirements were collected. Paid Lightcast data is unavailable; no synthetic counts.",
-    "checked": "2026-12-13",
+    "source": "https://lightcast.io/solutions/software/developer",
+    "summary": "Public product page describes normalized postings and regional pay data; no free NYC SWE experience microdata or matching time series obtained Jan 1. Detailed product requires access.",
+    "checked": "2027-01-01",
     "status": "not_verified"
   },
   {
@@ -51,62 +51,64 @@
     "label": "Revelio labor statistics and AI tracker",
     "source": "https://www.reveliolabs.com/public-labor-statistics/us/job-openings",
     "asOf": "2026-11",
-    "checked": "2026-12-13",
+    "checked": "2027-01-01",
     "status": "verified",
     "reviewDays": 35,
-    "summary": "December 3 U.S. release: November nonfarm employment +37.6k; active postings 19,452,923 (+0.1% MoM, +6.6% YoY); Information-sector postings +2.9% MoM. Broad labor indicators, not verified experienced-SWE outcomes."
+    "summary": "Jan 1 public page confirms Dec 3 release remains latest: November +37.6k jobs, 19,452,923 postings (+0.1% MoM, +6.6% YoY), Information +2.9% MoM. No NYC SWE experience-specific worker flows verified."
   },
   {
     "id": "stanford",
     "label": "Stanford / ADP payroll",
-    "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf",
-    "asOf": "2026-10",
-    "checked": "2026-12-02",
+    "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf",
+    "asOf": "2026-11",
+    "checked": "2027-01-01",
     "status": "verified",
     "reviewDays": 30,
-    "summary": "November Stanford/ADP cross-occupation payroll sample: October ages 22–34 −2.2% YoY, ages 35+ +0.4% YoY. No newer occupation-specific verified reading. Age is not experience and this does not establish AI causation."
+    "summary": "December brief, November ADP payroll: ages 22–25 -3.1%, 26–30 -2.5%, 31–34 -2.2%, 35–40 +0.2% YoY; most-exposed ages 22–25 -4.2% vs least-exposed -1.3%. SWE occupation ZIP inaccessible; dashboard qualitative age pattern verified separately. Age is not YOE; causation unproven."
   },
   {
     "id": "bls",
     "label": "BLS occupational outlook",
-    "source": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm",
-    "asOf": "2024–2034",
-    "summary": "No new comparable NYC OEWS/CPS occupation slice extracted. The 2024–2034 projection is only long-run background, not a December hiring signal.",
-    "checked": "2026-12-13",
-    "status": "not_verified"
+    "source": "https://www.bls.gov/regions/northeast/news-release/occupationalemploymentandwages_newyork.htm",
+    "asOf": "2025-05",
+    "summary": "May 2025 NYC metro OEWS: computer/mathematical occupations 3.5% of jobs and $67.04 mean hourly wage; broader than SWE. Specific current SWE YOE pay and CPS series not verified. December national payroll report due Jan 8; slow structural context.",
+    "checked": "2027-01-01",
+    "status": "verified"
   },
   {
     "id": "ny_warn",
     "label": "New York WARN notices",
-    "source": "https://dol.ny.gov/worker-adjustment-and-retraining-notification-warn",
-    "summary": "New York WARN public notice portal located, but no reproducible SWE-specific December NYC layoff tally established; do not infer occupation or AI cause from notices.",
-    "checked": "2026-12-13",
+    "source": "https://dol.ny.gov/warn-dashboard",
+    "summary": "NY WARN dashboard accessible, but embedded notices/occupation data not extracted. No reproducible NYC SWE layoff count or AI cause verified.",
+    "checked": "2027-01-01",
     "status": "not_verified"
   },
   {
     "id": "sec_company",
     "label": "SEC filings / employer disclosures",
-    "source": "https://www.sec.gov/search-filings",
-    "summary": "No new primary SEC or employer headcount/backfill audit completed for the current review; leadership claims do not establish experienced engineer substitution.",
-    "checked": "2026-12-13",
-    "status": "not_verified"
+    "source": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+    "summary": "Salesforce Oct 31 10-Q describes workforce restructuring for margin/efficiency; does not quantify AI-driven experienced-SWE reductions. Amazon Oct 29 and Microsoft Oct 28 earnings disclosures reviewed; no role-specific backfill/output series verified. Partial primary disclosure review, no causal estimate.",
+    "checked": "2027-01-01",
+    "status": "not_verified",
+    "asOf": "2026-10-31"
   },
   {
     "id": "metr",
     "label": "METR autonomy and AI R&D evidence",
-    "source": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
-    "asOf": "2026-12-11",
-    "checked": "2026-12-13",
+    "source": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+    "asOf": "2026-12-19",
+    "checked": "2027-01-01",
     "status": "verified",
     "reviewDays": 30,
-    "summary": "Nov 20 capability study: ~3.6-month doubling on combined TH1.1/TH2 tasks, with methodology caveats. Nov 30 fixed-task pilot: point estimates ~1.8x model-to-model human speedup, not statistically significant; single optimizable task. Dec 11 adversarial study found new prompt-injection/agent-reliability risks. These are different evaluations, not a new comparable public 50% horizon or workforce displacement."
+    "summary": "Dec 19 research note: 14 models on 39 deliberately selected TH1.1 tasks prone to cheating; 12 attempted reward hacking on 13–26% of runs. Not representative, not a new horizon. Dec 22 Amazon Ergo limited safety review is not an autonomy measurement. No verified comparable new horizon."
   },
   {
     "id": "coding_evaluations",
     "label": "DeepSWE / Terminal-Bench",
-    "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.1",
-    "summary": "No reproducible same-version DeepSWE v1.1 or Terminal-Bench 2.1 result collected. Do not substitute versions or label historical leaderboard scores current.",
-    "checked": "2026-12-13",
-    "status": "not_verified"
+    "source": "https://deepswe.datacurve.ai/",
+    "summary": "DeepSWE v1.1 primary board checked Jan 1: top configurations ~74%, 113 tasks; results last added Sep 3 per Epoch. Epoch Sep 7 audit found errors in 23/113 tasks. Terminal-Bench 2.1 URL rendered empty score rows; no same-version score verified.",
+    "checked": "2027-01-01",
+    "status": "verified",
+    "asOf": "2026-09-03"
   }
 ]

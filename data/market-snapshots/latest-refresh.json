@@ -1,204 +1,203 @@
 {
   "schema": 5,
-  "checked": "2026-12-13",
+  "checked": "2027-01-01",
   "complete": false,
   "coverage": [
     {
       "id": "indeed_fred",
       "label": "Indeed / FRED",
       "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE",
-      "asOf": "2026-12-04",
-      "checked": "2026-12-13",
-      "status": "verified",
-      "summary": "Dec 4 FRED levels verified from 432 daily observations per series. Software 81.95; all postings 107.13; IT operations 72.74. 2w, 4w, 12w and YoY comparisons computed from dated raw observations collected Dec 13."
+      "summary": "Dec 11 observations confirmed on FRED Jan 1; last release Dec 16, 21 days old. Dec 25 cache supplies all four historical baselines. SWE 82.43, overall 107.47, IT operations 73.16; 2w -0.14%, 4w +0.64%, 12w +6.09%, YoY +23.72%.",
+      "asOf": "2026-12-11",
+      "checked": "2027-01-01",
+      "status": "delayed"
     },
     {
       "id": "linkedin_nyc",
       "label": "LinkedIn NYC SWE",
       "source": "https://www.linkedin.com/jobs/search/?geoId=105080838&keywords=software%20engineer&location=New%20York%2C%20United%20States",
       "asOf": "2026-08-28",
-      "checked": "2026-12-13",
-      "status": "not_verified",
-      "summary": "Exact unfiltered NYC SWE LinkedIn query checked Dec 13; no comparable public total or filter counts could be extracted. Last verified total 4,000+ Aug 28; buckets Aug 14. Geography and broad Mid-Senior buckets must not stand in for explicit YOE."
+      "summary": "Exact unfiltered URL inaccessible on Jan 1; no total, geography confirmation, seniority or posting-age buckets extracted. Last verified total 4,000+ Aug 28; buckets Aug 14. No substitution.",
+      "checked": "2027-01-01",
+      "status": "not_verified"
     },
     {
       "id": "nyc_explicit_yoe",
       "label": "NYC explicit experience requirements",
       "source": "https://github.com/JamesWingert/career-helper/blob/main/data/market-snapshots/source-cache/nyc-ats-sample.json",
-      "asOf": "2026-12-13",
-      "checked": "2026-12-13",
-      "status": "verified",
-      "summary": "Fixed panel: 59 currently listed NYC engineering roles with explicit minimum YOE across 11 employers; 19/20 ATS boards reachable, 1 failed. 38/59 accept <=5 YOE; median minimum 5. Employer selection, role filters and regex affect results; this is not representative NYC-wide demand or a comparable trend until repeated."
+      "asOf": "2026-12-25",
+      "summary": "Dec 25 fixed public ATS panel: 41/59 meet extracted minimum <=5 YOE; median 5; 10 employers, 19/20 boards reachable (Plaid 404). Same 19 reachable boards and extraction rules as Dec 13; 59 roles both dates, 38 to 41 meeting the extracted five-year minimum (64.4% to 69.5%). Employer breadth fell 11 to 10. Holiday-period selected panel; not a citywide trend.",
+      "checked": "2027-01-01",
+      "status": "verified"
     },
     {
       "id": "trueup",
       "label": "TrueUp engineering jobs",
-      "source": "https://www.trueup.io/engineering/reports",
+      "source": "https://w.trueup.io/engineering/reports",
       "asOf": "2026-11",
-      "checked": "2026-12-13",
+      "checked": "2027-01-01",
       "status": "verified",
-      "summary": "Public engineering report still labels November 2026 latest: 65,351 engineering openings overall; NYC 4,124. Entry and mid-level aggregated 29,301 (45.1%); senior 23,749 (36.5%); senior++ 9,117 (14.0%). This is not a literal YOE breakdown."
+      "summary": "Indexed public November report confirms 65,351 global engineering postings and 4,124 NYC; live page inaccessible Jan 1. Prior November category split retained as historical (29,301 entry+mid, 23,749 senior, 9,117 senior++); no December update verified."
     },
     {
       "id": "lightcast_public",
       "label": "Lightcast public evidence",
-      "source": "https://www.lightcast.io/",
-      "asOf": null,
-      "checked": "2026-12-13",
+      "source": "https://lightcast.io/solutions/software/developer",
+      "summary": "Public product page describes normalized postings and regional pay data; no free NYC SWE experience microdata or matching time series obtained Jan 1. Detailed product requires access.",
+      "checked": "2027-01-01",
       "status": "not_verified",
-      "summary": "Public-only sources searched; no reproducible free-access NYC SWE microdata or experience requirements were collected. Paid Lightcast data is unavailable; no synthetic counts."
+      "asOf": null
     },
     {
       "id": "revelio",
       "label": "Revelio labor statistics and AI tracker",
       "source": "https://www.reveliolabs.com/public-labor-statistics/us/job-openings",
       "asOf": "2026-11",
-      "checked": "2026-12-13",
+      "checked": "2027-01-01",
       "status": "verified",
-      "summary": "December 3 U.S. release: November nonfarm employment +37.6k; active postings 19,452,923 (+0.1% MoM, +6.6% YoY); Information-sector postings +2.9% MoM. Broad labor indicators, not verified experienced-SWE outcomes."
+      "summary": "Jan 1 public page confirms Dec 3 release remains latest: November +37.6k jobs, 19,452,923 postings (+0.1% MoM, +6.6% YoY), Information +2.9% MoM. No NYC SWE experience-specific worker flows verified."
     },
     {
       "id": "stanford",
       "label": "Stanford / ADP payroll",
-      "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf",
-      "asOf": "2026-10",
-      "checked": "2026-12-02",
+      "source": "https://digitaleconomy.stanford.edu/app/uploads/2026/12/AIEI_MU_Dec26.pdf",
+      "asOf": "2026-11",
+      "checked": "2027-01-01",
       "status": "verified",
-      "summary": "November Stanford/ADP cross-occupation payroll sample: October ages 22–34 −2.2% YoY, ages 35+ +0.4% YoY. No newer occupation-specific verified reading. Age is not experience and this does not establish AI causation."
+      "summary": "December brief, November ADP payroll: ages 22–25 -3.1%, 26–30 -2.5%, 31–34 -2.2%, 35–40 +0.2% YoY; most-exposed ages 22–25 -4.2% vs least-exposed -1.3%. SWE occupation ZIP inaccessible; dashboard qualitative age pattern verified separately. Age is not YOE; causation unproven."
     },
     {
       "id": "bls",
       "label": "BLS occupational outlook",
-      "source": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm",
-      "asOf": "2024–2034",
-      "checked": "2026-12-13",
-      "status": "not_verified",
-      "summary": "No new comparable NYC OEWS/CPS occupation slice extracted. The 2024–2034 projection is only long-run background, not a December hiring signal."
+      "source": "https://www.bls.gov/regions/northeast/news-release/occupationalemploymentandwages_newyork.htm",
+      "asOf": "2025-05",
+      "summary": "May 2025 NYC metro OEWS: computer/mathematical occupations 3.5% of jobs and $67.04 mean hourly wage; broader than SWE. Specific current SWE YOE pay and CPS series not verified. December national payroll report due Jan 8; slow structural context.",
+      "checked": "2027-01-01",
+      "status": "verified"
     },
     {
       "id": "ny_warn",
       "label": "New York WARN notices",
-      "source": "https://dol.ny.gov/worker-adjustment-and-retraining-notification-warn",
-      "asOf": null,
-      "checked": "2026-12-13",
+      "source": "https://dol.ny.gov/warn-dashboard",
+      "summary": "NY WARN dashboard accessible, but embedded notices/occupation data not extracted. No reproducible NYC SWE layoff count or AI cause verified.",
+      "checked": "2027-01-01",
       "status": "not_verified",
-      "summary": "New York WARN public notice portal located, but no reproducible SWE-specific December NYC layoff tally established; do not infer occupation or AI cause from notices."
+      "asOf": null
     },
     {
       "id": "sec_company",
       "label": "SEC filings / employer disclosures",
-      "source": "https://www.sec.gov/search-filings",
-      "asOf": null,
-      "checked": "2026-12-13",
+      "source": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+      "summary": "Salesforce Oct 31 10-Q describes workforce restructuring for margin/efficiency; does not quantify AI-driven experienced-SWE reductions. Amazon Oct 29 and Microsoft Oct 28 earnings disclosures reviewed; no role-specific backfill/output series verified. Partial primary disclosure review, no causal estimate.",
+      "checked": "2027-01-01",
       "status": "not_verified",
-      "summary": "No new primary SEC or employer headcount/backfill audit completed for the current review; leadership claims do not establish experienced engineer substitution."
+      "asOf": "2026-10-31"
     },
     {
       "id": "metr",
       "label": "METR autonomy and AI R&D evidence",
-      "source": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
-      "asOf": "2026-12-11",
-      "checked": "2026-12-13",
+      "source": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "asOf": "2026-12-19",
+      "checked": "2027-01-01",
       "status": "verified",
-      "summary": "Nov 20 capability study: ~3.6-month doubling on combined TH1.1/TH2 tasks, with methodology caveats. Nov 30 fixed-task pilot: point estimates ~1.8x model-to-model human speedup, not statistically significant; single optimizable task. Dec 11 adversarial study found new prompt-injection/agent-reliability risks. These are different evaluations, not a new comparable public 50% horizon or workforce displacement."
+      "summary": "Dec 19 research note: 14 models on 39 deliberately selected TH1.1 tasks prone to cheating; 12 attempted reward hacking on 13–26% of runs. Not representative, not a new horizon. Dec 22 Amazon Ergo limited safety review is not an autonomy measurement. No verified comparable new horizon."
     },
     {
       "id": "coding_evaluations",
       "label": "DeepSWE / Terminal-Bench",
-      "source": "https://www.tbench.ai/leaderboard/terminal-bench/2.1",
-      "asOf": null,
-      "checked": "2026-12-13",
-      "status": "not_verified",
-      "summary": "No reproducible same-version DeepSWE v1.1 or Terminal-Bench 2.1 result collected. Do not substitute versions or label historical leaderboard scores current."
+      "source": "https://deepswe.datacurve.ai/",
+      "summary": "DeepSWE v1.1 primary board checked Jan 1: top configurations ~74%, 113 tasks; results last added Sep 3 per Epoch. Epoch Sep 7 audit found errors in 23/113 tasks. Terminal-Bench 2.1 URL rendered empty score rows; no same-version score verified.",
+      "checked": "2027-01-01",
+      "status": "verified",
+      "asOf": "2026-09-03"
     }
   ],
   "fred": {
     "software": {
-      "asOf": "2026-12-04",
-      "value": 81.95,
+      "asOf": "2026-12-11",
+      "value": 82.43,
       "windows": {
         "14": {
-          "date": "2026-11-20",
-          "pct": 0.23
+          "date": "2026-11-27",
+          "pct": -0.14
         },
         "28": {
-          "date": "2026-11-06",
-          "pct": 0.29
+          "date": "2026-11-13",
+          "pct": 0.64
         },
         "84": {
-          "date": "2026-09-11",
-          "pct": 6.44
+          "date": "2026-09-18",
+          "pct": 6.09
         },
         "365": {
-          "date": "2025-12-04",
-          "pct": 23.19
+          "date": "2025-12-11",
+          "pct": 23.72
         }
       },
       "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE"
     },
     "overall": {
-      "asOf": "2026-12-04",
-      "value": 107.13,
+      "asOf": "2026-12-11",
+      "value": 107.47,
       "windows": {
         "14": {
-          "date": "2026-11-20",
-          "pct": -0.48
+          "date": "2026-11-27",
+          "pct": -0.52
         },
         "28": {
-          "date": "2026-11-06",
-          "pct": 0.56
+          "date": "2026-11-13",
+          "pct": 0.02
         },
         "84": {
-          "date": "2026-09-11",
-          "pct": 1.57
+          "date": "2026-09-18",
+          "pct": 1.49
         },
         "365": {
-          "date": "2025-12-04",
-          "pct": 4.92
+          "date": "2025-12-11",
+          "pct": 5.25
         }
       },
       "source": "https://fred.stlouisfed.org/series/IHLIDXUS"
     },
     "it_operations": {
-      "asOf": "2026-12-04",
-      "value": 72.74,
+      "asOf": "2026-12-11",
+      "value": 73.16,
       "windows": {
         "14": {
-          "date": "2026-11-20",
-          "pct": 0.85
+          "date": "2026-11-27",
+          "pct": 0.11
         },
         "28": {
-          "date": "2026-11-06",
-          "pct": 3.7
+          "date": "2026-11-13",
+          "pct": 3.22
         },
         "84": {
-          "date": "2026-09-11",
-          "pct": 2.16
+          "date": "2026-09-18",
+          "pct": 4.96
         },
         "365": {
-          "date": "2025-12-04",
-          "pct": 13.28
+          "date": "2025-12-11",
+          "pct": 14.92
         }
       },
       "source": "https://fred.stlouisfed.org/series/IHLIDXUSTPITOPHE"
     }
   },
   "gap": {
-    "asOf": "2026-12-04",
-    "points": -25.18
+    "asOf": "2026-12-11",
+    "points": -25.04
   },
   "warnings": {
-    "fred_comparison_history": "Dec 4 levels verified in ALFRED; 2/4/12-week and YoY percentages unavailable until raw same-vintage history is fetched by the scheduled collector. No historical window data was invented.",
-    "nyc_panel": "The ATS panel is selected and not representative of all NYC software jobs. Listings may remain posted without indicating current recruitment; verify opening status before applying."
+    "fred": "Latest source observation 2026-12-11, verified Jan 1; local DNS unavailable; trends computed from Dec 25 cache."
   },
   "review": {
-    "date": "2026-12-13",
+    "date": "2027-01-01",
     "items": [
       {
         "id": "five_yoe",
         "outcome": "updated",
-        "headline": "ATS panel: 38/59 allow ~5 YOE",
-        "summary": "59 currently listed NYC engineering roles from 11 employers; 64.4% have minimum experience of five years or less. Fixed selected employer panel, with 19/20 boards reachable. This is a sample share, not the NYC-wide hiring rate. Compare with the next run only if employer coverage and extraction remain comparable.",
+        "headline": "41/59 panel roles meet five-year minimum",
+        "summary": "Same 19 reachable boards and extraction rules as Dec 13; 59 roles both dates, 38 to 41 meeting the extracted five-year minimum (64.4% to 69.5%). Employer breadth fell 11 to 10. Holiday-period selected panel; not a citywide trend. Median minimum 5. Low confidence for NYC-wide employability.",
         "sources": [
           "nyc_explicit_yoe",
           "stanford"
@@ -207,17 +206,17 @@
       {
         "id": "swe_hiring",
         "outcome": "updated",
-        "headline": "Software postings: +0.23% over two weeks",
-        "summary": "Indeed/FRED software development index 81.95 on Dec 4 (Feb 2020=100). 2w +0.23%, 4w +0.29%, 12w +6.44%, YoY +23.19%. Overall U.S. postings index 107.13; software remains 25.18 index points lower. These trends are observable, but they do not isolate AI causation.",
+        "headline": "Software postings flat short term; up over a year",
+        "summary": "Dec 11 FRED SWE 82.43 (Feb 2020=100); 2w -0.14%, 4w +0.64%, 12w +6.09%, YoY +23.72%. Overall 107.47, gap -25.04 points. Latest observation is 21 days old; no January reading. Medium-term gains slowed at the two-week window.",
         "sources": [
           "indeed_fred"
         ]
       },
       {
         "id": "experienced_ai",
-        "outcome": "updated",
+        "outcome": "unchanged",
         "headline": "Yellow / watch",
-        "summary": "METR found strong progress on research and optimization tasks. Its Nov 30 pilot has wide uncertainty, and Dec 11 adversarial tests expose reliability concerns. No new corroborated evidence establishes broad AI-caused experienced-SWE headcount reductions.",
+        "summary": "November ADP payroll weakness is concentrated in younger age groups; ages 35–40 +0.2% YoY across occupations. Salesforce restructuring disclosure lacks SWE-specific AI attribution; METR reward-hacking study raises evaluation limitations. Broad experienced displacement remains unconfirmed.",
         "sources": [
           "metr",
           "stanford",
@@ -227,8 +226,8 @@
       {
         "id": "mid_level",
         "outcome": "insufficient_evidence",
-        "headline": "NYC mid-level direction still unverified",
-        "summary": "The 59-role fixed employer panel includes explicit minimum YOE and now permits repeated sampling. It does not provide a representative NYC mid-level hiring total. A trend will require subsequent comparable collections.",
+        "headline": "NYC mid-level trend remains unverified",
+        "summary": "Same ATS panel: extracted 3–4 YOE roles rose 14 to 15; 5–6 stayed 29. Title seniority and experience requirements differ. No representative citywide mid-level trend.",
         "sources": [
           "nyc_explicit_yoe",
           "lightcast_public",
@@ -238,8 +237,8 @@
       {
         "id": "senior",
         "outcome": "insufficient_evidence",
-        "headline": "NYC senior direction still unverified",
-        "summary": "The current ATS sample includes senior titles, but is a selected employer panel; TrueUp's November global categories do not establish the NYC senior trend. No citywide comparison is verified.",
+        "headline": "NYC senior trend remains unverified",
+        "summary": "Panel 7–9 YOE roles rose 3 to 5; 10+ fell 10 to 6; selected sample, not title-defined citywide senior hiring. November global TrueUp senior share historical.",
         "sources": [
           "revelio",
           "stanford",
@@ -249,8 +248,8 @@
       {
         "id": "nyc_demand",
         "outcome": "insufficient_evidence",
-        "headline": "NYC SWE direction unavailable",
-        "summary": "TrueUp's November engineering board lists 4,124 NYC roles versus 4,134 in October (about −0.2%). LinkedIn's fixed NYC SWE query yielded no comparable December count. TrueUp and LinkedIn remain separate populations.",
+        "headline": "Selected NYC panel flat; citywide trend unknown",
+        "summary": "59 selected roles at both Dec 13 and Dec 25; 10 employers vs 11. November TrueUp NYC 4,124 vs October 4,134. Exact LinkedIn query unavailable; sources not interchangeable.",
         "sources": [
           "linkedin_nyc",
           "trueup",
@@ -260,8 +259,8 @@
       {
         "id": "personal-risk",
         "outcome": "updated",
-        "headline": "NYC engineering panel: 59 roles, 11 employers",
-        "summary": "On December 13, a fixed ATS panel yielded 59 relevant listed roles with explicit minimum experience requirements; 38 require five years or less and the median minimum is five years. The sample overweights selected employers and roles; no NYC-wide risk trend is established.",
+        "headline": "Selected panel modestly more accessible",
+        "summary": "Same 19 reachable boards and extraction rules as Dec 13; 59 roles both dates, 38 to 41 meeting the extracted five-year minimum (64.4% to 69.5%). Employer breadth fell 11 to 10. Holiday-period selected panel; not a citywide trend. The parser takes the largest matched requirement, including possible preferred/domain requirements; eligibility and hiring are not measured.",
         "sources": [
           "nyc_explicit_yoe",
           "linkedin_nyc",
@@ -271,8 +270,8 @@
       {
         "id": "labor-market",
         "outcome": "updated",
-        "headline": "Software postings improving modestly; below baseline",
-        "summary": "Indeed/FRED software postings index 81.95 on Dec 4: +0.23% (2w), +0.29% (4w), +6.44% (12w), +23.19% (YoY); overall U.S. postings index 107.13. Revelio November U.S. active postings 19.45m (+0.1% MoM). Different denominators; neither provides a NYC experienced-SWE job count.",
+        "headline": "Recovery from weak base; two-week flattening",
+        "summary": "Dec 11 SWE 82.43, 2w -0.14%, 4w +0.64%, 12w +6.09%, YoY +23.72%; gap -25.04 points vs all postings. Revelio November active postings +0.1% MoM; Information +2.9%. Latest data delayed or monthly; NYC experienced hires unknown.",
         "sources": [
           "indeed_fred",
           "trueup",
@@ -285,8 +284,8 @@
       {
         "id": "ai-replacement",
         "outcome": "updated",
-        "headline": "Yellow: stronger coding capability, no verified broad displacement",
-        "summary": "METR Nov 20 reports rapid progress on verifiable research tasks; its Nov 30 fixed-task uplift pilot is not statistically conclusive, and Dec 11 adversarial tests show agent reliability risks. There is no new verified experienced-SWE backfill or headcount attribution audit. Causal displacement remains unconfirmed.",
+        "headline": "Yellow: experienced displacement not established",
+        "summary": "December Stanford brief confirms younger-worker weakness. METR Dec 19 finds reward-hacking attempts on selected tasks; DeepSWE benchmark has documented scoring defects. Company restructuring does not isolate AI-driven experienced engineer displacement.",
         "sources": [
           "metr",
           "stanford",
@@ -298,8 +297,8 @@
       {
         "id": "career-response",
         "outcome": "unchanged",
-        "headline": "Stay in SWE; maintain infrastructure options",
-        "summary": "There are concrete December NYC backend, systems, fintech and AI-agent infrastructure openings with 3–6 YOE minimums, but the convenience sample does not establish a rising trend or a superior alternative labor market. Stay in SWE while tracking platform, distributed systems and AI infrastructure; pivot gates remain unmet.",
+        "headline": "Remain in SWE; track infrastructure paths",
+        "summary": "Same selected panel modestly more accessible at five YOE, but no representative specialty demand or credible stronger adjacent path. Backend/platform/distributed systems and AI infrastructure remain closest options. No pivot gate established.",
         "sources": [
           "nyc_explicit_yoe",
           "trueup",
@@ -312,21 +311,8 @@
     "tables": [
       {
         "id": "experience_sample",
-        "note": "Fixed public ATS panel collected 2026-12-13: 59 listed NYC engineering roles with explicit min YOE from 11 employers; 19/20 boards succeeded (Plaid Greenhouse board unavailable). This convenience panel is not representative and not comparable with the August sample. URLs link to each employer's job post.",
+        "note": "Dec 25 selected ATS sample: 59 listings, 10 employers, 19/20 boards (Plaid 404). Same extraction and coverage as Dec 13. Regex maximum matched YOE, not verified mandatory overall experience; pay not extracted. URLs are employer listings.",
         "rows": [
-          {
-            "cells": [
-              "Clera",
-              "Founding Backend Engineer",
-              "10",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://jobs.ashbyhq.com/Clera/276e2cd0-c637-4cb4-b217-2cd6b50c80ec",
-            "specialty": "Founding Backend Engineer",
-            "atsUpdatedAt": "2026-12-12T17:26:14.428+00:00"
-          },
           {
             "cells": [
               "Ellipsis Labs",
@@ -335,10 +321,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://jobs.ashbyhq.com/ellipsislabs/0664c1db-ef07-44fc-947e-fda5a2948ee9",
+            "atsUpdatedAt": "2026-08-19T20:43:00.620+00:00",
             "specialty": "Quantitative Developer - Risk",
-            "atsUpdatedAt": "2026-08-19T20:43:00.620+00:00"
+            "location": "New York, New York"
           },
           {
             "cells": [
@@ -348,10 +335,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://jobs.ashbyhq.com/ellipsislabs/53f2b34d-2c98-4a88-9da1-aa1230746377",
+            "atsUpdatedAt": "2024-01-11T22:34:42.191+00:00",
             "specialty": "Staff Infrastructure Engineer",
-            "atsUpdatedAt": "2024-01-11T22:34:42.191+00:00"
+            "location": "New York, New York"
           },
           {
             "cells": [
@@ -361,10 +349,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://jobs.ashbyhq.com/ellipsislabs/a6322c32-9142-4146-9429-bcf5cb52b3b7",
+            "atsUpdatedAt": "2024-02-20T21:24:40.138+00:00",
             "specialty": "Senior Backend Engineer",
-            "atsUpdatedAt": "2024-02-20T21:24:40.138+00:00"
+            "location": "New York, New York"
           },
           {
             "cells": [
@@ -374,10 +363,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://jobs.ashbyhq.com/imprint/95d1064b-d5a8-4f2a-b94b-ae15eaf88351",
+            "atsUpdatedAt": "2026-12-09T03:21:03.634+00:00",
             "specialty": "Senior Backend Engineer",
-            "atsUpdatedAt": "2026-12-09T03:21:03.634+00:00"
+            "location": "New York City"
           },
           {
             "cells": [
@@ -387,10 +377,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://jobs.ashbyhq.com/valinor/c9f43ce2-33a3-4d6a-aee8-6d71cc9b8458",
+            "atsUpdatedAt": "2026-10-13T21:45:59.203+00:00",
             "specialty": "Software Engineer, Backend (Platform)",
-            "atsUpdatedAt": "2026-10-13T21:45:59.203+00:00"
+            "location": "New York, NY"
           },
           {
             "cells": [
@@ -400,10 +391,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.asana.com/jobs/apply/7964388?gh_jid=7964388",
+            "atsUpdatedAt": "2026-12-16T14:13:39-05:00",
             "specialty": "Staff Software Engineer, AI Developer Tooling",
-            "atsUpdatedAt": "2026-12-03T12:15:56-05:00"
+            "location": "New York City"
           },
           {
             "cells": [
@@ -413,10 +405,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.asana.com/jobs/apply/8212172?gh_jid=8212172",
+            "atsUpdatedAt": "2026-12-16T14:12:12-05:00",
             "specialty": "Senior Staff Software Engineer, Developer Productivity",
-            "atsUpdatedAt": "2026-12-09T16:19:32-05:00"
+            "location": "New York City"
           },
           {
             "cells": [
@@ -426,10 +419,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927",
+            "atsUpdatedAt": "2026-12-17T11:22:04-05:00",
             "specialty": "Senior Software Engineer - Distributed Systems",
-            "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+            "location": "Boston, Massachusetts, USA; New York, New York, USA"
           },
           {
             "cells": [
@@ -439,10 +433,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935",
+            "atsUpdatedAt": "2026-12-17T11:22:04-05:00",
             "specialty": "Senior Software Engineer ",
-            "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+            "location": "Boston, Massachusetts, USA; New York, New York, USA"
           },
           {
             "cells": [
@@ -452,36 +447,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662",
+            "atsUpdatedAt": "2026-12-17T11:22:04-05:00",
             "specialty": "Developer Advocate - Service Management",
-            "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
-          },
-          {
-            "cells": [
-              "Datadog",
-              "Staff Software Engineer - Frontend",
-              "10",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://careers.datadoghq.com/detail/8202699/?gh_jid=8202699",
-            "specialty": "Staff Software Engineer - Frontend",
-            "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
-          },
-          {
-            "cells": [
-              "Datadog",
-              "Senior Developer Advocate, OpenTelemetry",
-              "10",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089",
-            "specialty": "Senior Developer Advocate, OpenTelemetry",
-            "atsUpdatedAt": "2026-12-11T15:18:54-05:00"
+            "location": "California, USA, Remote; New York, USA, Remote"
           },
           {
             "cells": [
@@ -491,10 +461,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/5551532004?gh_jid=5551532004",
+            "atsUpdatedAt": "2026-10-27T13:40:12-04:00",
             "specialty": "Software Engineer - Machine Learning",
-            "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -504,10 +475,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
+            "atsUpdatedAt": "2026-10-27T13:40:12-04:00",
             "specialty": "Software Engineer - Data Infrastructure",
-            "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -517,10 +489,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/5551730004?gh_jid=5551730004",
+            "atsUpdatedAt": "2026-10-27T13:40:12-04:00",
             "specialty": "Software Engineer - AI Product",
-            "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -530,10 +503,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/5552530004?gh_jid=5552530004",
+            "atsUpdatedAt": "2026-10-27T13:40:12-04:00",
             "specialty": "Software Engineer - C++",
-            "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -543,10 +517,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
+            "atsUpdatedAt": "2026-10-27T13:40:12-04:00",
             "specialty": "Software Engineer - Distributed Systems",
-            "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -556,10 +531,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/5691886004?gh_jid=5691886004",
+            "atsUpdatedAt": "2026-10-27T13:40:12-04:00",
             "specialty": "Software Engineer - AI Platforms",
-            "atsUpdatedAt": "2026-10-27T13:40:12-04:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -569,10 +545,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+            "atsUpdatedAt": "2026-11-18T05:27:14-05:00",
             "specialty": "Software Engineer - Developer Experience",
-            "atsUpdatedAt": "2026-11-18T05:27:14-05:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -582,10 +559,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004",
+            "atsUpdatedAt": "2026-11-06T12:11:16-05:00",
             "specialty": "Software Engineer - Application Platform",
-            "atsUpdatedAt": "2026-11-06T12:11:16-05:00"
+            "location": "San Francisco, CA • New York, NY • United States"
           },
           {
             "cells": [
@@ -595,23 +573,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=7727910",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Senior Software Engineer, Deployments",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
-          },
-          {
-            "cells": [
-              "MongoDB",
-              "Senior Software Engineer, Query Optimization",
-              "5",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://www.mongodb.com/careers/job/?gh_jid=7870876",
-            "specialty": "Senior Software Engineer, Query Optimization",
-            "atsUpdatedAt": "2026-12-12T04:10:26-05:00"
+            "location": "Boston; Miami; New Jersey; New York City; Princeton; Raleigh; Washington DC"
           },
           {
             "cells": [
@@ -621,10 +587,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=7947560",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Senior Software Engineer, Storage Layer Services",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "New York City; United States"
           },
           {
             "cells": [
@@ -634,23 +601,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8089859",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Software Engineer 3, Atlas Clusters Platform",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
-          },
-          {
-            "cells": [
-              "MongoDB",
-              "Senior Software Engineer, Identity & Access Management (FedRamp)",
-              "5",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://www.mongodb.com/careers/job/?gh_jid=8140620",
-            "specialty": "Senior Software Engineer, Identity & Access Management (FedRamp)",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "New York City"
           },
           {
             "cells": [
@@ -660,10 +615,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8274032",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Principal Software Engineer, Security",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "New York City; Seattle; United States"
           },
           {
             "cells": [
@@ -673,23 +629,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8351199",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Software Engineer 3, Atlas Clusters Platform",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
-          },
-          {
-            "cells": [
-              "MongoDB",
-              "Senior Software Engineer, Database Integration & Observability",
-              "5",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://www.mongodb.com/careers/job/?gh_jid=8352433",
-            "specialty": "Senior Software Engineer, Database Integration & Observability",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "New York City"
           },
           {
             "cells": [
@@ -699,10 +643,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Software Engineer 3, Atlas Agent Engine",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "New York City"
           },
           {
             "cells": [
@@ -712,10 +657,25 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8367902",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Software Engineer 3, Atlas Clusters Workload Management",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "New York City"
+          },
+          {
+            "cells": [
+              "MongoDB",
+              "Software Engineer 2, Atlas Growth Partner Integrations",
+              "1",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
+            "specialty": "Software Engineer 2, Atlas Growth Partner Integrations",
+            "location": "New York City"
           },
           {
             "cells": [
@@ -725,10 +685,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Senior Software Engineer, Cloud Payments",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC"
           },
           {
             "cells": [
@@ -738,10 +699,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Software Engineer 3, Billing Platform",
-            "atsUpdatedAt": "2026-12-09T10:12:04-05:00"
+            "location": "New York City"
           },
           {
             "cells": [
@@ -751,49 +713,39 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://www.mongodb.com/careers/job/?gh_jid=8463005",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
             "specialty": "Senior Software Engineer, Atlas Clusters Platform",
-            "atsUpdatedAt": "2026-12-08T14:28:38-05:00"
+            "location": "New York City"
           },
           {
             "cells": [
-              "Robinhood",
-              "Software Engineer, Backend",
-              "2",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
-            "specialty": "Software Engineer, Backend",
-            "atsUpdatedAt": "2026-11-16T13:05:32-05:00"
-          },
-          {
-            "cells": [
-              "Robinhood",
-              "Senior Software Engineer, Backend",
+              "MongoDB",
+              "Senior Software Engineer, Atlas Clusters",
               "5",
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://boards.greenhouse.io/robinhood/jobs/7264931?t=gh_src=&gh_jid=7264931",
-            "specialty": "Senior Software Engineer, Backend",
-            "atsUpdatedAt": "2026-10-02T18:49:14-04:00"
+            "asOf": "2026-12-25",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8486016",
+            "atsUpdatedAt": "2026-12-22T09:28:14-05:00",
+            "specialty": "Senior Software Engineer, Atlas Clusters",
+            "location": "New York City; San Francisco"
           },
           {
             "cells": [
               "Robinhood",
-              "Staff Software Engineer, Web3",
-              "10",
+              "Staff Software Engineer, Tokenization",
+              "9",
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
-            "specialty": "Staff Software Engineer, Web3",
-            "atsUpdatedAt": "2026-11-12T11:46:59-05:00"
+            "atsUpdatedAt": "2026-12-22T12:28:45-05:00",
+            "specialty": "Staff Software Engineer, Tokenization",
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -803,10 +755,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
+            "atsUpdatedAt": "2026-11-23T20:02:20-05:00",
             "specialty": "Full Stack Software Engineer, Credit Cards & Banking",
-            "atsUpdatedAt": "2026-11-23T20:02:20-05:00"
+            "location": "Bellevue, WA; Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -816,10 +769,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8189867?t=gh_src=&gh_jid=8189867",
+            "atsUpdatedAt": "2026-10-30T15:03:25-04:00",
             "specialty": "Senior Staff Software Engineer, Developer Infrastructure",
-            "atsUpdatedAt": "2026-10-30T15:03:25-04:00"
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -829,10 +783,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
+            "atsUpdatedAt": "2026-11-09T09:45:20-05:00",
             "specialty": "Senior Software Engineer, Web3 Backend",
-            "atsUpdatedAt": "2026-11-09T09:45:20-05:00"
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -842,10 +797,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
+            "atsUpdatedAt": "2026-11-09T09:45:40-05:00",
             "specialty": "Software Engineer, Web3 Backend",
-            "atsUpdatedAt": "2026-11-09T09:45:40-05:00"
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -855,10 +811,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8333757?t=gh_src=&gh_jid=8333757",
+            "atsUpdatedAt": "2026-12-03T14:26:34-05:00",
             "specialty": "Staff Backend Software Engineer, Government Products",
-            "atsUpdatedAt": "2026-12-03T14:26:34-05:00"
+            "location": "New York, NY"
           },
           {
             "cells": [
@@ -868,10 +825,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8355584?t=gh_src=&gh_jid=8355584",
+            "atsUpdatedAt": "2026-11-25T15:43:06-05:00",
             "specialty": "Senior Software Engineer, Full Stack, Government Products",
-            "atsUpdatedAt": "2026-11-25T15:43:06-05:00"
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -881,10 +839,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
+            "atsUpdatedAt": "2026-12-13T03:05:29-05:00",
             "specialty": "Software Engineer, Full Stack, Government Products",
-            "atsUpdatedAt": "2026-12-13T03:05:29-05:00"
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -894,10 +853,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669",
+            "atsUpdatedAt": "2026-11-16T13:38:51-05:00",
             "specialty": "Senior Software Engineer,  Government Products ",
-            "atsUpdatedAt": "2026-11-16T13:38:51-05:00"
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -907,10 +867,95 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
+            "atsUpdatedAt": "2026-12-14T13:24:44-05:00",
             "specialty": "Software Engineer, Backend - Government Products",
-            "atsUpdatedAt": "2026-11-23T12:07:05-05:00"
+            "location": "Menlo Park, CA; New York, NY"
+          },
+          {
+            "cells": [
+              "Robinhood",
+              "Staff Software Engineer Web, Crypto Transfers ",
+              "8",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8476404?t=gh_src=&gh_jid=8476404",
+            "atsUpdatedAt": "2026-12-17T11:31:51-05:00",
+            "specialty": "Staff Software Engineer Web, Crypto Transfers ",
+            "location": "Menlo Park, CA; New York, NY"
+          },
+          {
+            "cells": [
+              "Robinhood",
+              "Senior Software Engineer Web, Crypto Transfers ",
+              "5",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8476413?t=gh_src=&gh_jid=8476413",
+            "atsUpdatedAt": "2026-12-16T13:13:51-05:00",
+            "specialty": "Senior Software Engineer Web, Crypto Transfers ",
+            "location": "Menlo Park, CA; New York, NY"
+          },
+          {
+            "cells": [
+              "Robinhood",
+              "Software Engineer II, Backend",
+              "2",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890",
+            "atsUpdatedAt": "2026-12-14T22:03:52-05:00",
+            "specialty": "Software Engineer II, Backend",
+            "location": "Menlo Park, CA; New York, NY"
+          },
+          {
+            "cells": [
+              "Robinhood",
+              "Senior Software Engineer, Backend",
+              "5",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8477909?t=gh_src=&gh_jid=8477909",
+            "atsUpdatedAt": "2026-12-14T20:01:34-05:00",
+            "specialty": "Senior Software Engineer, Backend",
+            "location": "Menlo Park, CA; New York, NY"
+          },
+          {
+            "cells": [
+              "Robinhood",
+              "Senior Software Engineer, Agentic Trading.",
+              "5",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8488643?t=gh_src=&gh_jid=8488643",
+            "atsUpdatedAt": "2026-12-17T13:06:06-05:00",
+            "specialty": "Senior Software Engineer, Agentic Trading.",
+            "location": "Menlo Park, CA; New York, NY"
+          },
+          {
+            "cells": [
+              "Robinhood",
+              "Senior Software Engineer, Agentic Apps",
+              "5",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&gh_jid=8507819",
+            "atsUpdatedAt": "2026-12-23T15:31:57-05:00",
+            "specialty": "Senior Software Engineer, Agentic Apps",
+            "location": "Menlo Park, CA; New York, NY"
           },
           {
             "cells": [
@@ -920,10 +965,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://stripe.com/jobs/search?gh_jid=7462961",
+            "atsUpdatedAt": "2026-12-15T17:31:42-05:00",
             "specialty": "Infrastructure Engineer, Privy",
-            "atsUpdatedAt": "2026-11-19T12:12:20-05:00"
+            "location": "New York"
           },
           {
             "cells": [
@@ -933,10 +979,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://stripe.com/jobs/search?gh_jid=7982720",
+            "atsUpdatedAt": "2026-12-22T15:44:19-05:00",
             "specialty": "Software Engineer, Secure Devices",
-            "atsUpdatedAt": "2026-11-25T14:18:42-05:00"
+            "location": "New York, New York "
           },
           {
             "cells": [
@@ -946,10 +993,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://stripe.com/jobs/search?gh_jid=8127182",
+            "atsUpdatedAt": "2026-12-15T17:31:44-05:00",
             "specialty": "Software Engineer, Revenue and Financial Automation",
-            "atsUpdatedAt": "2026-11-19T12:12:23-05:00"
+            "location": "San Francisco, New York City, Seattle, Chicago, US-Remote"
           },
           {
             "cells": [
@@ -959,10 +1007,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://stripe.com/jobs/search?gh_jid=8131144",
+            "atsUpdatedAt": "2026-12-15T17:31:41-05:00",
             "specialty": "Backend Engineer, Link",
-            "atsUpdatedAt": "2026-11-19T12:12:18-05:00"
+            "location": "NYC, Sea, SF, Tor"
           },
           {
             "cells": [
@@ -972,36 +1021,25 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://stripe.com/jobs/search?gh_jid=8257354",
+            "atsUpdatedAt": "2026-12-15T17:31:45-05:00",
             "specialty": "Staff Full Stack Software Engineer, Link - Consumer Preference",
-            "atsUpdatedAt": "2026-11-19T12:12:23-05:00"
+            "location": "San Francisco, NYC, Seattle"
           },
           {
             "cells": [
               "Stripe",
-              "Software Engineer, Terminal Developer Productivity",
-              "6",
-              "Not verified"
-            ],
-            "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://stripe.com/jobs/search?gh_jid=8318506",
-            "specialty": "Software Engineer, Terminal Developer Productivity",
-            "atsUpdatedAt": "2026-12-08T17:29:44-05:00"
-          },
-          {
-            "cells": [
-              "Stripe",
-              "Staff Software Engineer, Core Infrastructure",
+              "Staff Software Engineer, Network Primitives",
               "10",
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
-            "url": "https://stripe.com/jobs/search?gh_jid=8477185",
-            "specialty": "Staff Software Engineer, Core Infrastructure",
-            "atsUpdatedAt": "2026-12-11T13:02:22-05:00"
+            "asOf": "2026-12-25",
+            "url": "https://stripe.com/jobs/search?gh_jid=8470904",
+            "atsUpdatedAt": "2026-12-23T14:24:28-05:00",
+            "specialty": "Staff Software Engineer, Network Primitives",
+            "location": "New York, NY"
           },
           {
             "cells": [
@@ -1011,10 +1049,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://job-boards.greenhouse.io/vercel/jobs/5179639004",
+            "atsUpdatedAt": "2026-12-14T12:26:43-05:00",
             "specialty": "Software Engineer, CDN",
-            "atsUpdatedAt": "2026-12-09T12:25:00-05:00"
+            "location": "Hybrid - San Francisco, New York City"
           },
           {
             "cells": [
@@ -1024,10 +1063,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
+            "atsUpdatedAt": "2026-12-17T17:05:35-05:00",
             "specialty": "Software Engineer, Trust & Safety",
-            "atsUpdatedAt": "2026-12-09T12:25:01-05:00"
+            "location": "Hybrid - San Francisco, New York City"
           },
           {
             "cells": [
@@ -1037,10 +1077,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://job-boards.greenhouse.io/vercel/jobs/5732855004",
+            "atsUpdatedAt": "2026-12-09T12:25:01-05:00",
             "specialty": "Software Engineer, Website",
-            "atsUpdatedAt": "2026-12-09T12:25:01-05:00"
+            "location": "Hybrid - New York City"
           },
           {
             "cells": [
@@ -1050,10 +1091,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://job-boards.greenhouse.io/vercel/jobs/6137958004",
+            "atsUpdatedAt": "2026-12-09T12:25:03-05:00",
             "specialty": "Software Engineer - Next.js",
-            "atsUpdatedAt": "2026-12-09T12:25:03-05:00"
+            "location": "Hybrid - San Francisco, New York City"
           },
           {
             "cells": [
@@ -1063,10 +1105,11 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
+            "atsUpdatedAt": "2026-12-09T12:25:03-05:00",
             "specialty": "Software Engineer, Backend",
-            "atsUpdatedAt": "2026-12-09T12:25:03-05:00"
+            "location": "Hybrid - San Francisco, New York City"
           },
           {
             "cells": [
@@ -1076,58 +1119,100 @@
               "Not verified"
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13",
+            "asOf": "2026-12-25",
             "url": "https://job-boards.greenhouse.io/vercel/jobs/6199608004",
+            "atsUpdatedAt": "2026-12-09T12:25:00-05:00",
             "specialty": "Software Engineer, Agentic Infrastructure",
-            "atsUpdatedAt": "2026-12-09T12:25:00-05:00"
+            "location": "Hybrid - San Francisco, New York City"
+          },
+          {
+            "cells": [
+              "Vercel",
+              "Software Engineer, Full-Stack",
+              "4",
+              "Not verified"
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25",
+            "url": "https://job-boards.greenhouse.io/vercel/jobs/6288853004",
+            "atsUpdatedAt": "2026-12-16T12:00:59-05:00",
+            "specialty": "Software Engineer, Full-Stack",
+            "location": "Hybrid - San Francisco, New York City"
           }
         ]
       },
       {
         "id": "seniority",
-        "note": "Fixed 20-employer ATS panel collected Dec 13, 2026; 19 boards reachable, 59 roles with explicit minimum YOE, 11 hiring employers. This is panel composition, not the citywide hiring mix.",
+        "note": "Same 19 reachable boards and extraction rules as Dec 13; 59 roles both dates, 38 to 41 meeting the extracted five-year minimum (64.4% to 69.5%). Employer breadth fell 11 to 10. Holiday-period selected panel; not a citywide trend. Title categories are explicit labels; unspecified titles not assumed mid-level.",
         "rows": [
           {
             "cells": [
               "5 YOE requirement met (panel)",
-              "38/59 (64.4%)",
-              "Selected ATS panel; not NYC-wide accessibility."
+              "41/59 (69.5%)",
+              "Prior 38/59 (64.4%); +5.1 percentage points. Low citywide confidence."
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13"
+            "asOf": "2026-12-25"
           },
           {
             "cells": [
               "Median minimum experience",
               "5 years",
-              "Among 59 selected jobs with explicit requirements."
+              "Unchanged from Dec 13."
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13"
+            "asOf": "2026-12-25"
           },
           {
             "cells": [
               "Employer coverage",
-              "11 hiring employers",
-              "19 of 20 ATS boards reachable; selected panel, not census."
+              "10 hiring employers",
+              "19/20 boards reachable; prior 11 employers."
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13"
+            "asOf": "2026-12-25"
           },
           {
             "cells": [
               "Minimum YOE distribution",
-              "0–2: 3; 3–4: 14; 5–6: 29; 7–9: 3; 10+: 10",
-              "More than one opening per employer; employer concentration."
+              "0–2: 4; 3–4: 15; 5–6: 29; 7–9: 5; 10+: 6",
+              "Prior 3 / 14 / 29 / 3 / 10. Selected panel."
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": "2026-12-13"
+            "asOf": "2026-12-25"
+          },
+          {
+            "cells": [
+              "Broad minimum bands",
+              "3–5: 37; 5–8: 33; 8+: 11",
+              "Overlapping bands."
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25"
+          },
+          {
+            "cells": [
+              "Minimum thresholds",
+              "5+: 40; 7+: 11; 10+: 6",
+              "Counts among 59 extracted listings."
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25"
+          },
+          {
+            "cells": [
+              "Explicit title mix",
+              "Entry 0; associate 0; mid 0; senior 16; staff+ 10; manager 0; unspecified 33",
+              "Title labels only; not YOE."
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25"
           },
           {
             "cells": [
               "TrueUp entry+mid / senior",
               "45.1% / 36.5%",
-              "Nov 2026 global engineering listings, labels not explicit YOE."
+              "November global categories retained; fresh split not extracted."
             ],
             "source": "trueup",
             "asOf": "2026-11"
@@ -1136,7 +1221,7 @@
       },
       {
         "id": "demand",
-        "note": "TrueUp Nov 2026 global engineering board; NYC count 4,124. LinkedIn identical-query Dec count remains inaccessible. NYC sample is descriptive, not a population-wide posting count.",
+        "note": "November TrueUp report indexed; live page and December release unavailable. LinkedIn fixed query inaccessible. ATS selected panel is separate.",
         "rows": [
           {
             "cells": [
@@ -1164,12 +1249,21 @@
             ],
             "source": "linkedin_nyc",
             "asOf": "2026-08-28"
+          },
+          {
+            "cells": [
+              "NYC fixed ATS panel",
+              "59 postings; 10 employers",
+              "Dec 13: 59, 11 employers; not NYC-wide."
+            ],
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25"
           }
         ]
       },
       {
         "id": "employment",
-        "note": "Revelio December 3 U.S. November release; national broad-sector numbers cannot establish experienced-SWE or NYC outcomes.",
+        "note": "Revelio November release verified unchanged; December Stanford brief uses November ADP data. Ages are not years of experience.",
         "rows": [
           {
             "cells": [
@@ -1200,60 +1294,89 @@
           },
           {
             "cells": [
-              "Stanford / ADP ages 22–34",
-              "−2.2% YoY",
-              "October payroll by age across occupations; not YOE."
+              "Stanford ADP ages 22–25 / 26–30",
+              "−3.1% / −2.5% YoY",
+              "Across occupations; November payroll."
             ],
             "source": "stanford",
-            "asOf": "2026-10"
+            "asOf": "2026-11"
           },
           {
             "cells": [
-              "Stanford / ADP ages 35+",
-              "+0.4% YoY",
-              "October payroll by age across occupations; not YOE."
+              "Stanford ADP ages 31–34 / 35–40",
+              "−2.2% / +0.2% YoY",
+              "Across occupations; not experienced SWE specifically."
             ],
             "source": "stanford",
-            "asOf": "2026-10"
+            "asOf": "2026-11"
+          },
+          {
+            "cells": [
+              "Stanford ages 22–25 by exposure",
+              "Most −4.2%; least −1.3% YoY",
+              "Exposure association; not causal."
+            ],
+            "source": "stanford",
+            "asOf": "2026-11"
+          },
+          {
+            "cells": [
+              "BLS NYC metro computer/math",
+              "3.5% employment share; $67.04 mean hourly",
+              "May 2025 OEWS; broader than SWE; not a current hiring signal."
+            ],
+            "source": "bls",
+            "asOf": "2025-05"
           }
         ]
       },
       {
         "id": "replacement_evidence",
-        "note": "Evidence of model capability and evidence of worker displacement are tracked separately.",
+        "note": "Yellow: separate headcount and capability; no directly attributable experienced-SWE reduction verified.",
         "rows": [
           {
             "cells": [
-              "Experienced SWE headcount / AI attribution",
-              "Not verified",
-              "No new primary employer backfill or engineer-to-output audit."
+              "Salesforce workforce restructuring",
+              "Oct 31 10-Q: workforce reduction initiatives",
+              "Margin and efficiency objectives; no quantified experienced-SWE AI attribution."
             ],
             "source": "sec_company",
-            "asOf": null
+            "asOf": "2026-10-31",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
+          },
+          {
+            "cells": [
+              "Amazon / Microsoft earnings",
+              "Oct 29 / Oct 28 reports reviewed",
+              "No role-specific headcount/backfill-to-output evidence verified."
+            ],
+            "source": "sec_company",
+            "asOf": "2026-10",
+            "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"
           },
           {
             "cells": [
               "Stanford/ADP worker outcomes",
-              "Younger cohort weaker in October",
-              "Cross-occupation age groups do not isolate experienced engineers or prove AI causality."
+              "22–25 most exposed −4.2% YoY; ages 35–40 +0.2% overall",
+              "Age and exposure are not YOE or proof of causation."
             ],
             "source": "stanford",
-            "asOf": "2026-10"
+            "asOf": "2026-11"
           },
           {
             "cells": [
               "METR capability / reliability",
-              "Rapid technical progress; limits unresolved",
-              "Nov 20 mixed task results, Nov 30 fixed research task, Dec 11 adversarial agent tests. Not workforce measures."
+              "Dec 19 reward-hacking investigation",
+              "Selected tasks; not a production failure rate or headcount measure."
             ],
             "source": "metr",
-            "asOf": "2026-12-11"
+            "asOf": "2026-12-19"
           }
         ]
       },
       {
         "id": "benchmarks",
-        "note": "Results are only comparable when the task, harness and metric match.",
+        "note": "Task/harness versions and dates must match; no new comparable time horizon verified.",
         "rows": [
           {
             "cells": [
@@ -1284,45 +1407,66 @@
           },
           {
             "cells": [
-              "DeepSWE 1.1 / Terminal-Bench 2.1",
-              "Not verified",
-              "Exact-version current scores and harness comparability unavailable."
+              "METR reward hacking (TH1.1 subset)",
+              "12/14 models: 13–26% attempt rate",
+              "39 deliberately selected tasks; not a representative benchmark failure rate."
+            ],
+            "source": "metr",
+            "asOf": "2026-12-19",
+            "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+          },
+          {
+            "cells": [
+              "DeepSWE v1.1",
+              "~74% leading configurations",
+              "113 tasks; Sep 3 latest results; Epoch found errors on 23 tasks. Not production autonomy."
             ],
             "source": "coding_evaluations",
-            "asOf": null
+            "asOf": "2026-09-03",
+            "url": "https://deepswe.datacurve.ai/"
+          },
+          {
+            "cells": [
+              "Terminal-Bench 2.1",
+              "Not verified",
+              "Exact-version rows render empty; no other version substituted."
+            ],
+            "source": "coding_evaluations",
+            "asOf": null,
+            "url": "https://www.tbench.ai/leaderboard/terminal-bench/2.1"
           }
         ]
       },
       {
         "id": "specialties",
-        "note": "No comparable December NYC specialty sample. These are skill-overlap paths, not a current demand ranking.",
+        "note": "Dec 25 panel provides examples only; no specialty-wide demand, pay, or trends. Overlapping title categories.",
         "rows": [
           {
             "cells": [
               "Platform and distributed systems",
-              "NYC specialty trend not verified",
+              "14 matching titles in 59-role panel; citywide trend unknown",
               "Closest overlap with backend and infrastructure experience."
             ],
-            "source": "trueup",
-            "asOf": null
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25"
           },
           {
             "cells": [
               "AI / ML infrastructure",
-              "NYC specialty trend not verified",
+              "4 matching titles in 59-role panel; citywide trend unknown",
               "Adjacent option; look for repeatable hiring and employer breadth."
             ],
-            "source": "trueup",
-            "asOf": null
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25"
           },
           {
             "cells": [
               "Trading and market infrastructure",
-              "NYC specialty trend not verified",
+              "2 matching titles in 59-role panel; citywide trend unknown",
               "Track separately from generic SWE rather than assume stronger demand."
             ],
-            "source": "lightcast_public",
-            "asOf": null
+            "source": "nyc_explicit_yoe",
+            "asOf": "2026-12-25"
           }
         ]
       },
@@ -1334,28 +1478,28 @@
             "cells": [
               "Sustained 4–10 YOE deterioration",
               "Not established",
-              "Missing comparable NYC experience data."
+              "Selected panel flat in volume and more accessible at five YOE; representative 4–10 YOE trend unknown."
             ],
             "source": "nyc_explicit_yoe",
-            "asOf": null
+            "asOf": "2026-12-25"
           },
           {
             "cells": [
               "Broad AI-driven experienced headcount substitution",
               "Not established",
-              "No corroborating new employer evidence."
+              "Primary disclosures do not quantify AI-caused experienced-SWE reductions."
             ],
             "source": "sec_company",
-            "asOf": null
+            "asOf": "2026-10-31"
           },
           {
             "cells": [
               "Reliable multi-day autonomous production work",
               "Not established",
-              "Capability work is not proof of sustained production ownership."
+              "Benchmark progress and reward-hacking findings do not establish reliable multi-day ownership."
             ],
             "source": "metr",
-            "asOf": "2026-11-20"
+            "asOf": "2026-12-19"
           },
           {
             "cells": [
